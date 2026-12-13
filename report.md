@@ -46,7 +46,7 @@ Greedy decoding, same val split, both models.
 **Data (04).** Teacher Qwen3-8B (vLLM, fp16), PoT prompt identical to the student model, 4 samples per train-split problem at T=0.7. A solution is kept only if executing it gives the reference answer, and at most 2 distinct per problem.
 - Teacher pass@1 0.894, 2158 solutions for 1116 of 1144 problems.
 
-**Training (05a).** Unsloth, 4-bit base, LoRA r=16, $/alpha$=16 on attention + MLP of the language model, 2 epochs, LR 2e-4, batch 4 x accum 2, loss on the model turn only. T4 has no bf16, Unsloth trains Gemma 3 in float32. 73 min, final loss is 0.25.
+**Training (05a).** Unsloth, 4-bit base, LoRA r=16, $\alpha$=16 on attention + MLP of the language model, 2 epochs, LR 2e-4, batch 4 x accum 2, loss on the model turn only. T4 has no bf16, Unsloth trains Gemma 3 in float32. 73 min, final loss is 0.25.
 
 **Inference (06).** PoT, greedy, 4-bit, one process per GPU (vLLM does not run Gemma 3 on T4).
 
@@ -67,7 +67,7 @@ Only "suspicious" rows are re-sampled (N=5, T=0.7). Rows are chosen from model o
 | Step | Rows re-sampled (val / test) | Vote | Val | Public / private | Test answers changed |
 |---|---|---|---|---|---|
 | SFT alone | – | – | 0.9948 | 0.988 / 0.988 | – |
-| + rows where SFT and SFT+synthetic disagree | 5 / 110 | [a, b, 5 samples], ties → a | 0.9974 | 0.993 / 0.995 | 27 |
+| + rows where SFT and SFT+synthetic disagree | 5 / 110 | [a, b, 5 samples], ties -> a | 0.9974 | 0.993 / 0.995 | 27 |
 | + rows whose code does not use the statement's numbers literally | 108 / 908 | [current, 5 samples] | 1.0000 | **0.994 / 0.996** | 6 |
 
 ## 6. Bonus: distillation and synthetic data (04, 05b, 06b)
@@ -101,12 +101,12 @@ Only "suspicious" rows are re-sampled (N=5, T=0.7). Rows are chosen from model o
 | Step | Notebook | Hardware | Produces |
 |---|---|---|---|
 | 1 | `00_setup` | CPU | `hw4_utils.py`, `split.csv` |
-| 2 | `04_teacher_data` | T4 ×2 (vLLM) | `sft_data.jsonl` |
+| 2 | `04_teacher_data` | T4 x2 (vLLM) | `sft_data.jsonl` |
 | 3 | `05a_sft_gemma_teacher_real` | T4 | `adapter_gemma_pot_real`, merged model |
-| 4 | `06a_inference_sft_real_val` / `_test` | T4 ×2 | val score, `submission_gemma_sft_real_pot.csv` |
+| 4 | `06a_inference_sft_real_val` / `_test` | T4 x2 | val score, `submission_gemma_sft_real_pot.csv` |
 | 5 | `05b` + `06b_*` | T4 | second model for the disagreement set |
-| 6 | `06a_targeted_sc` | T4 ×2 | `submission_gemma_sft_real_pot_tsc.csv` |
-| 7 | `06a_targeted_sc_literal_val` / `_test` | T4 ×2 | **`submission_gemma_sft_real_pot_tsc_lit.csv`** |
+| 6 | `06a_targeted_sc` | T4 x2 | `submission_gemma_sft_real_pot_tsc.csv` |
+| 7 | `06a_targeted_sc_literal_val` / `_test` | T4 x2 | **`submission_gemma_sft_real_pot_tsc_lit.csv`** |
 | 8 | `07_publish` | CPU | Hugging Face adapter + model card |
 
 `notebooks/README.md` lists all notebooks.
