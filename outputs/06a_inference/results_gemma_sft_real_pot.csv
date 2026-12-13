@@ -1,0 +1,2 @@
+name,model,strategy,val_acc
+gemma_sft_real_pot,/kaggle/input/notebooks/vivtrea/hw4-finetuning-05/merged_gemma_pot_real,pot,0.9947643979057592

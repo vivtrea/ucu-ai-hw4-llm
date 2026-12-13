@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+._*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Kaggle / local secrets
+kaggle.json
+.env

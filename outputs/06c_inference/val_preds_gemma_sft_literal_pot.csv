@@ -1,0 +1,5660 @@
+id,skill,answer,pred,text,err,finish,model,strategy,correct
+02d631,U-TIME,600,600,"```python
+# Переведення 10 годин у хвилини
+# 1 година = 60 хвилин, тому множимо 10 на 60
+
+from fractions import Fraction
+
+# Число годин
+hours = Fraction(10)
+
+# Кількість хвилин у одній годині
+minutes_per_hour = Fraction(60)
+
+# Обчислення загальної кількості хвилин
+answer = hours * minutes_per_hour
+```",,stop,gemma_sft_literal_pot,pot,True
+4c2249,N-DIVTEST,4,4,"```python
+# Використовуємо модуль fractions для точних обчислень
+from fractions import Fraction
+
+# Список чисел з умови задачі
+numbers = [372, 215, 894, 513, 244, 983, 318, 257]
+
+# Підрахунок кількості чисел, які діляться на 2
+count = 0
+for num in numbers:
+    # Перевіряємо, чи число ділиться на 2
+    if num % 2 == 0:
+        count += 1
+
+# Результат — кількість чисел, які діляться на 2
+answer = count
+```",,stop,gemma_sft_literal_pot,pot,True
+82fc5b,G-PERIM,16,16,"```python
+# Використовуємо модуль fractions для точних обчислень
+from fractions import Fraction
+
+# Периметр квадратної ділянки — це сума всіх сторін, тобто 4 сторони
+# Оскільки периметр дорівнює 64 м, то довжина кожної сторони буде 64 / 4
+
+# Обчислюємо довжину сторони
+side_length = Fraction(64) / Fraction(4)
+
+# Зберігаємо результат у змінну answer
+answer = side_length
+```",,stop,gemma_sft_literal_pot,pot,True
+501430,G-VOL,8,8,"```python
+# Об'єм прямокутного паралелепіпеда обчислюється за формулою: V = S * h, де S — площа основи, h — висота.
+# Щоб знайти висоту, потрібно поділити об'єм на площу основи: h = V / S.
+
+from fractions import Fraction
+
+# Дані з умови
+volume = Fraction('240')  # Об'єм паралелепіпеда
+area_base = Fraction('30')  # Площа основи
+
+# Обчислюємо висоту
+height = volume / area_base
+
+# Зберігаємо результат у змінну answer
+answer = height
+```",,stop,gemma_sft_literal_pot,pot,True
+d51560,U-TIME,772,772,"```python
+# Задача: Запиши в хвилинах: 12 год 52 хв.
+
+from fractions import Fraction
+
+# 1. Записуємо години і хвилини як Fraction
+hours = Fraction(12)
+minutes = Fraction(52)
+
+# 2. Обчислюємо загальну кількість хвилин
+# 1 година = 60 хвилин, тому множимо години на 60 і додаємо хвилини
+answer = hours * Fraction(60) + minutes
+```",,stop,gemma_sft_literal_pot,pot,True
+5b9a38,N-GCD,10,10,"```python
+# Імпортуємо клас Fraction для точних обчислень
+from fractions import Fraction
+
+# Записуємо числа з умови задачі як Fraction
+a = Fraction(70)
+b = Fraction(30)
+
+# Обчислюємо найбільший спільний дільник (НСД) чисел a і b
+# Використовуємо алгоритм Евкліда для обчислення НСД
+def gcd(x, y):
+    while y:
+        x, y = y, x % y
+    return x
+
+# Знаходимо НСД чисел 70 і 30
+answer = gcd(a, b)
+```",,stop,gemma_sft_literal_pot,pot,True
+d0b638,N-DIV-MULTI,303,303,"```python
+# Обчислюємо 606 : 2, де "":"" означає ділення
+# Записуємо числа у вигляді Fraction для точного обчислення
+# 606 — ціле число, 2 — ціле число
+
+from fractions import Fraction
+
+# Крок 1: Записуємо числа у вигляді Fraction
+numerator = Fraction(606)
+denominator = Fraction(2)
+
+# Крок 2: Виконуємо ділення
+answer = numerator / denominator
+```",,stop,gemma_sft_literal_pot,pot,True
+2c19d5,U-LEN,20,20,"```python
+# Переведення 2 дм у сантиметри
+# 1 дм = 10 см, тому множимо 2 на 10
+from fractions import Fraction
+
+# Вводимо дані з умови
+dm = Fraction('2')  # 2 дм
+
+# Обчислюємо кількість сантиметрів
+answer = dm * 10
+```",,stop,gemma_sft_literal_pot,pot,True
+a0bda4,F-REDUCE,7,7,"```python
+# Імпортуємо клас Fraction для точного обчислення дробів
+from fractions import Fraction
+
+# Задано дріб 140/200
+numerator = 140
+denominator = 200
+
+# Створюємо дріб за допомогою Fraction
+fraction = Fraction(numerator, denominator)
+
+# Скорочуємо дріб (Fraction автоматично здійснює скорочення)
+# Після скорочення дріб буде у формі чисельник/знаменник
+# Отримуємо чисельник скороченого дробу
+answer = fraction.numerator
+```",,stop,gemma_sft_literal_pot,pot,True
+bd085c,D-SUB,0.94,0.94,"```python
+# Обчислюємо вираз 3,54 - 2,6, використовуючи Fraction для точних обчислень
+
+from fractions import Fraction
+
+# Записуємо числа з умови у форматі Fraction, замінюючи кому на крапку
+a = Fraction('3.54')  # 3,54
+b = Fraction('2.6')   # 2,6
+
+# Виконуємо віднімання
+answer = a - b
+```",,stop,gemma_sft_literal_pot,pot,True
+c73833,N-ORDER,154,154,"```python
+# Обчислюємо вираз: 91 + 7 × 9
+
+# Використовуємо модуль fractions.Fraction для точних обчислень
+from fractions import Fraction
+
+# 1. Записуємо числа з умови у вигляді Fraction
+# 91 — ціле число, записуємо як є
+# 7 — ціле число, записуємо як є
+# 9 — ціле число, записуємо як є
+
+# 2. Виконуємо множення 7 × 9
+multiplication_result = Fraction(7) * Fraction(9)
+
+# 3. Додаємо результат до 91
+answer = Fraction(91) + multiplication_result
+```",,stop,gemma_sft_literal_pot,pot,True
+22a60b,D-ADD,9,9,"```python
+# Обчислюємо вираз 5,4 + 3,6 використовуючи Fraction для точних обчислень
+
+from fractions import Fraction
+
+# Записуємо числа з умови у форматі Fraction, замінюючи кому на крапку
+a = Fraction('5.4')
+b = Fraction('3.6')
+
+# Виконуємо додавання
+answer = a + b
+```",,stop,gemma_sft_literal_pot,pot,True
+bf3fc9,WORD-1,183,183,"```python
+# Задача: У пачці було 599 аркушів. Для малювання використали 416 аркушів. Скільки аркушів залишилося?
+
+from fractions import Fraction
+
+# Крок 1: Записуємо числа з умови у вигляді Fraction
+total_sheets = Fraction(599)  # загальна кількість аркушів
+used_sheets = Fraction(416)   # кількість використаних аркушів
+
+# Крок 2: Обчислюємо кількість аркушів, що залишилися
+answer = total_sheets - used_sheets
+```",,stop,gemma_sft_literal_pot,pot,True
+582ad4,EQ-ADD-SUB,17,17,"```python
+# Розв'яжемо рівняння x + 23 = 40
+# Крок 1: Запишемо числа з умови як Fraction
+# Число 23 — ціле, записуємо як є
+# Число 40 — ціле, записуємо як є
+
+from fractions import Fraction
+
+# Крок 2: Вирахуємо x, віднімаючи 23 від 40
+x = Fraction(40) - Fraction(23)
+
+# Крок 3: Збережемо результат у змінну answer
+answer = x
+```",,stop,gemma_sft_literal_pot,pot,True
+5c0dc6,MOTION,804,804,"```python
+# Використовуємо модуль fractions для точних обчислень
+from fractions import Fraction
+
+# Швидкість першого автобуса (км/год)
+speed1 = Fraction('78')
+
+# Швидкість другого автобуса (км/год)
+speed2 = Fraction('56')
+
+# Час до зустрічі (год)
+time = Fraction(6)
+
+# Обчислюємо загальну відстань, яку подолали автобуси разом
+# Відстань = швидкість * час
+distance1 = speed1 * time
+distance2 = speed2 * time
+
+# Початкова відстань між автобусами — це сума відстаней, які подолали автобуси
+answer = distance1 + distance2
+```",,stop,gemma_sft_literal_pot,pot,True
+02ebb8,N-MUL-MULTI,1881,1881,"```python
+# Обчисли: 19 × 99
+
+from fractions import Fraction
+
+# Записуємо числа з умови
+# 19 — ціле число, записуємо як є
+# 99 — ціле число, записуємо як є
+
+# Виконуємо множення
+answer = Fraction(19) * Fraction(99)
+```",,stop,gemma_sft_literal_pot,pot,True
+e6f1cf,N-DIV-MULTI,6802,6802,"```python
+# Обчислюємо 54416 : 8, де "":"" означає ділення
+# Записуємо числа у вигляді Fraction для точного обчислення
+# 54416 — ціле число, 8 — ціле число
+
+from fractions import Fraction
+
+# Крок 1: Записуємо числа у вигляді Fraction
+numerator = Fraction(54416)
+denominator = Fraction(8)
+
+# Крок 2: Виконуємо ділення
+answer = numerator / denominator
+```",,stop,gemma_sft_literal_pot,pot,True
+bd5bfe,G-VOL,7,7,"```python
+# Об'єм прямокутного паралелепіпеда обчислюється за формулою: V = S * h, де S — площа основи, h — висота.
+# Щоб знайти висоту, потрібно поділити об'єм на площу основи: h = V / S.
+
+from fractions import Fraction
+
+# Дані з умови
+volume = Fraction('84')  # Об'єм паралелепіпеда
+area_base = Fraction('12')  # Площа основи
+
+# Обчислюємо висоту
+height = volume / area_base
+
+# Зберігаємо результат у змінну answer
+answer = height
+```",,stop,gemma_sft_literal_pot,pot,True
+f0b2a5,N-DIVTEST,3,3,"```python
+# Використовуємо модуль fractions для точних обчислень
+from fractions import Fraction
+
+# Список чисел з умови задачі
+numbers = [250, 317, 243, 612, 948, 352, 420, 729]
+
+# Підрахунок кількості чисел, які діляться на 9
+count = 0
+for num in numbers:
+    # Перевіряємо, чи число ділиться на 9
+    if num % 9 == 0:
+        count += 1
+
+# Результат — кількість чисел, які діляться на 9
+answer = count
+```",,stop,gemma_sft_literal_pot,pot,True
+f87437,EQ-MUL,7,7,"```python
+# Розв'яжемо рівняння 63 : x = 9
+# Оскільки "":"" означає ділення, рівняння можна записати як 63 / x = 9
+# Щоб знайти x, потрібно поділити 63 на 9
+
+from fractions import Fraction
+
+# Записуємо числа з умови
+left_side = Fraction('63')  # Ліва частина рівняння
+right_side = Fraction('9')   # Права частина рівняння
+
+# Обчислюємо x = left_side / right_side
+answer = left_side / right_side
+```",,stop,gemma_sft_literal_pot,pot,True
+c6653c,F-MIXED,5,5,"```python
+# Використовуємо модуль fractions для точного обчислення дробів
+from fractions import Fraction
+
+# Задано неправильний дріб 52/9
+# 52 — це чисельник, 9 — це знаменник
+numerator = 52
+denominator = 9
+
+# Створюємо дріб за допомогою Fraction
+fraction = Fraction(numerator, denominator)
+
+# Виділяємо цілу частину дробу
+integer_part = fraction.numerator // fraction.denominator
+
+# Зберігаємо результат у змінну answer
+answer = integer_part
+```",,stop,gemma_sft_literal_pot,pot,True
+b33a09,G-AREA,12,12,"```python
+# Площа квадрата дорівнює 144 см². Знайди довжину сторони.
+# Площа квадрата обчислюється за формулою S = a², де a — довжина сторони.
+# Щоб знайти a, потрібно знайти квадратний корінь з площі.
+
+from fractions import Fraction
+
+# Площа квадрата
+area = Fraction('144')
+
+# Довжина сторони — це квадратний корінь з площі
+side_length = area ** Fraction(1, 2)
+
+# Збережемо результат у змінну answer
+answer = side_length
+```",,stop,gemma_sft_literal_pot,pot,True
+c414a1,F-REDUCE,4,4,"```python
+# Імпортуємо клас Fraction для точного обчислення дробів
+from fractions import Fraction
+
+# Задано дріб 20/80
+numerator = 20
+denominator = 80
+
+# Створюємо дріб за допомогою Fraction
+fraction = Fraction(numerator, denominator)
+
+# Скорочуємо дріб (Fraction автоматично здійснює скорочення)
+# Знаменник скороченого дробу — це знаменник отриманого Fraction
+answer = fraction.denominator
+```",,stop,gemma_sft_literal_pot,pot,True
+2c718e,G-VOL,4,4,"```python
+# Об'єм прямокутного паралелепіпеда обчислюється за формулою: V = S * h, де S — площа основи, h — висота.
+# Щоб знайти висоту, потрібно поділити об'єм на площу основи: h = V / S.
+
+from fractions import Fraction
+
+# Дані з умови
+volume = Fraction('280')  # Об'єм паралелепіпеда
+area_base = Fraction('70')  # Площа основи
+
+# Обчислюємо висоту
+height = volume / area_base
+
+# Зберігаємо результат у змінну answer
+answer = height
+```",,stop,gemma_sft_literal_pot,pot,True
+63a362,N-MUL-MULTI,10248,10248,"```python
+# Обчисли: 244 × 42
+
+from fractions import Fraction
+
+# Записуємо числа з умови
+a = Fraction('244')  # ціле число 244
+b = Fraction('42')   # ціле число 42
+
+# Виконуємо множення
+answer = a * b
+```",,stop,gemma_sft_literal_pot,pot,True
+959807,N-LCM,30,30,"```python
+# Імпортуємо клас Fraction для точних обчислень
+from fractions import Fraction
+
+# Записуємо числа з умови задачі як Fraction
+a = Fraction(15)
+b = Fraction(10)
+
+# Обчислюємо найменше спільне кратне (НСК) двох чисел
+# НСК можна знайти за формулою: НСК(a, b) = |a * b| / НСД(a, b)
+# Для цього використовуємо метод gcd (найбільший спільний дільник)
+from math import gcd
+
+# Обчислюємо НСД
+gcd_value = gcd(a.numerator, b.numerator)
+
+# Обчислюємо НСК
+lcm_value = (a * b) // gcd_value
+
+# Зберігаємо результат у змінну answer
+answer = lcm_value
+```",,stop,gemma_sft_literal_pot,pot,True
+609d6f,D-SUB,10.73,10.73,"```python
+# Обчислюємо вираз 27,53 - 16,8, використовуючи Fraction для точних обчислень
+
+from fractions import Fraction
+
+# Замінюємо кому на крапку для правильної інтерпретації десяткових дробів
+a = Fraction('27.53')
+b = Fraction('16.8')
+
+# Виконуємо віднімання
+answer = a - b
+```",,stop,gemma_sft_literal_pot,pot,True
+9b3be0,N-GCD,14,14,"```python
+# Імпортуємо клас Fraction для точних обчислень
+from fractions import Fraction
+
+# Записуємо числа з умови задачі як Fraction
+a = Fraction(112)
+b = Fraction(42)
+
+# Обчислюємо найбільший спільний дільник (НСД) чисел a і b
+# Використовуємо алгоритм Евкліда для обчислення НСД
+def gcd(x, y):
+    while y:
+        x, y = y, x % y
+    return x
+
+# Знаходимо НСД чисел 112 і 42
+answer = gcd(a, b)
+```",,stop,gemma_sft_literal_pot,pot,True
+cb07fc,MOTION,1116,1116,"```python
+# Використовуємо модуль fractions для точних обчислень
+from fractions import Fraction
+
+# Швидкість першого потяга (км/год)
+speed1 = Fraction('76')
+
+# Швидкість другого потяга (км/год)
+speed2 = Fraction('110')
+
+# Час до зустрічі (год)
+time = Fraction(6)
+
+# Обчислюємо загальну відстань, яку подолали потяги разом
+# Відстань = швидкість * час
+distance1 = speed1 * time
+distance2 = speed2 * time
+
+# Початкова відстань між ними — це сума відстаней, які подолали потяги
+answer = distance1 + distance2
+```",,stop,gemma_sft_literal_pot,pot,True
+5bc84a,D-MUL10,805600,805600,"```python
+# Обчислюємо 805,6 × 1000
+
+# Замінюємо кому на крапку для створення дробу
+# 805,6 → 805.6
+# 1000 — це ціле число, записуємо як є
+
+from fractions import Fraction
+
+# Перетворюємо десятковий дріб у Fraction
+num1 = Fraction('805.6')
+
+# Множимо на 1000
+answer = num1 * 1000
+```",,stop,gemma_sft_literal_pot,pot,True
+146b10,F-REDUCE,7,7,"```python
+# Імпортуємо клас Fraction для точного обчислення дробів
+from fractions import Fraction
+
+# Задано дріб 12/42
+numerator = 12
+denominator = 42
+
+# Створюємо дріб
+fraction = Fraction(numerator, denominator)
+
+# Скорочуємо дріб (Fraction автоматично здійснює скорочення)
+# Знаменник скороченого дробу — це знаменник отриманого Fraction
+answer = fraction.denominator
+```",,stop,gemma_sft_literal_pot,pot,True
+c6b667,U-LEN,50000,50000,"```python
+# Переведення 50 метрів у міліметри
+# 1 метр = 1000 міліметрів, тому множимо 50 на 1000
+
+from fractions import Fraction
+
+# Вводимо число 50 як ціле число
+number = 50
+
+# Множимо на 1000 для перетворення метрів у міліметри
+answer = number * 1000
+```",,stop,gemma_sft_literal_pot,pot,True
+15e5bc,N-MUL-MULTI,19314,19314,"```python
+# Обчисли: 333 × 58
+
+from fractions import Fraction
+
+# Записуємо числа з умови
+a = Fraction(333)  # Ціле число 333
+b = Fraction(58)   # Ціле число 58
+
+# Виконуємо множення
+answer = a * b
+```",,stop,gemma_sft_literal_pot,pot,True
+85bed1,N-ORDER,21,21,"```python
+# Обчислюємо вираз: 147 - 18 × 7
+
+# Використовуємо модуль fractions.Fraction для точних обчислень
+from fractions import Fraction
+
+# Записуємо числа з умови
+# 147 — ціле число, записуємо як є
+# 18 — ціле число, записуємо як є
+# 7 — ціле число, записуємо як є
+
+# Виконуємо множення 18 × 7
+multiplication_result = Fraction(18) * Fraction(7)
+
+# Виконуємо віднімання 147 - (18 × 7)
+answer = Fraction(147) - multiplication_result
+```",,stop,gemma_sft_literal_pot,pot,True
+e38161,WORD-2,470,470,"```python
+# Використовуємо модуль fractions для точних обчислень
+from fractions import Fraction
+
+# Довжина стрічки
+total_length = Fraction('898')
+
+# Відрізано першого разу
+first_cut = Fraction('197')
+
+# Відрізано другого разу
+second_cut = Fraction('231')
+
+# Обчислюємо залишок стрічки
+answer = total_length - first_cut - second_cut
+```",,stop,gemma_sft_literal_pot,pot,True
+48d459,AVG,42,42,"```python
+# Використовуємо модуль fractions для точних обчислень
+from fractions import Fraction
+
+# Крок 1: Записуємо кожне число з умови задачі як Fraction
+# Числа: 45, 48, 43, 32 — цілі числа, записуємо їх без змін
+a = Fraction(45)
+b = Fraction(48)
+c = Fraction(43)
+d = Fraction(32)
+
+# Крок 2: Обчислюємо суму чисел
+sum_numbers = a + b + c + d
+
+# Крок 3: Обчислюємо середнє арифметичне (сума ділиться на кількість чисел)
+answer = sum_numbers / Fraction(4)
+```",,stop,gemma_sft_literal_pot,pot,True
+836fe7,N-ORDER,144,144,"```python
+# Обчислюємо вираз: 48 + 12 × 8
+
+# Використовуємо модуль fractions.Fraction для точних обчислень
+from fractions import Fraction
+
+# Записуємо числа з умови
+# 48 — ціле число, записуємо як є
+# 12 — ціле число, записуємо як є
+# 8 — ціле число, записуємо як є
+
+# Виконуємо множення 12 × 8
+multiplication_result = Fraction(12) * Fraction(8)
+
+# Виконуємо додавання 48 + (12 × 8)
+answer = Fraction(48) + multiplication_result
+```",,stop,gemma_sft_literal_pot,pot,True
+4dd75f,N-ORDER,92,92,"```python
+# Обчислюємо вираз: 74 + 6 × 3
+
+# Використовуємо модуль fractions.Fraction для точних обчислень
+from fractions import Fraction
+
+# Записуємо числа з умови
+# 74 — ціле число, записуємо як є
+# 6 — ціле число, записуємо як є
+# 3 — ціле число, записуємо як є
+
+# Виконуємо множення 6 × 3
+multiplication_result = Fraction(6) * Fraction(3)
+
+# Виконуємо додавання 74 + (6 × 3)
+answer = Fraction(74) + multiplication_result
+```",,stop,gemma_sft_literal_pot,pot,True
+8df5db,F-REDUCE,5,5,"```python
+# Імпортуємо клас Fraction для точного обчислення дробів
+from fractions import Fraction
+
+# Задано дріб 30/72
+numerator = 30
+denominator = 72
+
+# Створюємо дріб за допомогою Fraction
+fraction = Fraction(numerator, denominator)
+
+# Скорочуємо дріб (Fraction автоматично здійснює скорочення)
+# Після скорочення дріб буде у формі чисельник/знаменник
+# Отримуємо чисельник скороченого дробу
+answer = fraction.numerator
+```",,stop,gemma_sft_literal_pot,pot,True
+2fec42,N-SUB-MULTI,685,685,"```python
+# Обчислюємо вираз 943 - 258
+# Всі числа записані як цілі, тому не потрібно використовувати Fraction
+# Виконуємо віднімання
+answer = 943 - 258
+```",,stop,gemma_sft_literal_pot,pot,True
+05458f,N-GCD,6,6,"```python
+# Імпортуємо клас Fraction для точних обчислень
+from fractions import Fraction
+
+# Записуємо числа з умови задачі як Fraction
+a = Fraction(30)
+b = Fraction(54)
+
+# Обчислюємо найбільший спільний дільник (НСД) чисел a і b
+# Використовуємо алгоритм Евкліда для обчислення НСД
+def gcd(x, y):
+    while y:
+        x, y = y, x % y
+    return x
+
+# Знаходимо НСД чисел 30 і 54
+answer = gcd(a, b)
+```",,stop,gemma_sft_literal_pot,pot,True
+95f19a,N-ADD-MULTI,744,744,"```python
+# Обчислюємо вираз 486 + 258
+# Всі числа записані як цілі, тому не потрібно використовувати Fraction
+# Додаємо числа за допомогою додавання
+answer = 486 + 258
+```",,stop,gemma_sft_literal_pot,pot,True
+dc6438,F-REDUCE,12,12,"```python
+# Імпортуємо клас Fraction для точних обчислень
+from fractions import Fraction
+
+# Задано дріб 12/48
+numerator = 12
+denominator = 48
+
+# Створюємо дріб за допомогою Fraction
+fraction = Fraction(numerator, denominator)
+
+# Найбільше число, на яке можна скоротити дріб — це найбільший спільний дільник (НСД) чисельника і знаменника
+# Використовуємо метод numerator.numerator і denominator.denominator для отримання чисельника і знаменника
+# НСД можна знайти за допомогою функції gcd (найбільший спільний дільник)
+from math import gcd
+
+# Обчислюємо НСД чисельника і знаменника
+gcd_value = gcd(numerator, denominator)
+
+# Найбільше число, на яке можна скоротити дріб — це НСД
+answer = gcd_value
+```",,stop,gemma_sft_literal_pot,pot,True
+19cada,N-MUL-MULTI,6336,6336,"```python
+# Обчисли: 88 × 72
+
+from fractions import Fraction
+
+# Записуємо числа з умови точно так, як вони задані
+# 88 — ціле число, записуємо як є
+# 72 — ціле число, записуємо як є
+
+# Виконуємо множення
+answer = Fraction(88) * Fraction(72)
+```",,stop,gemma_sft_literal_pot,pot,True
+8234ef,N-MUL-MULTI,1416,1416,"```python
+# Обчисли: 59 × 24
+
+from fractions import Fraction
+
+# Записуємо числа з умови
+# 59 — ціле число, записуємо як є
+# 24 — ціле число, записуємо як є
+
+# Виконуємо множення
+answer = Fraction(59) * Fraction(24)
+```",,stop,gemma_sft_literal_pot,pot,True
+80ab2e,N-DIVREM,27,27,"```python
+# Задача: Знайди неповну частку від ділення 83 на 3.
+
+from fractions import Fraction
+
+# Використовуємо Fraction для точного ділення
+# 83 — ціле число, записуємо як є
+# 3 — ціле число, записуємо як є
+# Ділимо 83 на 3, отримуємо дріб
+# Неповна частка — це ціла частина результату ділення
+result = Fraction(83, 3)
+
+# Отримуємо неповну частку, це ціла частина дробу
+answer = result.numerator // result.denominator
+```",,stop,gemma_sft_literal_pot,pot,True
+1f500d,N-SUB-MULTI,9,9,"```python
+# Обчислюємо вираз 715 - 706
+# Всі числа записані як цілі, тому не потрібно використовувати Fraction
+# Виконуємо віднімання
+answer = 715 - 706
+```",,stop,gemma_sft_literal_pot,pot,True
+f4039d,N-ROUND,22000,22000,"```python
+# Задача: Округли число 21816 до тисяч.
+
+# Число 21816 — ціле, записуємо його без змін
+number = 21816
+
+# Округлення до тисяч означає, що ми зменшуємо число до найближчого тисячного
+# Для цього ділимо число на 1000, округляємо до цілого, потім множимо на 1000
+answer = round(number / 1000) * 1000
+```",,stop,gemma_sft_literal_pot,pot,True
+ea1468,U-TIME,744,744,"```python
+# Задача: Запиши в хвилинах: 12 год 24 хв.
+
+from fractions import Fraction
+
+# 1. Записуємо години і хвилини як Fraction
+hours = Fraction(12)
+minutes = Fraction(24)
+
+# 2. Обчислюємо загальну кількість хвилин
+# 1 година = 60 хвилин, тому множимо години на 60 і додаємо хвилини
+answer = hours * Fraction(60) + minutes
+```",,stop,gemma_sft_literal_pot,pot,True
+7d0248,N-ORDER,31,31,"```python
+# Обчислюємо вираз: 22 + 3 × 3
+
+# Використовуємо модуль fractions.Fraction для точних обчислень
+from fractions import Fraction
+
+# Записуємо числа з умови
+# 22 — ціле число, записуємо як є
+# 3 — ціле число, записуємо як є
+# 3 — ціле число, записуємо як є
+
+# Виконуємо множення 3 × 3
+multiplication_result = Fraction(3) * Fraction(3)
+
+# Виконуємо додавання 22 + (3 × 3)
+answer = Fraction(22) + multiplication_result
+```",,stop,gemma_sft_literal_pot,pot,True
+185251,N-DIV-MULTI,905,905,"```python
+# Обчислюємо 2715 : 3, де "":"" означає ділення
+# Записуємо числа у вигляді Fraction для точного обчислення
+# 2715 — ціле число, 3 — ціле число
+
+from fractions import Fraction
+
+# Крок 1: Записуємо числа у вигляді Fraction
+numerator = Fraction(2715)
+denominator = Fraction(3)
+
+# Крок 2: Виконуємо ділення
+answer = numerator / denominator
+```",,stop,gemma_sft_literal_pot,pot,True
+57c7f4,F-REDUCE,10,10,"```python
+# Імпортуємо клас Fraction для точного обчислення дробів
+from fractions import Fraction
+
+# Записуємо чисельник і знаменник дробу 150/165 як Fraction
+numerator = Fraction(150)
+denominator = Fraction(165)
+
+# Скорочуємо дріб, ділячи чисельник і знаменник на їхній НСД
+# Fraction автоматично здійснює ділення і скорочення дробу
+simplified_fraction = numerator / denominator
+
+# Отримуємо чисельник скороченого дробу
+answer = simplified_fraction.numerator
+```",,stop,gemma_sft_literal_pot,pot,True
+9c6396,D-MUL10,463/500,463/500,"```python
+# Обчислюємо 926 : 1000, де "":"" означає ділення
+# Записуємо числа у вигляді Fraction для точного обчислення
+# 926 — ціле число, 1000 — ціле число
+
+from fractions import Fraction
+
+# Крок 1: Записуємо числа у вигляді Fraction
+numerator = Fraction(926)
+denominator = Fraction(1000)
+
+# Крок 2: Виконуємо ділення
+answer = numerator / denominator
+```",,stop,gemma_sft_literal_pot,pot,True
+5ec8df,EQ-MUL,324,324,"```python
+# Розв'яжемо рівняння x : 12 = 27, де "":"" означає ділення
+# Рівняння можна записати як x / 12 = 27
+# Щоб знайти x, помножимо обидві частини на 12
+
+from fractions import Fraction
+
+# Записуємо числа з умови
+right_side = Fraction('27')  # Права частина рівняння
+denominator = Fraction('12')  # Знаменник
+
+# Обчислюємо x, множачи обидві частини на знаменник
+x = right_side * denominator
+
+# Зберігаємо результат у змінну answer
+answer = x
+```",,stop,gemma_sft_literal_pot,pot,True
+71074e,MOTION,63,63,"```python
+# Використовуємо модуль fractions для точних обчислень
+from fractions import Fraction
+
+# Дані з умови задачі
+distance = Fraction('252')  # відстань в км
+time = Fraction(4)           # час в годинах
+
+# Швидкість — це відстань, поділена на час
+answer = distance / time
+```",,stop,gemma_sft_literal_pot,pot,True
+0412b9,EQ-MUL,4,4,"```python
+# Розв'яжемо рівняння 20 : x = 5
+# Оскільки "":"" означає ділення, рівняння можна записати як 20 / x = 5
+# Щоб знайти x, потрібно поділити 20 на 5
+
+from fractions import Fraction
+
+# Записуємо числа з умови
+left_side = Fraction('20')  # Ліва частина рівняння
+right_side = Fraction('5')  # Права частина рівняння
+
+# Розв'язуємо рівняння: x = left_side / right_side
+answer = left_side / right_side
+```",,stop,gemma_sft_literal_pot,pot,True
+cf69ce,F-REDUCE,1,1,"```python
+# Імпортуємо клас Fraction для точного обчислення дробів
+from fractions import Fraction
+
+# Задано дріб 4/12
+numerator = 4
+denominator = 12
+
+# Створюємо дріб за допомогою Fraction
+fraction = Fraction(numerator, denominator)
+
+# Скорочуємо дріб (Fraction автоматично здійснює скорочення)
+# Після скорочення дріб буде у формі чисельник/знаменник
+# Отримуємо чисельник скороченого дробу
+answer = fraction.numerator
+```",,stop,gemma_sft_literal_pot,pot,True
+8ff59c,N-ROUND,599700,599700,"```python
+# Задача: Округли число 599659 до сотень.
+
+# Оскільки число 599659 є цілим, ми можемо працювати з ним без дробової частини.
+# Для округлення до сотень потрібно:
+# 1. Поділити число на 100, отримати залишок.
+# 2. Округлити результат до найближчого цілого.
+# 3. Помножити на 100, щоб отримати число, округлене до сотень.
+
+from fractions import Fraction
+
+# Вхідне число
+number = 599659
+
+# Округлення до сотень
+rounded_number = round(number / 100) * 100
+
+# Збереження результату у змінну answer
+answer = rounded_number
+```",,stop,gemma_sft_literal_pot,pot,True
+c81306,N-SUB-MULTI,175,175,"```python
+# Обчислюємо вираз: 321 - 146
+# Всі числа записані як цілі, тому не потрібно використовувати Fraction
+# Виконуємо віднімання
+answer = 321 - 146
+```",,stop,gemma_sft_literal_pot,pot,True
+fe224c,N-POWER,30,30,"```python
+# Обчислюємо вираз: 4² + 14
+
+from fractions import Fraction
+
+# 4² — це 4 помножене на 4
+square_of_4 = 4 * 4
+
+# Додаємо 14 до результату
+answer = square_of_4 + 14
+```",,stop,gemma_sft_literal_pot,pot,True
+160098,P-PCT,68,68,"```python
+# Використовуємо модуль fractions для точних обчислень
+from fractions import Fraction
+
+# Довжина маршруту (в кілометрах)
+total_distance = Fraction('170')
+
+# Відсоток пройденого маршруту
+percentage_completed = Fraction('40')
+
+# Обчислюємо відстань, яку туристи пройшли
+# Формула: (відсоток / 100) * загальна відстань
+distance_covered = (percentage_completed / Fraction('100')) * total_distance
+
+# Зберігаємо результат у змінну answer
+answer = distance_covered
+```",,stop,gemma_sft_literal_pot,pot,True
+6f797e,N-DIVTEST,4,4,"```python
+# Використовуємо модуль fractions для точних обчислень
+from fractions import Fraction
+
+# Список чисел з умови задачі
+numbers = [428, 145, 855, 464, 367, 745, 520, 997]
+
+# Підрахунок кількості чисел, які діляться на 5
+count = 0
+for num in numbers:
+    # Перевіряємо, чи число ділиться на 5
+    if num % 5 == 0:
+        count += 1
+
+# Результат — кількість чисел, які діляться на 5
+answer = count
+```",,stop,gemma_sft_literal_pot,pot,True
+c846f7,N-LCM,80,80,"```python
+# Імпортуємо клас Fraction для точних обчислень
+from fractions import Fraction
+
+# Записуємо числа з умови задачі як Fraction
+a = Fraction(16)
+b = Fraction(10)
+
+# Обчислюємо найменше спільне кратне (НСК) двох чисел
+# НСК можна знайти за формулою: НСК(a, b) = |a * b| / НСД(a, b)
+# Для цього використовуємо метод gcd (найбільший спільний дільник)
+from math import gcd
+
+# Обчислюємо НСД
+gcd_value = gcd(a.numerator, b.numerator)
+
+# Обчислюємо НСК
+lcm_value = (a * b) // gcd_value
+
+# Зберігаємо результат у змінну answer
+answer = lcm_value
+```",,stop,gemma_sft_literal_pot,pot,True
+16a3d8,MOTION,52,52,"```python
+# Використовуємо модуль fractions для точних обчислень
+from fractions import Fraction
+
+# Дані з умови задачі
+distance = Fraction('104')  # відстань в км
+time = Fraction(2)           # час в годинах
+
+# Швидкість — це відстань, поділена на час
+answer = distance / time
+```",,stop,gemma_sft_literal_pot,pot,True
+52cdc0,U-MASS,13700,13700,"```python
+# Задача: Запиши в кілограмах: 13 т 700 кг
+
+# 1. 1 тонна = 1000 кілограмів
+# 2. Множимо 13 тонн на 1000, щоб отримати кілограми
+# 3. Додаємо 700 кг
+
+from fractions import Fraction
+
+# 13 тонн
+tons = Fraction(13)
+# 700 кг
+kg = Fraction(700)
+
+# Обчислюємо кілограми
+answer = tons * Fraction(1000) + kg
+```",,stop,gemma_sft_literal_pot,pot,True
+4bcb0e,U-TIME,1066,1066,"```python
+# Задача: Запиши в хвилинах: 17 год 46 хв.
+
+from fractions import Fraction
+
+# 1. Перетворимо години в хвилини: 17 год * 60 хв/год
+hours_to_minutes = Fraction(17) * Fraction(60)
+
+# 2. Додаємо хвилини
+total_minutes = hours_to_minutes + Fraction(46)
+
+# answer — це результат обчислення
+answer = total_minutes
+```",,stop,gemma_sft_literal_pot,pot,True
+d325ec,N-GCD,15,15,"```python
+# Імпортуємо клас Fraction для точних обчислень
+from fractions import Fraction
+
+# Записуємо числа з умови задачі як Fraction
+a = Fraction(60)
+b = Fraction(75)
+
+# Обчислюємо найбільший спільний дільник (НСД) чисел a і b
+# Використовуємо алгоритм Евкліда для обчислення НСД
+def gcd(x, y):
+    while y:
+        x, y = y, x % y
+    return x
+
+# Знаходимо НСД чисел 60 і 75
+answer = gcd(a, b)
+```",,stop,gemma_sft_literal_pot,pot,True
+d3ff77,U-MASS,56000,56000,"```python
+# Переведення 56 кг у грами
+# 1 кг = 1000 г, тому множимо 56 на 1000
+
+from fractions import Fraction
+
+# Записуємо число 56 як ціле число
+kg = 56
+
+# Множимо на 1000, щоб отримати грами
+answer = kg * 1000
+```",,stop,gemma_sft_literal_pot,pot,True
+0452cb,U-LEN,1234,1234,"```python
+# Використовуємо модуль fractions для точних обчислень
+from fractions import Fraction
+
+# 1. Перетворюємо метри в сантиметри: 12 м = 12 * 100 см
+metres = Fraction(12)
+centimetres_from_metres = metres * Fraction(100)
+
+# 2. Додаємо сантиметри з сантиметрів
+centimetres_from_centimetres = centimetres_from_metres + Fraction(34)
+
+# Результат — це загальна кількість сантиметрів
+answer = centimetres_from_centimetres
+```",,stop,gemma_sft_literal_pot,pot,True
+dd9a7e,N-DIVTEST,3,3,"```python
+# Використовуємо модуль fractions для точних обчислень
+from fractions import Fraction
+
+# Список чисел з умови задачі
+numbers = [159, 622, 772, 415, 732, 699, 395, 645]
+
+# Підрахунок кількості чисел, які діляться на 2
+count = 0
+for num in numbers:
+    # Перевіряємо, чи число ділиться на 2
+    if num % 2 == 0:
+        count += 1
+
+# Результат — кількість чисел, які діляться на 2
+answer = count
+```",,stop,gemma_sft_literal_pot,pot,True
+e0ce74,U-LEN,250,250,"```python
+# Переведення 25 дм у сантиметри
+# 1 дм = 10 см, тому множимо 25 на 10
+from fractions import Fraction
+
+# Записуємо число 25 як ціле число
+dm = 25
+
+# Множимо на 10, щоб отримати сантиметри
+answer = dm * 10
+```",,stop,gemma_sft_literal_pot,pot,True
+69fd7f,N-DIVTEST,3,3,"```python
+# Використовуємо модуль fractions для точних обчислень
+from fractions import Fraction
+
+# Список чисел з умови задачі
+numbers = [725, 157, 777, 355, 890, 684, 422, 781]
+
+# Підрахунок кількості чисел, які діляться на 5
+count = 0
+for num in numbers:
+    # Перевіряємо, чи число ділиться на 5
+    if num % 5 == 0:
+        count += 1
+
+# Результат — кількість чисел, які діляться на 5
+answer = count
+```",,stop,gemma_sft_literal_pot,pot,True
+a981dd,N-DIVREM,7,7,"```python
+# Задача: Знайди остачу від ділення 183 на 11
+
+from fractions import Fraction
+
+# Вводимо числа з умови
+dividend = Fraction(183)  # Ділене
+divisor = Fraction(11)    # Дільник
+
+# Обчислюємо остачу від ділення
+# Остача = ділене - (дільник * (ділене // дільник))
+quotient = dividend // divisor
+remainder = dividend - (divisor * quotient)
+
+# Зберігаємо результат у змінну answer
+answer = remainder
+```",,stop,gemma_sft_literal_pot,pot,True
+9297d6,N-MUL-MULTI,23016,23016,"```python
+# Обчисли: 411 × 56
+
+from fractions import Fraction
+
+# Записуємо числа з умови
+a = Fraction('411')  # ціле число 411
+b = Fraction('56')   # ціле число 56
+
+# Виконуємо множення
+answer = a * b
+```",,stop,gemma_sft_literal_pot,pot,True
+330d80,EQ-MUL,8,8,"```python
+# Розв'яжемо рівняння 88 : x = 11
+# Оскільки ділення записано як :, то рівняння можна записати як 88 / x = 11
+# Щоб знайти x, потрібно поділити 88 на 11
+
+from fractions import Fraction
+
+# Записуємо числа з умови
+left_side = Fraction('88')  # 88
+right_side = Fraction('11')  # 11
+
+# Розв'язуємо рівняння: x = left_side / right_side
+answer = left_side / right_side
+```",,stop,gemma_sft_literal_pot,pot,True
+a4e03f,N-MUL-MULTI,8281,8281,"```python
+# Обчисли: 169 × 49
+
+from fractions import Fraction
+
+# Записуємо числа з умови
+# 169 — ціле число, записуємо як є
+# 49 — ціле число, записуємо як є
+
+# Виконуємо множення
+answer = Fraction(169) * Fraction(49)
+```",,stop,gemma_sft_literal_pot,pot,True
+c44de1,N-DIV-MULTI,4004,4004,"```python
+# Обчислюємо 20020 : 5, де "":"" означає ділення
+# Записуємо числа у вигляді Fraction для точного обчислення
+# 20020 — ціле число, 5 — ціле число
+
+from fractions import Fraction
+
+# Крок 1: Записуємо числа у вигляді Fraction
+numerator = Fraction(20020)
+denominator = Fraction(5)
+
+# Крок 2: Виконуємо ділення
+answer = numerator / denominator
+```",,stop,gemma_sft_literal_pot,pot,True
+e6c62f,G-AREA,16,16,"```python
+# Площа квадратного аркуша дорівнює 256 см². Знайди довжину сторони.
+# Площа квадрата обчислюється за формулою S = a², де a — довжина сторони.
+# Щоб знайти a, потрібно виконати ділення: a = √S.
+
+from fractions import Fraction
+
+# Площа квадрата
+area = Fraction('256')
+
+# Довжина сторони — це квадратний корінь з площі
+side_length = area ** Fraction(1, 2)
+
+# Збережемо результат у змінну answer
+answer = side_length
+```",,stop,gemma_sft_literal_pot,pot,True
+c1453d,N-ORDER,132,132,"```python
+# Обчислюємо вираз: 90 + 7 × 6
+
+# Використовуємо модуль fractions.Fraction для точних обчислень
+from fractions import Fraction
+
+# 90 — це ціле число, записуємо як є
+a = Fraction(90)
+
+# 7 — це ціле число, записуємо як є
+b = Fraction(7)
+
+# 6 — це ціле число, записуємо як є
+c = Fraction(6)
+
+# Виконуємо множення 7 × 6
+product = b * c
+
+# Виконуємо додавання 90 + (7 × 6)
+answer = a + product
+```",,stop,gemma_sft_literal_pot,pot,True
+02f0ee,N-ADD-MULTI,1633,1633,"```python
+# Обчислюємо вираз 806 + 827
+# Всі числа записані як цілі, тому не потрібно використовувати Fraction
+# Додаємо числа за допомогою додавання
+answer = 806 + 827
+```",,stop,gemma_sft_literal_pot,pot,True
+3c981c,N-GCD,16,16,"```python
+# Імпортуємо клас Fraction для точних обчислень
+from fractions import Fraction
+
+# Записуємо числа з умови задачі як Fraction
+a = Fraction(80)
+b = Fraction(112)
+
+# Обчислюємо найбільший спільний дільник (НСД) чисел a і b
+# Використовуємо алгоритм Евкліда для обчислення НСД
+def gcd(x, y):
+    while y:
+        x, y = y, x % y
+    return x
+
+# Знаходимо НСД чисел a і b
+answer = gcd(a, b)
+```",,stop,gemma_sft_literal_pot,pot,True
+45e8f7,D-SUB,15.72,15.72,"```python
+# Обчислюємо вираз 17,12 - 1,4, використовуючи Fraction для точних обчислень
+
+from fractions import Fraction
+
+# Замінюємо кому на крапку для правильної інтерпретації десяткових дробів
+a = Fraction('17.12')
+b = Fraction('1.4')
+
+# Виконуємо віднімання
+answer = a - b
+```",,stop,gemma_sft_literal_pot,pot,True
+2dd9de,G-VOL,64,64,"```python
+# Об'єм куба обчислюється за формулою V = a³, де a — довжина ребра куба
+# У задачі ребро куба дорівнює 4 метри, тому об'єм буде 4 * 4 * 4
+
+from fractions import Fraction
+
+# Ребро куба
+edge = Fraction('4')
+
+# Об'єм куба
+answer = edge * edge * edge
+```",,stop,gemma_sft_literal_pot,pot,True
+b21e45,F-MIXED,5/6,5/6,"```python
+# Імпортуємо клас Fraction для точних обчислень
+from fractions import Fraction
+
+# Вихідний неправильний дріб 47/6
+numerator = 47
+denominator = 6
+
+# Обчислюємо цілу частину неправильного дробу
+whole_part = numerator // denominator
+
+# Обчислюємо залишок для дробової частини
+remainder = numerator % denominator
+
+# Створюємо дробову частину
+fraction_part = Fraction(remainder, denominator)
+
+# Визначаємо відповідь — дробова частина неправильного дробу
+answer = fraction_part
+```",,stop,gemma_sft_literal_pot,pot,True
+039e25,D-ADD,19.1,19.1,"```python
+# Обчислюємо вираз 9,6 + 9,5, використовуючи Fraction для точних обчислень
+
+from fractions import Fraction
+
+# Записуємо числа з умови у форматі Fraction, замінюючи кому на крапку
+a = Fraction('9.6')
+b = Fraction('9.5')
+
+# Виконуємо додавання
+answer = a + b
+```",,stop,gemma_sft_literal_pot,pot,True
+4c8da3,N-MUL-MULTI,4838,4838,"```python
+# Обчисли: 59 × 82
+
+from fractions import Fraction
+
+# Записуємо числа з умови
+# 59 — ціле число, записуємо як є
+# 82 — ціле число, записуємо як є
+
+# Виконуємо множення
+answer = Fraction(59) * Fraction(82)
+```",,stop,gemma_sft_literal_pot,pot,True
+f69e75,N-POWER,234,234,"```python
+# Обчислюємо 3⁵ - 9
+# 3⁵ — це 3 помножене на себе 5 разів
+# 9 — це ціле число, записуємо як є
+# Використовуємо Fraction для точних обчислень
+
+from fractions import Fraction
+
+# Обчислюємо 3⁵
+cube_of_3 = 3 ** 5
+
+# Віднімаємо 9
+answer = cube_of_3 - 9
+```",,stop,gemma_sft_literal_pot,pot,True
+f7a366,N-ROUND,907000,907000,"```python
+# Задача: Округли число 906647 до тисяч.
+
+# Оскільки число 906647 є цілим, ми можемо працювати з ним без дробової частини.
+# Для округлення до тисяч потрібно:
+# 1. Поділити число на 1000
+# 2. Округлити результат до найближчого цілого
+# 3. Помножити результат на 1000
+
+from fractions import Fraction
+
+# Вхідне число
+number = 906647
+
+# Округлення до тисяч
+rounded_number = round(number / 1000) * 1000
+
+# Збереження результату у змінну answer
+answer = rounded_number
+```",,stop,gemma_sft_literal_pot,pot,True
+301d28,G-AREA,23,23,"```python
+# Площа квадрата дорівнює 529 см². Знайди довжину сторони.
+# Площа квадрата обчислюється за формулою S = a², де a — довжина сторони.
+# Щоб знайти a, потрібно знайти квадратний корінь з площі.
+
+from fractions import Fraction
+
+# Площа квадрата
+area = Fraction('529')
+
+# Довжина сторони — це квадратний корінь з площі
+side_length = area ** Fraction(1, 2)
+
+# Збережемо результат у змінну answer
+answer = side_length
+```",,stop,gemma_sft_literal_pot,pot,True
+f2bdfe,D-MUL10,4.661,4.661,"```python
+# Обчислюємо 466,1 : 100, де "":"" означає ділення
+# Замінюємо кому на крапку для використання в Fraction
+# Використовуємо Fraction для точного ділення
+
+from fractions import Fraction
+
+# Перетворюємо 466,1 в Fraction
+numerator = Fraction('466.1')
+
+# Ділимо на 100
+answer = numerator / 100
+```",,stop,gemma_sft_literal_pot,pot,True
+aea3ba,EQ-ADD-SUB,346,346,"```python
+# Розв'яжемо рівняння x - 80 = 266
+# Крок 1: Запишемо числа з умови як Fraction
+# 80 — ціле число, 266 — ціле число
+
+from fractions import Fraction
+
+# Крок 2: Додамо 80 до обох частин рівняння, щоб знайти x
+x = Fraction(266) + Fraction(80)
+
+# Крок 3: Збережемо результат у змінну answer
+answer = x
+```",,stop,gemma_sft_literal_pot,pot,True
+858508,WORD-1,416,416,"```python
+# Задача: Один зошит коштує 52 грн. Скільки гривень треба заплатити за 8 зошитів?
+
+from fractions import Fraction
+
+# Ціна одного зошита
+price_per_notebook = Fraction('52')
+
+# Кількість зошитів
+number_of_notebooks = Fraction(8)
+
+# Обчислюємо загальну вартість: ціна одного зошита * кількість зошитів
+answer = price_per_notebook * number_of_notebooks
+```",,stop,gemma_sft_literal_pot,pot,True
+db813e,N-SUB-MULTI,227,227,"```python
+# Обчислюємо вираз: 332 - 105
+# Всі числа записані як цілі, тому не потрібно використовувати Fraction
+# Виконуємо віднімання
+answer = 332 - 105
+```",,stop,gemma_sft_literal_pot,pot,True
+ce1075,D-ADD,12.2,12.2,"```python
+# Обчислюємо вираз 6,3 + 5,9 використовуючи Fraction для точних обчислень
+
+from fractions import Fraction
+
+# Записуємо числа з умови у форматі Fraction, замінюючи кому на крапку
+a = Fraction('6.3')  # 6,3 у форматі Python
+b = Fraction('5.9')  # 5,9 у форматі Python
+
+# Виконуємо додавання
+answer = a + b
+```",,stop,gemma_sft_literal_pot,pot,True
+6c34a5,AVG,29,29,"```python
+# Використовуємо модуль fractions для точних обчислень
+from fractions import Fraction
+
+# Додаємо всі температури, які задано в умові
+# 24 °C — ціле число, записуємо як є
+# 27 °C — ціле число, записуємо як є
+# 30 °C — ціле число, записуємо як є
+# 35 °C — ціле число, записуємо як є
+
+# Обчислюємо середню температуру: сума температур / кількість днів
+# Сума температур: 24 + 27 + 30 + 35
+# Кількість днів: 4
+
+# Використовуємо Fraction для точного ділення
+total_temperature = Fraction(24) + Fraction(27) + Fraction(30) + Fraction(35)
+number_of_days = Fraction(4)
+
+# Обчислюємо середню температуру
+answer = total_temperature / number_of_days
+```",,stop,gemma_sft_literal_pot,pot,True
+e5eab8,EQ-MUL,27,27,"```python
+# Розв'яжемо рівняння 14 × x = 378
+# Щоб знайти x, потрібно поділити обидві частини на 14
+
+from fractions import Fraction
+
+# Записуємо числа з умови
+# 14 — ціле число, записуємо як є
+# 378 — ціле число, записуємо як є
+
+# Обчислюємо x = 378 / 14
+x = Fraction(378, 14)
+
+# Зберігаємо результат у змінну answer
+answer = x
+```",,stop,gemma_sft_literal_pot,pot,True
+821be2,D-SUB,6.19,6.19,"```python
+# Обчислюємо вираз 10,99 - 4,8, використовуючи Fraction для точних обчислень
+
+from fractions import Fraction
+
+# Замінюємо кому на крапку для правильної інтерпретації десяткових дробів
+a = Fraction('10.99')
+b = Fraction('4.8')
+
+# Виконуємо віднімання
+answer = a - b
+```",,stop,gemma_sft_literal_pot,pot,True
+4a939d,N-DIVREM,24,24,"```python
+# Задача: Знайди неповну частку від ділення 193 на 8.
+
+from fractions import Fraction
+
+# Шаг 1: Записуємо числа з умови у вигляді Fraction
+# Число 193 — ціле, записуємо як Fraction(193, 1)
+# Число 8 — ціле, записуємо як Fraction(8, 1)
+
+# Шаг 2: Виконуємо ділення 193 на 8
+# Ділення виконується за допомогою оператора /
+result = Fraction(193, 1) / Fraction(8, 1)
+
+# Шаг 3: Отримуємо неповну частку від ділення
+# Неповна частка — це ціла частина результату ділення
+answer = result.numerator // result.denominator
+```",,stop,gemma_sft_literal_pot,pot,True
+c1611e,U-MASS,210,2100,"```python
+# Переведення тонн у центнери
+# 1 тонна = 1000 кг
+# 1 центнер = 100 кг
+# Отже, 1 тонна = 100 центнерів
+
+from fractions import Fraction
+
+# Вхідні дані
+tons = Fraction('21')  # 21 тонна
+
+# Обчислення
+answer = tons * Fraction(100)  # 1 тонна = 100 центнерів
+```",,stop,gemma_sft_literal_pot,pot,False
+5b3158,N-LCM,180,180,"```python
+# Імпортуємо клас Fraction для точних обчислень
+from fractions import Fraction
+
+# Записуємо числа з умови задачі як Fraction
+a = Fraction(36)
+b = Fraction(45)
+
+# Обчислюємо найменше спільне кратне (НСК) двох чисел
+# НСК можна знайти за формулою: НСК(a, b) = |a * b| / НСД(a, b)
+# Для цього використовуємо метод gcd (найбільший спільний дільник)
+from math import gcd
+
+# Обчислюємо НСД
+gcd_value = gcd(a.numerator, b.numerator)
+
+# Обчислюємо НСК
+lcm_value = (a * b) // gcd_value
+
+# Зберігаємо результат у змінну answer
+answer = lcm_value
+```",,stop,gemma_sft_literal_pot,pot,True
+76542d,D-MUL10,207/10,207/10,"```python
+# Обчислюємо 207 : 10, де "":"" означає ділення
+# Записуємо числа у вигляді Fraction для точного обчислення
+# 207 — ціле число, 10 — ціле число
+
+from fractions import Fraction
+
+# Крок 1: Записуємо числа у вигляді Fraction
+numerator = Fraction(207)
+denominator = Fraction(10)
+
+# Крок 2: Виконуємо ділення
+answer = numerator / denominator
+```",,stop,gemma_sft_literal_pot,pot,True
+24921c,F-REDUCE,4,4,"```python
+# Імпортуємо клас Fraction для точних обчислень
+from fractions import Fraction
+
+# Задано дріб 4/16
+numerator = 4
+denominator = 16
+
+# Створюємо дріб
+fraction = Fraction(numerator, denominator)
+
+# Скорочуємо дріб (Fraction автоматично здійснює скорочення)
+# Знаменник скороченого дробу — це знаменник отриманого Fraction
+answer = fraction.denominator
+```",,stop,gemma_sft_literal_pot,pot,True
+bcc1a9,N-MUL-MULTI,4992,4992,"```python
+# Обчисли: 96 × 52
+
+from fractions import Fraction
+
+# Записуємо числа з умови
+# 96 — ціле число, записуємо як є
+# 52 — ціле число, записуємо як є
+
+# Виконуємо множення
+answer = Fraction(96) * Fraction(52)
+```",,stop,gemma_sft_literal_pot,pot,True
+1206be,D-MUL10,69/5,69/5,"```python
+# Обчислюємо 138 : 10, де "":"" означає ділення
+# Записуємо числа у вигляді Fraction для точного обчислення
+# 138 — ціле число, 10 — ціле число
+
+from fractions import Fraction
+
+# Крок 1: Записуємо числа у вигляді Fraction
+numerator = Fraction(138)
+denominator = Fraction(10)
+
+# Крок 2: Виконуємо ділення
+answer = numerator / denominator
+```",,stop,gemma_sft_literal_pot,pot,True
+82a8c7,D-ADD,17,17,"```python
+# Обчислюємо вираз 8,7 + 8,3 використовуючи Fraction для точних обчислень
+
+from fractions import Fraction
+
+# Записуємо кожне число з умови у вигляді Fraction, замінюючи кому на крапку
+a = Fraction('8.7')  # 8,7 у форматі Python
+b = Fraction('8.3')  # 8,3 у форматі Python
+
+# Виконуємо додавання
+answer = a + b
+```",,stop,gemma_sft_literal_pot,pot,True
+de1164,AVG,58,58,"```python
+# Використовуємо модуль fractions для точних обчислень
+from fractions import Fraction
+
+# Довжини тіні в сантиметрах (записані як Fraction)
+lengths = [
+    Fraction('52'),     # 52 см
+    Fraction('53'),     # 53 см
+    Fraction('64'),     # 64 см
+    Fraction('63')      # 63 см
+]
+
+# Обчислюємо середню довжину тіні: сума довжин ділена на кількість днів
+total = sum(lengths)
+count = Fraction(len(lengths))
+average = total / count
+
+# Зберігаємо результат у змінну answer
+answer = average
+```",,stop,gemma_sft_literal_pot,pot,True
+538689,F-MIXED,12,12,"```python
+# Використовуємо модуль fractions для точного обчислення дробів
+from fractions import Fraction
+
+# Задано неправильний дріб 145/12
+# 145 — це чисельник, 12 — це знаменник
+numerator = 145
+denominator = 12
+
+# Створюємо дріб за допомогою Fraction
+fraction = Fraction(numerator, denominator)
+
+# Виділяємо цілу частину дробу
+integer_part = fraction.numerator // fraction.denominator
+
+# Зберігаємо результат у змінну answer
+answer = integer_part
+```",,stop,gemma_sft_literal_pot,pot,True
+1a6688,N-LCM,160,160,"```python
+# Імпортуємо клас Fraction для точних обчислень
+from fractions import Fraction
+
+# Записуємо числа з умови задачі як Fraction
+a = Fraction(40)
+b = Fraction(32)
+
+# Обчислюємо найменше спільне кратне (НСК) двох чисел
+# НСК можна знайти за формулою: НСК(a, b) = |a * b| / НСД(a, b)
+# Для цього використовуємо метод gcd (найбільший спільний дільник)
+from math import gcd
+
+# Обчислюємо НСД
+gcd_value = gcd(a.numerator, b.numerator)
+
+# Обчислюємо НСК
+lcm_value = (a * b) // gcd_value
+
+# Зберігаємо результат у змінну answer
+answer = lcm_value
+```",,stop,gemma_sft_literal_pot,pot,True
+f0437d,P-PCT,760,38/5,"```python
+# Задача: Знижка становить 25% від ціни, і це 190 грн. Скільки гривень коштував товар без знижки?
+
+from fractions import Fraction
+
+# Знижка становить 25%, тобто 25% від ціни = 190 грн
+# Щоб знайти ціну без знижки, потрібно поділити 190 на 25% (або 0.25)
+
+# Перетворюємо 25% в дріб
+discount_percentage = Fraction(25)
+
+# Обчислюємо ціну без знижки
+price_without_discount = Fraction(190) / discount_percentage
+
+# Зберігаємо результат у змінну answer
+answer = price_without_discount
+```",,stop,gemma_sft_literal_pot,pot,False
+571635,N-POWER,324,324,"```python
+# Обчисли: 18²
+
+from fractions import Fraction
+
+# Записуємо число 18 як ціле число
+number = 18
+
+# Обчислюємо квадрат числа 18
+answer = number ** 2
+```",,stop,gemma_sft_literal_pot,pot,True
+30092c,P-PCT,558,558,"```python
+# Задача: Знайди 75% від числа 744
+
+from fractions import Fraction
+
+# 1. Записуємо число 744 як ціле число
+number = 744
+
+# 2. Записуємо 75% як дріб (75/100)
+percentage = Fraction(75, 100)
+
+# 3. Обчислюємо 75% від числа 744
+answer = number * percentage
+```",,stop,gemma_sft_literal_pot,pot,True
+d884d5,N-DIVTEST,1,1,"```python
+# Використовуємо модуль fractions для точних обчислень
+from fractions import Fraction
+
+# Список чисел з умови задачі
+numbers = [753, 942, 665, 182, 431, 669, 196, 332]
+
+# Підрахунок кількості чисел, які діляться на 5
+count = 0
+for num in numbers:
+    # Перевіряємо, чи число ділиться на 5
+    if num % 5 == 0:
+        count += 1
+
+# Результат — кількість чисел, які діляться на 5
+answer = count
+```",,stop,gemma_sft_literal_pot,pot,True
+31cd1f,EQ-ADD-SUB,69,69,"```python
+# Розв'яжемо рівняння: 79 + x = 148
+
+# Крок 1: Запишемо числа з умови як Fraction
+# 79 — ціле число, записуємо як є
+# 148 — ціле число, записуємо як є
+
+from fractions import Fraction
+
+# Крок 2: Вирахуємо x, віднімаючи 79 від 148
+x = Fraction(148) - Fraction(79)
+
+# Крок 3: Збережемо результат у змінну answer
+answer = x
+```",,stop,gemma_sft_literal_pot,pot,True
+fadb89,N-ADD-MULTI,660,660,"```python
+# Обчислюємо вираз 268 + 392
+# Всі числа записані як цілі, тому не потрібно використовувати Fraction
+# Додаємо числа за допомогою додавання
+answer = 268 + 392
+```",,stop,gemma_sft_literal_pot,pot,True
+452383,WORD-2,67,67,"```python
+# Використовуємо модуль fractions для точних обчислень
+from fractions import Fraction
+
+# Довжина стрічки
+total_length = Fraction('563')
+
+# Відрізано першого разу
+first_cut = Fraction('273')
+
+# Відрізано другого разу
+second_cut = Fraction('223')
+
+# Обчислюємо залишок стрічки
+answer = total_length - first_cut - second_cut
+```",,stop,gemma_sft_literal_pot,pot,True
+f0248f,N-POWER,10,10,"```python
+# Обчислюємо вираз: 4² - 6
+
+from fractions import Fraction
+
+# 4² — це 4 помножене на 4
+square_of_4 = 4 * 4
+
+# 6 — це ціле число, записуємо як є
+number_6 = 6
+
+# Віднімаємо 6 від квадрату 4
+answer = square_of_4 - number_6
+```",,stop,gemma_sft_literal_pot,pot,True
+3b6799,AVG,30,30,"```python
+# Використовуємо модуль fractions для точних обчислень
+from fractions import Fraction
+
+# Довжини тіні в сантиметрах (записані як Fraction)
+lengths = [
+    Fraction('36'),     # 36 см
+    Fraction('35'),     # 35 см
+    Fraction('19')      # 19 см
+]
+
+# Обчислюємо середню довжину тіні: сума довжин ділена на кількість днів
+average_length = sum(lengths) / len(lengths)
+
+# Зберігаємо результат у змінну answer
+answer = average_length
+```",,stop,gemma_sft_literal_pot,pot,True
+8b86d6,N-GCD,10,10,"```python
+# Імпортуємо клас Fraction для точних обчислень
+from fractions import Fraction
+
+# Записуємо числа з умови задачі як Fraction
+a = Fraction(40)
+b = Fraction(90)
+
+# Обчислюємо найбільший спільний дільник (НСД) чисел a і b
+# Використовуємо алгоритм Евкліда для обчислення НСД
+def gcd(x, y):
+    while y:
+        x, y = y, x % y
+    return x
+
+# Знаходимо НСД чисел 40 і 90
+answer = gcd(a, b)
+```",,stop,gemma_sft_literal_pot,pot,True
+484e90,F-MIXED,2/3,2/3,"```python
+# Імпортуємо клас Fraction для точних обчислень
+from fractions import Fraction
+
+# Вихідний неправильний дріб 32/3
+numerator = 32
+denominator = 3
+
+# Обчислюємо цілу частину неправильного дробу
+whole_part = numerator // denominator
+
+# Обчислюємо залишок для дробової частини
+remainder = numerator % denominator
+
+# Створюємо дробову частину
+fraction_part = Fraction(remainder, denominator)
+
+# Визначаємо відповідь — дробова частина мішаного числа
+answer = fraction_part
+```",,stop,gemma_sft_literal_pot,pot,True
+5fc816,N-SUB-MULTI,406,406,"```python
+# Обчислюємо вираз 655 - 249
+# 655 — це ціле число, 249 — це також ціле число
+# Виконуємо віднімання
+from fractions import Fraction
+
+# Записуємо числа з умови
+a = Fraction('655')  # 655
+b = Fraction('249')  # 249
+
+# Виконуємо операцію віднімання
+answer = a - b
+```",,stop,gemma_sft_literal_pot,pot,True
+10481d,N-DIV-MULTI,8509,8509,"```python
+# Обчислюємо 25527 : 3, де "":"" означає ділення
+# Записуємо числа у вигляді Fraction для точного обчислення
+# 25527 — ціле число, 3 — ціле число
+
+from fractions import Fraction
+
+# Крок 1: Записуємо числа у вигляді Fraction
+numerator = Fraction(25527)
+denominator = Fraction(3)
+
+# Крок 2: Виконуємо ділення
+answer = numerator / denominator
+```",,stop,gemma_sft_literal_pot,pot,True
+e58af8,N-ROUND,99000,99000,"```python
+# Задача: Округли число 99432 до тисяч.
+
+# Оскільки число 99432 є цілим, ми можемо працювати з ним без дробової частини.
+# Для округлення до тисяч потрібно:
+# 1. Поділити число на 1000
+# 2. Округлити результат до найближчого цілого
+# 3. Помножити результат на 1000
+
+from fractions import Fraction
+
+# Вхідне число
+number = 99432
+
+# Округлення до тисяч
+rounded_number = round(number / 1000) * 1000
+
+# Збереження результату у змінну answer
+answer = rounded_number
+```",,stop,gemma_sft_literal_pot,pot,True
+015045,D-ADD,11.1,11.1,"```python
+# Обчислюємо вираз 8,3 + 2,8 використовуючи Fraction для точних обчислень
+
+from fractions import Fraction
+
+# Записуємо числа з умови у форматі Fraction, замінюючи кому на крапку
+a = Fraction('8.3')
+b = Fraction('2.8')
+
+# Виконуємо додавання
+answer = a + b
+```",,stop,gemma_sft_literal_pot,pot,True
+2dfcde,N-DIVREM,28,28,"```python
+# Задача: Знайди неповну частку від ділення 346 на 12.
+
+from fractions import Fraction
+
+# Вводимо числа з умови
+dividend = Fraction('346')  # Ділене
+divisor = Fraction('12')    # Дільник
+
+# Обчислюємо ділення
+result = dividend / divisor
+
+# Неповна частка — це ціла частина результату ділення
+answer = result.numerator // result.denominator
+```",,stop,gemma_sft_literal_pot,pot,True
+8e09d8,EQ-ADD-SUB,445,445,"```python
+# Розв'яжемо рівняння: 21 + x = 466
+
+# Крок 1: Запишемо числа з умови як Fraction
+# Число 21 — ціле, записуємо як є
+# Число 466 — ціле, записуємо як є
+
+from fractions import Fraction
+
+# Крок 2: Вирахуємо x, віднімаючи 21 від 466
+x = Fraction(466) - Fraction(21)
+
+# Крок 3: Збережемо результат у змінну answer
+answer = x
+```",,stop,gemma_sft_literal_pot,pot,True
+e2f01c,F-MIXED,7/9,7/9,"```python
+# Імпортуємо клас Fraction для точних обчислень
+from fractions import Fraction
+
+# Вихідний неправильний дріб 79/9
+numerator = 79
+denominator = 9
+
+# Обчислюємо цілу частину неправильного дробу
+whole_part = numerator // denominator
+
+# Обчислюємо залишок для дробової частини
+remainder = numerator % denominator
+
+# Створюємо дробову частину
+fraction_part = Fraction(remainder, denominator)
+
+# Визначаємо відповідь — дробова частина мішаного числа
+answer = fraction_part
+```",,stop,gemma_sft_literal_pot,pot,True
+97e625,EQ-MUL,29,29,"```python
+# Розв'яжемо рівняння 7 × x = 203
+# Крок 1: Запишемо числа з умови у вигляді Fraction
+# 7 — ціле число, 203 — ціле число
+
+from fractions import Fraction
+
+# Крок 2: Розв'яжемо рівняння, поділивши обидві частини на 7
+x = Fraction(203) / Fraction(7)
+
+# Крок 3: Збережемо результат у змінну answer
+answer = x
+```",,stop,gemma_sft_literal_pot,pot,True
+7e7bd5,F-REDUCE,6,0,"```python
+# Імпортуємо клас Fraction для точних обчислень
+from fractions import Fraction
+
+# Записуємо чисельник і знаменник дробу 42/60
+numerator = 42
+denominator = 60
+
+# Створюємо дріб 42/60
+fraction = Fraction(numerator, denominator)
+
+# Найбільше число, на яке можна скоротити дріб — це його НСД (найбільший спільний дільник)
+# Використовуємо метод numerator.denominator для отримання знаменника дробу
+# Оскільки дріб 42/60 вже є зведеним, НСД чисельника і знаменника — це 1
+# Але якщо б дріб був у вигляді a/b, то НСД(a, b) був би найбільшим числом, на яке можна скоротити дріб
+# У нашому випадку, НСД(42, 60) = 6
+
+# Отримуємо найбільший спільний дільник
+gcd = fraction.numerator // fraction.denominator
+
+# Зберігаємо результат у змінну answer
+answer = gcd
+```",,stop,gemma_sft_literal_pot,pot,False
+3f592f,P-PCT,144,144,"```python
+# Задача: Знайди 75% від числа 192.
+
+from fractions import Fraction
+
+# 1. 75% — це дріб 75/100, або 3/4
+# 2. 192 — це ціле число
+# 3. Потрібно помножити 192 на 3/4
+
+# Обчислюємо 75% від 192
+answer = Fraction(192) * Fraction(3, 4)
+```",,stop,gemma_sft_literal_pot,pot,True
+8dfe3a,N-ROUND,38000,38000,"```python
+# Задача: Округли число 37669 до тисяч.
+
+# Оскільки число 37669 є цілим, ми можемо працювати з ним без дробової частини.
+# Для округлення до тисяч потрібно:
+# 1. Поділити число на 1000
+# 2. Округлити результат до найближчого цілого
+# 3. Помножити результат на 1000
+
+from fractions import Fraction
+
+# Вхідне число
+number = 37669
+
+# Округлення до тисяч
+rounded_number = round(number / 1000) * 1000
+
+# Збереження результату у змінну answer
+answer = rounded_number
+```",,stop,gemma_sft_literal_pot,pot,True
+75595a,G-PERIM,42,42,"```python
+# Використовуємо модуль fractions для точних обчислень
+from fractions import Fraction
+
+# Периметр квадрата — це сума всіх його сторін, тобто 4 сторони
+# Периметр задано як 168 м, тому довжина сторони — це периметр поділений на 4
+
+# Записуємо периметр як Fraction
+perimeter = Fraction('168')
+
+# Обчислюємо довжину сторони, ділячи периметр на 4
+side_length = perimeter / 4
+
+# Зберігаємо результат у змінну answer
+answer = side_length
+```",,stop,gemma_sft_literal_pot,pot,True
+e87c72,P-PCT,39,39,"```python
+# Задача: Знайди 5% від числа 780.
+
+from fractions import Fraction
+
+# 1. 5% — це 5/100
+# 2. 780 — це ціле число, записуємо як є
+# 3. Потрібно помножити 780 на 5/100
+# 4. Обчислюємо результат за допомогою Fraction для точності
+
+# Обчислюємо 5% від 780
+answer = Fraction(780) * Fraction(5, 100)
+```",,stop,gemma_sft_literal_pot,pot,True
+cda984,WORD-2,608,608,"```python
+# Обчислюємо виручку від продажу квитків для дітей
+# 8 квитків по 21 грн
+children_tickets = 8
+price_children = 21
+children_revenue = children_tickets * price_children
+
+# Обчислюємо виручку від продажу квитків для дорослих
+# 11 квитків по 40 грн
+adult_tickets = 11
+price_adult = 40
+adult_revenue = adult_tickets * price_adult
+
+# Обчислюємо загальну виручку
+total_revenue = children_revenue + adult_revenue
+
+# Зберігаємо результат у змінну answer
+answer = total_revenue
+```",,stop,gemma_sft_literal_pot,pot,True
+1878c0,N-ORDER,138,138,"```python
+# Обчислюємо вираз: 61 + 11 × 7
+
+# Використовуємо модуль fractions.Fraction для точних обчислень
+from fractions import Fraction
+
+# Записуємо числа з умови
+# 61 — ціле число, записуємо як є
+# 11 — ціле число, записуємо як є
+# 7 — ціле число, записуємо як є
+
+# Обчислюємо спочатку множення: 11 × 7
+multiplication = Fraction(11) * Fraction(7)
+
+# Додаємо результат до 61
+answer = Fraction(61) + multiplication
+```",,stop,gemma_sft_literal_pot,pot,True
+c4d433,EQ-MUL,200,200,"```python
+# Розв'яжемо рівняння x : 10 = 20, де "":"" означає ділення
+# Рівняння можна записати як x / 10 = 20
+# Щоб знайти x, помножимо обидві частини на 10
+
+from fractions import Fraction
+
+# Записуємо числа з умови
+right_side = Fraction('20')  # Права частина рівняння
+left_side = Fraction('10')   # Ліва частина рівняння
+
+# Розв'язуємо рівняння: x = right_side * left_side
+answer = right_side * left_side
+```",,stop,gemma_sft_literal_pot,pot,True
+731258,AVG,51,51,"```python
+# Використовуємо модуль fractions для точних обчислень
+from fractions import Fraction
+
+# Крок 1: Записуємо кожне число з умови задачі як Fraction
+# Числа: 48, 47, 56, 53 — цілі числа, записуємо їх без змін
+a = Fraction(48)
+b = Fraction(47)
+c = Fraction(56)
+d = Fraction(53)
+
+# Крок 2: Обчислюємо суму чисел
+sum_numbers = a + b + c + d
+
+# Крок 3: Обчислюємо середнє арифметичне (сума ділиться на кількість чисел)
+answer = sum_numbers / Fraction(4)
+```",,stop,gemma_sft_literal_pot,pot,True
+bea757,EQ-MUL,30,30,"```python
+# Розв'яжемо рівняння 180 : x = 6, де "":"" означає ділення
+# Крок 1: Запишемо числа з умови у вигляді Fraction
+# 180 — ціле число, записуємо як Fraction(180, 1)
+# 6 — ціле число, записуємо як Fraction(6, 1)
+
+from fractions import Fraction
+
+# Крок 2: Розв'яжемо рівняння 180 / x = 6
+# Для цього помножимо обидві частини на x, потім поділимо на 6
+# x = 180 / 6
+
+# Крок 3: Обчислимо результат ділення
+x = Fraction(180, 1) / Fraction(6, 1)
+
+# Крок 4: Збережемо результат у змінну answer
+answer = x
+```",,stop,gemma_sft_literal_pot,pot,True
+8658a0,EQ-ADD-SUB,519,519,"```python
+# Розв'яжемо рівняння x - 264 = 255
+# Крок 1: Запишемо числа з умови як Fraction
+# 264 — ціле число, 255 — ціле число
+
+from fractions import Fraction
+
+# Крок 2: Розв'яжемо рівняння, додавши 264 до обох частин
+x = Fraction(255) + Fraction(264)
+
+# Крок 3: Збережемо результат у змінну answer
+answer = x
+```",,stop,gemma_sft_literal_pot,pot,True
+bd0b9c,N-GCD,12,12,"```python
+# Імпортуємо клас Fraction для точних обчислень
+from fractions import Fraction
+
+# Записуємо числа з умови задачі як Fraction
+a = Fraction(60)
+b = Fraction(72)
+
+# Обчислюємо найбільший спільний дільник (НСД) чисел a і b
+# Використовуємо алгоритм Евкліда для обчислення НСД
+def gcd(x, y):
+    while y:
+        x, y = y, x % y
+    return x
+
+# Знаходимо НСД чисел 60 і 72
+answer = gcd(a, b)
+```",,stop,gemma_sft_literal_pot,pot,True
+ed1d9d,N-ADD-MULTI,1552,1552,"```python
+# Обчислюємо вираз 797 + 755
+# Всі числа записані як цілі, тому не потрібно використовувати Fraction
+# Додаємо числа за допомогою додавання
+answer = 797 + 755
+```",,stop,gemma_sft_literal_pot,pot,True
+1ed7b7,WORD-1,325,325,"```python
+# Використовуємо модуль fractions для точних обчислень
+from fractions import Fraction
+
+# Дані з умови задачі
+daily_distance = Fraction('25')  # кілометри за день
+days = Fraction(13)  # кількість днів
+
+# Обчислюємо загальну відстань: кількість кілометрів за день * кількість днів
+answer = daily_distance * days
+```",,stop,gemma_sft_literal_pot,pot,True
+581dc2,U-TIME,673,673,"```python
+# Задача: Запиши в секундах: 11 хв 13 с.
+
+from fractions import Fraction
+
+# 1. Перетворимо хвилини в секунди: 11 хв * 60 с/хв = 660 с
+minutes = Fraction(11)
+seconds = Fraction(13)
+
+# 2. Додаємо секунди до отриманого результату
+answer = minutes * Fraction(60) + seconds
+```",,stop,gemma_sft_literal_pot,pot,True
+1b3aaf,N-ORDER,119,119,"```python
+# Обчислюємо вираз: 49 + 14 × 5
+
+# Використовуємо модуль fractions.Fraction для точних обчислень
+from fractions import Fraction
+
+# Записуємо числа з умови
+# 49 — ціле число, записуємо як є
+# 14 — ціле число, записуємо як є
+# 5 — ціле число, записуємо як є
+
+# Виконуємо множення 14 × 5
+multiplication_result = Fraction(14) * Fraction(5)
+
+# Виконуємо додавання 49 + (14 × 5)
+answer = Fraction(49) + multiplication_result
+```",,stop,gemma_sft_literal_pot,pot,True
+d371a2,N-ROUND,700,700,"```python
+# Задача: Округли число 737 до сотень
+
+from fractions import Fraction
+
+# Число 737 — ціле, записуємо як є
+number = 737
+
+# Округлення до сотень означає, що ми зменшуємо число до найближчого кратного 100
+# Для цього ділимо число на 100, округляємо до цілого, потім множимо на 100
+rounded_number = round(number / 100) * 100
+
+# Зберігаємо результат у змінну answer
+answer = rounded_number
+```",,stop,gemma_sft_literal_pot,pot,True
+1075a5,D-ADD,10.2,10.2,"```python
+# Обчислюємо вираз 5,4 + 4,8 використовуючи Fraction для точних обчислень
+
+from fractions import Fraction
+
+# Записуємо числа з умови у форматі Fraction, замінюючи кому на крапку
+a = Fraction('5.4')
+b = Fraction('4.8')
+
+# Виконуємо додавання
+answer = a + b
+```",,stop,gemma_sft_literal_pot,pot,True
+498893,N-ADD-MULTI,763,763,"```python
+# Обчислюємо вираз 464 + 299
+# 464 — це ціле число, 299 — це також ціле число
+# Додаємо два цілих числа
+from fractions import Fraction
+
+# Записуємо числа з умови
+a = Fraction('464')  # 464 записане як ціле число
+b = Fraction('299')  # 299 записане як ціле число
+
+# Виконуємо додавання
+answer = a + b
+```",,stop,gemma_sft_literal_pot,pot,True
+f59d39,N-ROUND,120,120,"```python
+# Задача: Округли число 118 до десятків.
+
+# Оскільки число 118 є цілим, ми можемо працювати з ним без дробової частини.
+# Для округлення до десятків потрібно:
+# 1. Поділити число на 10.
+# 2. Округлити результат до найближчого цілого.
+# 3. Помножити результат на 10, щоб отримати число, округлене до десятків.
+
+from fractions import Fraction
+
+# Вхідне число
+number = 118
+
+# Округлення до десятків
+rounded_number = round(number / 10) * 10
+
+# Збереження результату у змінну answer
+answer = rounded_number
+```",,stop,gemma_sft_literal_pot,pot,True
+c1e61f,U-MASS,17000,17000,"```python
+# Переведення тонн у кілограми: 1 тонна = 1000 кілограмів
+# Задано 17 тонн, потрібно помножити на 1000, щоб отримати кілограми
+
+from fractions import Fraction
+
+# Вводимо число 17 (ціле число, записуємо як є)
+tons = Fraction(17)
+
+# Множимо на 1000, щоб отримати кілограми
+answer = tons * Fraction(1000)
+```",,stop,gemma_sft_literal_pot,pot,True
+19ba38,AVG,24,24,"```python
+# Використовуємо модуль fractions для точних обчислень
+from fractions import Fraction
+
+# Додаємо температури, які задано в умові
+# 25 °C — ціле число, записуємо як є
+# 29 °C — ціле число, записуємо як є
+# 18 °C — ціле число, записуємо як є
+temperature1 = Fraction('25')
+temperature2 = Fraction('29')
+temperature3 = Fraction('18')
+
+# Обчислюємо середню температуру: сума температур ділена на кількість днів
+average_temperature = (temperature1 + temperature2 + temperature3) / Fraction(3)
+
+# Зберігаємо результат у змінну answer
+answer = average_temperature
+```",,stop,gemma_sft_literal_pot,pot,True
+6504eb,N-DIVTEST,3,3,"```python
+# Використовуємо модуль fractions для точних обчислень
+from fractions import Fraction
+
+# Список чисел з умови задачі
+numbers = [844, 361, 144, 347, 118, 549, 423, 156]
+
+# Підрахунок кількості чисел, які діляться на 9
+count = 0
+for num in numbers:
+    # Перевіряємо, чи число ділиться на 9
+    if num % 9 == 0:
+        count += 1
+
+# Результат — кількість чисел, які діляться на 9
+answer = count
+```",,stop,gemma_sft_literal_pot,pot,True
+02c038,MOTION,13,13,"```python
+# Використовуємо модуль fractions для точних обчислень
+from fractions import Fraction
+
+# Дані з умови задачі
+distance = Fraction('39')  # відстань, яку подолав велосипедист (км)
+time = Fraction('3')        # час, за який подолав відстань (год)
+
+# Швидкість — це відстань, поділена на час
+# Використовуємо Fraction для точного ділення
+answer = distance / time
+```",,stop,gemma_sft_literal_pot,pot,True
+f05460,U-MASS,53000,53000,"```python
+# Переведення тонн у кілограми: 1 тонна = 1000 кілограмів
+# Задано 53 т, потрібно помножити на 1000, щоб отримати кілограми
+
+from fractions import Fraction
+
+# Вводимо число з умови
+tons = Fraction('53')  # 53 т
+
+# Обчислюємо кілограми
+answer = tons * Fraction(1000)
+```",,stop,gemma_sft_literal_pot,pot,True
+e900b4,G-VOL,10,10,"```python
+# Об'єм прямокутного паралелепіпеда обчислюється за формулою: V = S * h, де S — площа основи, h — висота.
+# Щоб знайти висоту, потрібно поділити об'єм на площу основи: h = V / S.
+
+from fractions import Fraction
+
+# Дані з умови
+volume = Fraction('80')  # Об'єм паралелепіпеда
+area_base = Fraction('8')  # Площа основи
+
+# Обчислюємо висоту
+height = volume / area_base
+
+# Зберігаємо результат у змінну answer
+answer = height
+```",,stop,gemma_sft_literal_pot,pot,True
+32ec90,EQ-ADD-SUB,34,34,"```python
+# Розв'яжемо рівняння x + 128 = 162
+# Крок 1: Запишемо числа з умови як Fraction
+# 128 — ціле число, записуємо як є
+# 162 — ціле число, записуємо як є
+
+from fractions import Fraction
+
+# Крок 2: Вирахуємо x, віднімаючи 128 від 162
+x = Fraction(162) - Fraction(128)
+
+# Крок 3: Збережемо результат у змінну answer
+answer = x
+```",,stop,gemma_sft_literal_pot,pot,True
+ce2eda,P-PCT,304,304,"```python
+# Задача: Ціна товару 760 грн. Знижка становить 40% від ціни. Скільки гривень становить знижка?
+
+from fractions import Fraction
+
+# Ціна товару
+price = Fraction('760')
+
+# Відсоток знижки
+discount_percentage = Fraction('40')
+
+# Обчислюємо знижку: ціна * відсоток / 100
+discount = price * discount_percentage / Fraction('100')
+
+# Зберігаємо результат у змінну answer
+answer = discount
+```",,stop,gemma_sft_literal_pot,pot,True
+6e45b3,MOTION,660,660,"```python
+# Використовуємо модуль fractions для точних обчислень
+from fractions import Fraction
+
+# Дані з умови задачі
+distance = Fraction('3300')  # відстань в км
+time = Fraction(5)            # час в годинах
+
+# Швидкість — це відстань, поділена на час
+# Використовуємо Fraction для точного ділення
+answer = distance / time
+```",,stop,gemma_sft_literal_pot,pot,True
+193a1d,N-GCD,9,9,"```python
+# Імпортуємо клас Fraction для точних обчислень
+from fractions import Fraction
+
+# Записуємо числа з умови задачі як Fraction
+a = Fraction(18)
+b = Fraction(27)
+
+# Обчислюємо найбільший спільний дільник (НСД) чисел a і b
+# Використовуємо алгоритм Евкліда для обчислення НСД
+def gcd(x, y):
+    while y:
+        x, y = y, x % y
+    return x
+
+# Знаходимо НСД чисел a і b
+answer = gcd(a, b)
+```",,stop,gemma_sft_literal_pot,pot,True
+baea42,U-TIME,2340,2340,"```python
+# Переведення 39 хвилин у секунди
+# 1 хвилина = 60 секунд, тому множимо 39 на 60
+
+from fractions import Fraction
+
+# Число хвилин
+minutes = Fraction('39')
+
+# Кількість секунд у хвилині
+seconds_per_minute = Fraction('60')
+
+# Обчислення загальної кількості секунд
+answer = minutes * seconds_per_minute
+```",,stop,gemma_sft_literal_pot,pot,True
+cd7276,MOTION,2,2,"```python
+# Використовуємо модуль fractions для точних обчислень
+from fractions import Fraction
+
+# Швидкість велосипедиста (км/год)
+speed = Fraction('18')
+
+# Весь шлях (км)
+distance = Fraction('36')
+
+# Час руху = шлях / швидкість
+answer = distance / speed
+```",,stop,gemma_sft_literal_pot,pot,True
+5ff31b,U-MASS,163,16003,"```python
+# Задача: Запиши в центнерах: 16 т 3 ц.
+
+# 1 тонна = 1000 кг
+# 1 центнер = 100 кг
+
+# 1. Перетворимо 16 тонн в кілограми: 16 * 1000
+# 2. Додаємо 3 центнера в кілограми: 16 * 1000 + 3 * 100
+# 3. Поділимо на 100, щоб отримати центнери
+
+from fractions import Fraction
+
+# 16 тонн
+tons = Fraction(16)
+# 3 центнера
+centners = Fraction(3)
+
+# Обчислення
+answer = tons * Fraction(1000) + centners * Fraction(100) / Fraction(100)
+```",,stop,gemma_sft_literal_pot,pot,False
+5366ec,N-SUB-MULTI,319,319,"```python
+# Обчислюємо вираз: 600 - 281
+# Всі числа записані як цілі, тому не потрібно використовувати Fraction
+# Виконуємо віднімання
+answer = 600 - 281
+```",,stop,gemma_sft_literal_pot,pot,True
+c32fb1,WORD-2,128,128,"```python
+# Задача: У залі є 12 рядів, у кожному ряду є 16 стільців. Вільними залишилося 64 стільці. Скільки стільців зайнято?
+
+from fractions import Fraction
+
+# Кількість рядів: 12
+rows = Fraction(12)
+
+# Кількість стільців у кожному ряду: 16
+chairs_per_row = Fraction(16)
+
+# Кількість вільних стільців: 64
+free_chairs = Fraction(64)
+
+# Обчислюємо загальну кількість стільців: rows * chairs_per_row
+total_chairs = rows * chairs_per_row
+
+# Обчислюємо кількість зайнятих стільців: total_chairs - free_chairs
+occupied_chairs = total_chairs - free_chairs
+
+# Зберігаємо результат у змінну answer
+answer = occupied_chairs
+```",,stop,gemma_sft_literal_pot,pot,True
+73aa88,D-ADD,9.1,9.1,"```python
+# Обчислюємо вираз 1,9 + 7,2 використовуючи Fraction для точних обчислень
+
+from fractions import Fraction
+
+# Записуємо числа з умови у форматі Fraction, замінюючи кому на крапку
+a = Fraction('1.9')  # 1,9
+b = Fraction('7.2')  # 7,2
+
+# Виконуємо додавання
+answer = a + b
+```",,stop,gemma_sft_literal_pot,pot,True
+b07822,D-ADD,8,8,"```python
+# Обчислюємо вираз 2,5 + 5,5 використовуючи Fraction для точних обчислень
+
+from fractions import Fraction
+
+# Записуємо числа з умови у форматі Fraction, замінюючи кому на крапку
+a = Fraction('2.5')
+b = Fraction('5.5')
+
+# Виконуємо додавання
+answer = a + b
+```",,stop,gemma_sft_literal_pot,pot,True
+8586ab,F-REDUCE,6,6,"```python
+# Імпортуємо клас Fraction для точного обчислення дробів
+from fractions import Fraction
+
+# Задано дріб 45/54
+numerator = 45
+denominator = 54
+
+# Створюємо дріб за допомогою Fraction
+fraction = Fraction(numerator, denominator)
+
+# Скорочуємо дріб (Fraction автоматично здійснює скорочення)
+# Знаменник скороченого дробу — це знаменник отриманого Fraction
+answer = fraction.denominator
+```",,stop,gemma_sft_literal_pot,pot,True
+8a658a,EQ-ADD-SUB,59,59,"```python
+# Розв'яжемо рівняння: 216 - x = 157
+
+# Крок 1: Запишемо числа з умови як Fraction
+# 216 — ціле число, записуємо як є
+# 157 — ціле число, записуємо як є
+
+from fractions import Fraction
+
+# Крок 2: Перетворимо числа в Fraction для точних обчислень
+a = Fraction(216)
+b = Fraction(157)
+
+# Крок 3: Розв'яжемо рівняння: x = a - b
+x = a - b
+
+# Крок 4: Збережемо результат у змінну answer
+answer = x
+```",,stop,gemma_sft_literal_pot,pot,True
+306daf,P-PCT,740,740,"```python
+# Задача: Туристи пройшли 20% маршруту, і це 148 км. Яка довжина всього маршруту в кілометрах?
+
+from fractions import Fraction
+
+# 20% = 20/100
+# 148 км — це 20% маршруту
+# Отже, 100% = 148 / (20/100)
+
+# Обчислюємо 100% маршруту
+percent = Fraction('20') / Fraction('100')
+distance_20_percent = Fraction('148')
+total_distance = distance_20_percent / percent
+
+answer = total_distance
+```",,stop,gemma_sft_literal_pot,pot,True
+b5ab3e,N-LCM,48,48,"```python
+# Імпортуємо клас Fraction для точних обчислень
+from fractions import Fraction
+
+# Записуємо числа з умови задачі як Fraction
+a = Fraction(6)
+b = Fraction(16)
+
+# Обчислюємо найменше спільне кратне (НСК) двох чисел
+# НСК можна знайти за формулою: НСК(a, b) = |a * b| / НСД(a, b)
+# Для цього використовуємо метод gcd (найбільший спільний дільник)
+from math import gcd
+
+# Обчислюємо НСД
+gcd_value = gcd(a.numerator, b.numerator)
+
+# Обчислюємо НСК
+lcm_value = (a * b) // gcd_value
+
+# Зберігаємо результат у змінну answer
+answer = lcm_value
+```",,stop,gemma_sft_literal_pot,pot,True
+1dd608,N-LCM,210,210,"```python
+# Імпортуємо клас Fraction для точних обчислень
+from fractions import Fraction
+
+# Записуємо числа з умови задачі як Fraction
+a = Fraction(30)
+b = Fraction(35)
+
+# Обчислюємо найменше спільне кратне (НСК) двох чисел
+# НСК можна знайти за формулою: НСК(a, b) = |a * b| / НСД(a, b)
+# Для цього використовуємо метод gcd (найбільший спільний дільник)
+from math import gcd
+
+# Обчислюємо НСД
+gcd_value = gcd(a.numerator, b.numerator)
+
+# Обчислюємо НСК
+lcm_value = (a * b) // gcd_value
+
+# Зберігаємо результат у змінну answer
+answer = lcm_value
+```",,stop,gemma_sft_literal_pot,pot,True
+cf02f1,G-PERIM,18,18,"```python
+# Використовуємо модуль fractions для точних обчислень
+from fractions import Fraction
+
+# Периметр квадратної ділянки — це сума всіх сторін, тобто 4 сторони
+# Оскільки периметр дорівнює 72 м, то довжина кожної сторони буде 72 / 4
+
+# Обчислюємо довжину сторони
+side_length = Fraction(72) / Fraction(4)
+
+# Зберігаємо результат у змінну answer
+answer = side_length
+```",,stop,gemma_sft_literal_pot,pot,True
+e3f899,N-DIVTEST,4,4,"```python
+# Використовуємо модуль fractions для точних обчислень
+from fractions import Fraction
+
+# Список чисел з умови задачі
+numbers = [989, 243, 186, 114, 738, 370, 439, 617]
+
+# Підрахунок кількості чисел, які діляться на 3
+count = 0
+for num in numbers:
+    # Перевіряємо, чи число ділиться на 3
+    if num % 3 == 0:
+        count += 1
+
+# Результат — кількість чисел, які діляться на 3
+answer = count
+```",,stop,gemma_sft_literal_pot,pot,True
+1d88e6,N-DIVREM,14,14,"```python
+# Задача: Знайди неповну частку від ділення 114 на 8.
+
+from fractions import Fraction
+
+# Шаг 1: Записуємо числа з умови у вигляді Fraction
+# Число 114 — ціле, записуємо як Fraction(114, 1)
+# Число 8 — ціле, записуємо як Fraction(8, 1)
+
+# Шаг 2: Виконуємо ділення 114 на 8
+# Ділення виконується за допомогою оператора /
+result = Fraction(114, 1) / Fraction(8, 1)
+
+# Шаг 3: Отримуємо неповну частку від ділення
+# Неповна частка — це ціла частина результату ділення
+answer = result.numerator // result.denominator
+```",,stop,gemma_sft_literal_pot,pot,True
+ffb95f,G-VOL,648,648,"```python
+# Об'єм прямокутного паралелепіпеда обчислюється за формулою: довжина * ширина * висота
+
+# Використовуємо Fraction для точних обчислень
+from fractions import Fraction
+
+# Довжина: 6 дм (ціле число)
+length = Fraction(6)
+
+# Ширина: 9 дм (ціле число)
+width = Fraction(9)
+
+# Висота: 12 дм (ціле число)
+height = Fraction(12)
+
+# Обчислюємо об'єм
+volume = length * width * height
+
+# Зберігаємо результат у змінну answer
+answer = volume
+```",,stop,gemma_sft_literal_pot,pot,True
+33942e,EQ-ADD-SUB,69,69,"```python
+# Розв'яжемо рівняння x - 27 = 42
+# Крок 1: Запишемо числа з умови як Fraction
+# Число 27 — ціле, записуємо як є
+# Число 42 — ціле, записуємо як є
+
+from fractions import Fraction
+
+# Крок 2: Розв'яжемо рівняння, додавши 27 до обох частин
+x = Fraction(42) + Fraction(27)
+
+# Крок 3: Збережемо результат у змінну answer
+answer = x
+```",,stop,gemma_sft_literal_pot,pot,True
+b3eff5,P-PCT,159,159,"```python
+# Задача: Ціна товару 795 грн. Знижка становить 20% від ціни. Скільки гривень становить знижка?
+
+from fractions import Fraction
+
+# Ціна товару
+price = Fraction('795')
+
+# Відсоток знижки
+discount_percentage = Fraction('20')
+
+# Обчислюємо знижку: ціна * відсоток / 100
+discount = price * discount_percentage / Fraction('100')
+
+# Зберігаємо результат у змінну answer
+answer = discount
+```",,stop,gemma_sft_literal_pot,pot,True
+b88fb0,WORD-1,72,72,"```python
+# Задача: У кожному ряду актової зали є 24 стільці. Усього є 3 ряди. Скільки стільців у залі?
+
+from fractions import Fraction
+
+# Кількість стільців у одному ряді
+stools_per_row = Fraction(24)
+
+# Кількість рядів
+rows = Fraction(3)
+
+# Обчислюємо загальну кількість стільців
+answer = stools_per_row * rows
+```",,stop,gemma_sft_literal_pot,pot,True
+e1dfff,N-DIV-MULTI,703,703,"```python
+# Обчислюємо 5624 : 8, де "":"" означає ділення
+# Записуємо числа у вигляді Fraction для точного обчислення
+# 5624 — ціле число, 8 — ціле число
+
+from fractions import Fraction
+
+# Крок 1: Записуємо числа у вигляді Fraction
+numerator = Fraction(5624)
+denominator = Fraction(8)
+
+# Крок 2: Виконуємо ділення
+answer = numerator / denominator
+```",,stop,gemma_sft_literal_pot,pot,True
+a59ec3,N-GCD,6,6,"```python
+# Імпортуємо клас Fraction для точних обчислень
+from fractions import Fraction
+
+# Записуємо числа з умови задачі як Fraction
+a = Fraction(30)
+b = Fraction(36)
+
+# Обчислюємо найбільший спільний дільник (НСД) чисел a і b
+# Використовуємо алгоритм Евкліда для обчислення НСД
+def gcd(x, y):
+    while y:
+        x, y = y, x % y
+    return x
+
+# Знаходимо НСД чисел 30 і 36
+answer = gcd(a, b)
+```",,stop,gemma_sft_literal_pot,pot,True
+9d6cd5,N-GCD,10,10,"```python
+# Імпортуємо клас Fraction для точних обчислень
+from fractions import Fraction
+
+# Записуємо числа з умови задачі як Fraction
+a = Fraction(70)
+b = Fraction(80)
+
+# Обчислюємо найбільший спільний дільник (НСД) чисел a і b
+# Використовуємо алгоритм Евкліда для обчислення НСД
+def gcd(x, y):
+    while y:
+        x, y = y, x % y
+    return x
+
+# Знаходимо НСД чисел 70 і 80
+answer = gcd(a, b)
+```",,stop,gemma_sft_literal_pot,pot,True
+c5c428,U-TIME,789,789,"```python
+# Задача: Запиши в хвилинах: 13 год 9 хв.
+
+from fractions import Fraction
+
+# 1. Записуємо години і хвилини як Fraction
+hours = Fraction(13)
+minutes = Fraction(9)
+
+# 2. Обчислюємо загальну кількість хвилин
+# 1 година = 60 хвилин, тому множимо години на 60 і додаємо хвилини
+answer = hours * Fraction(60) + minutes
+```",,stop,gemma_sft_literal_pot,pot,True
+010e7b,MOTION,3,3,"```python
+# Використовуємо модуль fractions для точних обчислень
+from fractions import Fraction
+
+# Швидкість потяга (км/год)
+speed = Fraction('93')
+
+# Весь шлях (км)
+distance = Fraction('279')
+
+# Час руху = шлях / швидкість
+answer = distance / speed
+```",,stop,gemma_sft_literal_pot,pot,True
+aa3265,N-DIVTEST,4,4,"```python
+# Використовуємо модуль fractions для точних обчислень
+from fractions import Fraction
+
+# Список чисел з умови задачі
+numbers = [465, 816, 459, 478, 819, 108, 828, 323]
+
+# Підрахунок кількості чисел, які діляться на 9
+count = 0
+for num in numbers:
+    # Перевіряємо, чи число ділиться на 9
+    if num % 9 == 0:
+        count += 1
+
+# Результат — кількість чисел, які діляться на 9
+answer = count
+```",,stop,gemma_sft_literal_pot,pot,True
+d3fff0,D-MUL10,0.07277,0.07277,"```python
+# Обчислюємо 7,277 : 100, де "":"" означає ділення
+# Замінюємо кому на крапку для використання в Fraction
+# Використовуємо Fraction для точного ділення
+
+from fractions import Fraction
+
+# Перетворюємо десятковий дріб 7,277 в Fraction
+numerator = Fraction('7.277')
+
+# Ділимо на 100
+answer = numerator / 100
+```",,stop,gemma_sft_literal_pot,pot,True
+4f54cf,D-MUL10,7.6,7.6,"```python
+# Обчислюємо 0,076 × 100
+
+# Замінюємо кому на крапку для створення дробу
+# 0,076 → 0.076
+# 100 — це ціле число, записуємо як є
+
+from fractions import Fraction
+
+# Перетворюємо десятковий дріб у Fraction
+num1 = Fraction('0.076')
+
+# Множимо на 100
+answer = num1 * 100
+```",,stop,gemma_sft_literal_pot,pot,True
+1447cc,EQ-ADD-SUB,293,293,"```python
+# Розв'яжемо рівняння: 76 + x = 369
+
+# Крок 1: Запишемо числа з умови як Fraction
+# Число 76 — ціле, записуємо як є
+a = 76
+
+# Число 369 — ціле, записуємо як є
+b = 369
+
+# Крок 2: Розв'яжемо рівняння: x = b - a
+# Використаємо Fraction для точних обчислень
+from fractions import Fraction
+
+x = Fraction(b) - Fraction(a)
+
+# Крок 3: Збережемо результат у змінну answer
+answer = x
+```",,stop,gemma_sft_literal_pot,pot,True
+dd1706,N-ROUND,3800,3800,"```python
+# Задача: Округли число 3770 до сотень.
+
+from fractions import Fraction
+
+# Число 3770 — ціле, записуємо як є
+number = 3770
+
+# Округлення до сотень означає, що ми зменшуємо число до найближчого кратного 100
+# Для цього ділимо число на 100, округляємо до цілого, потім множимо на 100
+rounded_number = round(number / 100) * 100
+
+# Зберігаємо результат у змінну answer
+answer = rounded_number
+```",,stop,gemma_sft_literal_pot,pot,True
+4ba535,N-DIVREM,2,2,"```python
+# Задача: Знайди остачу від ділення 54 на 4
+
+from fractions import Fraction
+
+# Записуємо числа з умови у вигляді Fraction
+dividend = Fraction(54)  # Ділене
+divisor = Fraction(4)    # Дільник
+
+# Обчислюємо остачу від ділення
+# Остача = ділене - (дільник * (ділене // дільник))
+quotient = dividend // divisor
+remainder = dividend - (divisor * quotient)
+
+# Зберігаємо результат у змінну answer
+answer = remainder
+```",,stop,gemma_sft_literal_pot,pot,True
+03b661,AVG,33,33,"```python
+# Використовуємо модуль fractions для точних обчислень
+from fractions import Fraction
+
+# Довжини тіні в сантиметрах (записані як Fraction)
+lengths = [
+    Fraction('35'),     # 35 см
+    Fraction('36'),     # 36 см
+    Fraction('28')      # 28 см
+]
+
+# Обчислюємо середню довжину тіні: сума довжин ділена на кількість днів
+average_length = sum(lengths) / len(lengths)
+
+# Зберігаємо результат у змінну answer
+answer = average_length
+```",,stop,gemma_sft_literal_pot,pot,True
+f7eb0f,D-SUB,6.17,6.17,"```python
+# Обчислюємо вираз 7,27 - 1,1, використовуючи Fraction для точних обчислень
+
+from fractions import Fraction
+
+# Записуємо числа з умови у форматі Fraction, замінюючи кому на крапку
+a = Fraction('7.27')  # 7,27 у форматі Python
+b = Fraction('1.1')   # 1,1 у форматі Python
+
+# Виконуємо віднімання
+answer = a - b
+```",,stop,gemma_sft_literal_pot,pot,True
+b9d5cc,D-MUL10,71180,71180,"```python
+# Обчислюємо 711,8 × 100
+
+# Замінюємо кому на крапку для створення дробу
+# 711,8 → 711.8
+# 100 — це ціле число, записуємо як є
+
+from fractions import Fraction
+
+# Перетворюємо десятковий дріб у Fraction
+num1 = Fraction('711.8')
+num2 = Fraction(100)
+
+# Множимо два дроби
+answer = num1 * num2
+```",,stop,gemma_sft_literal_pot,pot,True
+ed5eeb,N-MUL-MULTI,7081,7081,"```python
+# Обчисли: 97 × 73
+
+from fractions import Fraction
+
+# Записуємо числа з умови
+# 97 — ціле число, записуємо як є
+# 73 — ціле число, записуємо як є
+
+# Виконуємо множення
+answer = Fraction(97) * Fraction(73)
+```",,stop,gemma_sft_literal_pot,pot,True
+426438,N-DIVREM,13,13,"```python
+# Задача: Знайди неповну частку від ділення 121 на 9.
+
+from fractions import Fraction
+
+# Шаг 1: Записуємо числа з умови у вигляді Fraction
+# Число 121 — ціле, записуємо як Fraction(121, 1)
+# Число 9 — ціле, записуємо як Fraction(9, 1)
+
+# Шаг 2: Виконуємо ділення 121 на 9
+# Ділення виконується за допомогою оператора /
+result = Fraction(121, 1) / Fraction(9, 1)
+
+# Шаг 3: Отримуємо неповну частку від ділення
+# Неповна частка — це ціла частина результату ділення
+answer = result.numerator // result.denominator
+```",,stop,gemma_sft_literal_pot,pot,True
+cabe9d,U-TIME,360,360,"```python
+# Переведення 6 хвилин у секунди
+# 1 хвилина = 60 секунд, тому множимо 6 на 60
+
+from fractions import Fraction
+
+# Число хвилин
+minutes = Fraction('6')
+
+# Кількість секунд у хвилині
+seconds_per_minute = Fraction('60')
+
+# Обчислення загальної кількості секунд
+answer = minutes * seconds_per_minute
+```",,stop,gemma_sft_literal_pot,pot,True
+733c66,D-ADD,15.7,15.7,"```python
+# Обчислюємо вираз 5,9 + 9,8 використовуючи Fraction для точних обчислень
+
+from fractions import Fraction
+
+# Записуємо кожне число з умови у вигляді Fraction, замінюючи кому на крапку
+a = Fraction('5.9')  # 5,9 у форматі Python
+b = Fraction('9.8')  # 9,8 у форматі Python
+
+# Виконуємо додавання
+answer = a + b
+```",,stop,gemma_sft_literal_pot,pot,True
+e4e7dc,WORD-1,708,708,"```python
+# Задача: На складі було 603 стільці, а потім привезли ще 105 стільців. Скільки стільців стало на складі?
+
+from fractions import Fraction
+
+# Крок 1: Записуємо початкову кількість стільців як Fraction
+initial_chairs = Fraction(603)
+
+# Крок 2: Записуємо кількість привезтих стільців як Fraction
+delivered_chairs = Fraction(105)
+
+# Крок 3: Додаємо кількість привезтих стільців до початкової
+answer = initial_chairs + delivered_chairs
+```",,stop,gemma_sft_literal_pot,pot,True
+6a24b2,N-ORDER,42,42,"```python
+# Обчислюємо вираз: 126 - 12 × 7
+
+# Використовуємо модуль fractions.Fraction для точних обчислень
+from fractions import Fraction
+
+# Записуємо числа з умови
+# 126 — ціле число, записуємо як є
+# 12 — ціле число, записуємо як є
+# 7 — ціле число, записуємо як є
+
+# Виконуємо множення 12 × 7
+multiplication_result = Fraction(12) * Fraction(7)
+
+# Виконуємо віднімання 126 - (12 × 7)
+answer = Fraction(126) - multiplication_result
+```",,stop,gemma_sft_literal_pot,pot,True
+aebf78,U-MASS,3479,3479,"```python
+# Задача: Запиши в кілограмах: 3 т 479 кг.
+
+# 1 тонна = 1000 кілограмів
+# 3 тонни = 3 * 1000 = 3000 кілограмів
+# Додаємо 479 кілограмів
+# 3000 + 479 = 3479 кілограмів
+
+from fractions import Fraction
+
+# 1 тонна = 1000 кг
+tonnes_to_kg = Fraction(1000)
+
+# 3 тонни
+tons = Fraction(3)
+
+# 479 кг
+kg = Fraction(479)
+
+# Обчислюємо загальну кількість кілограмів
+answer = tonnes_to_kg * tons + kg
+```",,stop,gemma_sft_literal_pot,pot,True
+78ac05,F-MIXED,4/5,4/5,"```python
+# Імпортуємо клас Fraction для точних обчислень
+from fractions import Fraction
+
+# Вихідний неправильний дріб 29/5
+numerator = 29
+denominator = 5
+
+# Обчислюємо цілу частину неправильного дробу
+whole_part = numerator // denominator
+
+# Обчислюємо залишок для дробової частини
+remainder = numerator % denominator
+
+# Створюємо дробову частину
+fraction_part = Fraction(remainder, denominator)
+
+# Визначаємо відповідь — дробова частина мішаного числа
+answer = fraction_part
+```",,stop,gemma_sft_literal_pot,pot,True
+142e0f,N-ROUND,285250,285250,"```python
+# Задача: Округли число 285247 до десятків.
+
+# Оскільки число 285247 є цілим, ми можемо працювати з ним без дробової частини.
+# Для округлення до десятків потрібно:
+# 1. Поділити число на 10.
+# 2. Округлити результат до найближчого цілого.
+# 3. Помножити результат на 10, щоб отримати число, округлене до десятків.
+
+from fractions import Fraction
+
+# Вхідне число
+number = 285247
+
+# Округлення до десятків
+rounded_number = round(number / 10) * 10
+
+# Збереження результату у змінну answer
+answer = rounded_number
+```",,stop,gemma_sft_literal_pot,pot,True
+faa13e,N-DIV-MULTI,9307,9307,"```python
+# Обчислюємо 27921 : 3, де "":"" означає ділення
+# Записуємо числа у вигляді Fraction для точного обчислення
+# 27921 — ціле число, 3 — ціле число
+
+from fractions import Fraction
+
+# Крок 1: Записуємо числа у вигляді Fraction
+numerator = Fraction(27921)
+denominator = Fraction(3)
+
+# Крок 2: Виконуємо ділення
+answer = numerator / denominator
+```",,stop,gemma_sft_literal_pot,pot,True
+7b3654,D-MUL10,823.4,823.4,"```python
+# Обчислюємо 8,234 × 100
+
+# Замінюємо кому на крапку для створення дробу
+# Використовуємо Fraction для точного обчислення
+from fractions import Fraction
+
+# Перетворюємо десятковий дріб 8,234 в Fraction
+num1 = Fraction('8.234')
+
+# Множимо на 100
+result = num1 * 100
+
+# Зберігаємо результат у змінну answer
+answer = result
+```",,stop,gemma_sft_literal_pot,pot,True
+dab838,F-REDUCE,3,3,"```python
+# Імпортуємо клас Fraction для точних обчислень
+from fractions import Fraction
+
+# Задано дріб 8/12
+numerator = 8
+denominator = 12
+
+# Створюємо дріб
+fraction = Fraction(numerator, denominator)
+
+# Скорочуємо дріб (Fraction автоматично здійснює скорочення)
+# Знаменник скороченого дробу — це знаменник отриманого Fraction
+answer = fraction.denominator
+```",,stop,gemma_sft_literal_pot,pot,True
+8ae91b,AVG,46,46,"```python
+# Використовуємо модуль fractions для точних обчислень
+from fractions import Fraction
+
+# Довжини тіні в сантиметрах (записані як Fraction)
+lengths = [Fraction('52'), Fraction('41'), Fraction('45')]
+
+# Обчислюємо середню довжину тіні: сума довжин ділена на кількість днів
+average_length = sum(lengths) / len(lengths)
+
+# Зберігаємо результат у змінну answer
+answer = average_length
+```",,stop,gemma_sft_literal_pot,pot,True
+f85e9b,N-MUL-MULTI,29952,29952,"```python
+# Обчисли: 468 × 64
+
+from fractions import Fraction
+
+# Записуємо числа з умови
+a = Fraction('468')  # 468 — ціле число, записуємо як Fraction
+b = Fraction('64')   # 64 — ціле число, записуємо як Fraction
+
+# Виконуємо множення
+answer = a * b
+```",,stop,gemma_sft_literal_pot,pot,True
+d4e520,N-DIV-MULTI,206,206,"```python
+# Обчислюємо 1236 : 6, де "":"" означає ділення
+# Записуємо числа у вигляді Fraction для точного обчислення
+# 1236 — ціле число, 6 — ціле число
+
+from fractions import Fraction
+
+# Крок 1: Записуємо числа у вигляді Fraction
+numerator = Fraction(1236)
+denominator = Fraction(6)
+
+# Крок 2: Виконуємо ділення
+answer = numerator / denominator
+```",,stop,gemma_sft_literal_pot,pot,True
+af2c91,WORD-1,248,248,"```python
+# Задача: У кожній коробці є 31 олівець. Усього є 8 коробок. Скільки олівців у всіх коробках разом?
+
+from fractions import Fraction
+
+# Кількість олівців у одній коробці
+olivets_per_box = Fraction(31)
+
+# Кількість коробок
+boxes = Fraction(8)
+
+# Обчислюємо загальну кількість олівців: кількість олівців у одній коробці помножена на кількість коробок
+answer = olivets_per_box * boxes
+```",,stop,gemma_sft_literal_pot,pot,True
+e498ba,AVG,43,43,"```python
+# Використовуємо модуль fractions для точних обчислень
+from fractions import Fraction
+
+# Довжини тіні в сантиметрах (записані як Fraction)
+lengths = [
+    Fraction('40'),     # 40 см
+    Fraction('42'),     # 42 см
+    Fraction('38'),     # 38 см
+    Fraction('52')      # 52 см
+]
+
+# Обчислюємо середню довжину тіні: сума довжин ділена на кількість днів
+total = sum(lengths)
+count = Fraction(len(lengths))
+average = total / count
+
+# Зберігаємо результат у змінну answer
+answer = average
+```",,stop,gemma_sft_literal_pot,pot,True
+338cf0,WORD-2,36,36,"```python
+# Задача: У їдальні є 4 столи. Біля кожного столу є 7 стільців, а ще є 8 стільців окремо біля стіни. Скільки всього стільців у їдальні?
+
+from fractions import Fraction
+
+# Кількість стілів
+tables = 4
+
+# Кількість стільців біля кожного столу
+chairs_per_table = 7
+
+# Кількість стільців окремо біля стіни
+extra_chairs = 8
+
+# Обчислюємо загальну кількість стільців
+# 1. Множимо кількість стілів на кількість стільців біля кожного столу
+# 2. Додаємо кількість стільців окремо біля стіни
+total_chairs = tables * chairs_per_table + extra_chairs
+
+# Зберігаємо результат у змінну answer
+answer = total_chairs
+```",,stop,gemma_sft_literal_pot,pot,True
+b464c5,N-ADD-MULTI,622,622,"```python
+# Обчислюємо вираз 139 + 483
+# 139 — це ціле число, 483 — це також ціле число
+# Додаємо два цілих числа
+from fractions import Fraction
+
+# Записуємо числа з умови
+a = Fraction('139')  # 139 записано як ціле число
+b = Fraction('483')  # 483 записано як ціле число
+
+# Виконуємо додавання
+answer = a + b
+```",,stop,gemma_sft_literal_pot,pot,True
+1b37ca,N-SUB-MULTI,606,606,"```python
+# Обчислюємо вираз 850 - 244
+# Всі числа записані як цілі, тому не потрібно використовувати Fraction
+# Виконуємо віднімання
+answer = 850 - 244
+```",,stop,gemma_sft_literal_pot,pot,True
+263328,F-REDUCE,1,1,"```python
+# Імпортуємо клас Fraction для точного обчислення дробів
+from fractions import Fraction
+
+# Задано дріб 20/240
+numerator = 20
+denominator = 240
+
+# Створюємо дріб за допомогою Fraction
+fraction = Fraction(numerator, denominator)
+
+# Скорочуємо дріб (Fraction автоматично здійснює скорочення)
+# Після скорочення дріб буде у формі чисельник/знаменник
+# Отримуємо чисельник скороченого дробу
+answer = fraction.numerator
+```",,stop,gemma_sft_literal_pot,pot,True
+dd6131,N-LCM,192,192,"```python
+# Імпортуємо клас Fraction для точних обчислень
+from fractions import Fraction
+
+# Записуємо числа з умови задачі як Fraction
+a = Fraction(64)
+b = Fraction(24)
+
+# Обчислюємо найменше спільне кратне (НСК) двох чисел
+# НСК можна знайти за формулою: НСК(a, b) = |a * b| / НСД(a, b)
+# Для цього використовуємо метод gcd (найбільший спільний дільник)
+from math import gcd
+
+# Обчислюємо НСД
+gcd_value = gcd(a.numerator, b.numerator)
+
+# Обчислюємо НСК
+lcm_value = (a * b) // gcd_value
+
+# Зберігаємо результат у змінну answer
+answer = lcm_value
+```",,stop,gemma_sft_literal_pot,pot,True
+b2ef16,U-LEN,1605,1605,"```python
+# Використовуємо модуль fractions для точних обчислень
+from fractions import Fraction
+
+# Задані дані з умови
+metres = 16  # метри
+centimetres = 5  # сантиметри
+
+# Перетворюємо метри в сантиметри (1 метр = 100 см)
+centimetres_from_metres = metres * Fraction(100)
+
+# Додаємо сантиметри
+total_centimetres = centimetres_from_metres + Fraction(centimetres)
+
+# Результат — це загальна кількість сантиметрів
+answer = total_centimetres
+```",,stop,gemma_sft_literal_pot,pot,True
+a27457,U-TIME,2100,2100,"```python
+# Переведення годин у хвилини: 1 година = 60 хвилин
+# Задано 35 годин, потрібно помножити на 60, щоб отримати хвилини
+
+from fractions import Fraction
+
+# Вводимо число годин
+hours = Fraction('35')
+
+# Обчислюємо кількість хвилин: 35 * 60
+answer = hours * Fraction(60)
+```",,stop,gemma_sft_literal_pot,pot,True
+83f713,N-ROUND,774800,774800,"```python
+# Задача: Округли число 774802 до сотень.
+
+# Оскільки число 774802 є цілим, ми можемо працювати з ним без дробової частини.
+# Для округлення до сотень потрібно:
+# 1. Поділити число на 100, отримати десятковий дріб.
+# 2. Округлити цей дріб до найближчого цілого.
+# 3. Помножити результат на 100, щоб отримати число, округлене до сотень.
+
+from fractions import Fraction
+
+# Вхідне число
+number = 774802
+
+# Округлення до сотень
+rounded_number = round(number / 100) * 100
+
+# Збереження результату у змінну answer
+answer = rounded_number
+```",,stop,gemma_sft_literal_pot,pot,True
+d2fa3f,N-POWER,114,114,"```python
+# Обчислюємо вираз: 10² + 14
+
+from fractions import Fraction
+
+# 1. Обчислюємо 10²
+square_of_10 = 10 ** 2
+
+# 2. Додаємо 14 до результату
+answer = square_of_10 + 14
+```",,stop,gemma_sft_literal_pot,pot,True
+a0ff79,AVG,8,8,"```python
+# Використовуємо модуль fractions для точних обчислень
+from fractions import Fraction
+
+# Кількість води в кожному відрі (записана як Fraction)
+volume1 = Fraction('2')     # 2 літри
+volume2 = Fraction('9')     # 9 літрів
+volume3 = Fraction('13')    # 13 літрів
+
+# Обчислюємо загальну кількість води
+total_volume = volume1 + volume2 + volume3
+
+# Обчислюємо середнє значення
+answer = total_volume / Fraction(3)
+```",,stop,gemma_sft_literal_pot,pot,True
+c73c8f,N-POWER,16,16,"```python
+# Обчисли: 4²
+
+from fractions import Fraction
+
+# Записуємо число 4 як ціле число
+num = 4
+
+# Підносимо число до квадрату
+answer = num ** 2
+```",,stop,gemma_sft_literal_pot,pot,True
+4a2052,N-SUB-MULTI,592,592,"```python
+# Обчислюємо вираз 801 - 209
+# Всі числа записані як цілі, тому не потрібно використовувати Fraction
+# Виконуємо віднімання
+answer = 801 - 209
+```",,stop,gemma_sft_literal_pot,pot,True
+90f2e2,U-MASS,5,50,"```python
+# Переведення 50 ц у тонни
+# 1 тонна = 1000 кг, 1 ц = 1000 кг, тому 1 ц = 1 тонна
+# Отже, 50 ц = 50 * 1 тонна
+
+from fractions import Fraction
+
+# Вводимо число 50 як ціле число
+number = 50
+
+# Обчислюємо кількість тонн
+answer = number  # 1 тонна = 1000 кг, 1 ц = 1000 кг, тому 1 ц = 1 тонна
+```",,stop,gemma_sft_literal_pot,pot,False
+3630bd,F-MIXED,10,10,"```python
+# Використовуємо модуль fractions для точного обчислення дробів
+from fractions import Fraction
+
+# Задано неправильний дріб 81/8
+# 81 — це чисельник, 8 — знаменник
+numerator = 81
+denominator = 8
+
+# Створюємо дріб за допомогою Fraction
+fraction = Fraction(numerator, denominator)
+
+# Виділяємо цілу частину дробу
+integer_part = fraction.numerator // fraction.denominator
+
+# Зберігаємо результат у змінну answer
+answer = integer_part
+```",,stop,gemma_sft_literal_pot,pot,True
+375235,MOTION,21,21,"```python
+# Використовуємо модуль fractions для точних обчислень
+from fractions import Fraction
+
+# Швидкість туриста (км/год)
+speed = Fraction('3')
+
+# Час руху (год)
+time = Fraction('7')
+
+# Відстань = швидкість * час
+distance = speed * time
+
+# Зберігаємо результат у змінну answer
+answer = distance
+```",,stop,gemma_sft_literal_pot,pot,True
+e4a698,WORD-1,109,109,"```python
+# Задача: Для змагань підготували 448 м'ячів. Під час гри використали 339 м'ячів. Скільки м'ячів лишилося?
+
+from fractions import Fraction
+
+# Кількість підготовлених м'ячів
+prepared_balls = Fraction(448)
+
+# Кількість використаних м'ячів
+used_balls = Fraction(339)
+
+# Обчислюємо кількість залишених м'ячів
+answer = prepared_balls - used_balls
+```",,stop,gemma_sft_literal_pot,pot,True
+1e64d8,U-LEN,44,44,"```python
+# Задача: Запиши в сантиметрах: 4 дм 4 см
+
+# 1 дм = 10 см, тому 4 дм = 4 * 10 = 40 см
+# Додаємо 4 см до 40 см
+# Результат: 44 см
+
+from fractions import Fraction
+
+# 4 дм = 4 * 10 см
+dm = Fraction(4)
+cm_from_dm = dm * Fraction(10)
+
+# 4 см
+cm_from_cm = Fraction(4)
+
+# Обчислюємо загальну кількість сантиметрів
+answer = cm_from_dm + cm_from_cm
+```",,stop,gemma_sft_literal_pot,pot,True
+ea01b4,WORD-1,443,443,"```python
+# Задача: З однієї яблуні зібрали 124 яблука, а з іншої — 319 яблук. Скільки яблук зібрали з двох яблунь?
+
+from fractions import Fraction
+
+# Кількість яблук з першої яблуні
+apples_from_first_tree = Fraction(124)
+
+# Кількість яблук з другої яблуні
+apples_from_second_tree = Fraction(319)
+
+# Обчислюємо загальну кількість яблук
+answer = apples_from_first_tree + apples_from_second_tree
+```",,stop,gemma_sft_literal_pot,pot,True
+741152,N-LCM,126,126,"```python
+# Імпортуємо клас Fraction для точних обчислень
+from fractions import Fraction
+
+# Записуємо числа з умови задачі як Fraction
+a = Fraction(18)
+b = Fraction(14)
+
+# Обчислюємо найменше спільне кратне (НСК) двох чисел
+# НСК можна знайти за формулою: НСК(a, b) = |a * b| / НСД(a, b)
+# Для цього використовуємо метод gcd (найбільший спільний дільник)
+from math import gcd
+
+# Обчислюємо НСД
+gcd_value = gcd(a.numerator, b.numerator)
+
+# Обчислюємо НСК
+lcm_value = (a * b) // gcd_value
+
+# Зберігаємо результат у змінну answer
+answer = lcm_value
+```",,stop,gemma_sft_literal_pot,pot,True
+cdb75e,EQ-MUL,224,224,"```python
+# Розв'яжемо рівняння x : 8 = 28, де "":"" означає ділення
+# Рівняння можна записати як x / 8 = 28
+# Щоб знайти x, помножимо обидві частини на 8
+
+from fractions import Fraction
+
+# Записуємо число з умови як Fraction
+right_side = Fraction('28')
+
+# Множимо обидві частини на 8, щоб знайти x
+x = right_side * 8
+
+# Зберігаємо результат у змінну answer
+answer = x
+```",,stop,gemma_sft_literal_pot,pot,True
+5bd247,N-DIV-MULTI,308,308,"```python
+# Обчислюємо 616 : 2, де "":"" означає ділення
+# Записуємо числа у вигляді Fraction для точного обчислення
+# 616 — ціле число, 2 — ціле число
+
+from fractions import Fraction
+
+# Крок 1: Записуємо числа у вигляді Fraction
+numerator = Fraction(616)
+denominator = Fraction(2)
+
+# Крок 2: Виконуємо ділення
+answer = numerator / denominator
+```",,stop,gemma_sft_literal_pot,pot,True
+cce719,N-ROUND,501000,501000,"```python
+# Задача: Округли число 500996 до сотень.
+
+# Оскільки число 500996 є цілим, ми можемо працювати з ним без дробової частини.
+# Для округлення до сотень потрібно:
+# 1. Поділити число на 100, отримати залишок.
+# 2. Округлити результат до найближчого цілого.
+# 3. Помножити на 100, щоб отримати число, округлене до сотень.
+
+from fractions import Fraction
+
+# Вхідне число
+number = 500996
+
+# Округлення до сотень
+rounded_number = round(number / 100) * 100
+
+# Збереження результату у змінну answer
+answer = rounded_number
+```",,stop,gemma_sft_literal_pot,pot,True
+edf178,U-MASS,3442,3442,"```python
+# Задача: Запиши в грамах: 3 кг 442 г.
+
+# 1. 1 кг = 1000 г, тому 3 кг = 3 * 1000 г
+# 2. Додаємо 442 г до 3000 г
+# 3. Результат — це загальна кількість грамів
+
+from fractions import Fraction
+
+# 3 кг = 3 * 1000 г
+kg_to_grams = Fraction(3) * Fraction(1000)
+
+# Додаємо 442 г
+added_grams = Fraction(442)
+
+# Обчислюємо загальну кількість грамів
+answer = kg_to_grams + added_grams
+```",,stop,gemma_sft_literal_pot,pot,True
+1018d7,N-SUB-MULTI,18,18,"```python
+# Обчислюємо вираз 717 - 699
+# Всі числа записані як цілі, тому не потрібно використовувати Fraction
+# Виконуємо віднімання
+answer = 717 - 699
+```",,stop,gemma_sft_literal_pot,pot,True
+d43cc5,N-MUL-MULTI,2205,2205,"```python
+# Обчисли: 63 × 35
+
+from fractions import Fraction
+
+# Записуємо числа з умови
+a = Fraction(63)  # 63 — ціле число
+b = Fraction(35)  # 35 — ціле число
+
+# Виконуємо множення
+answer = a * b
+```",,stop,gemma_sft_literal_pot,pot,True
+8aaaf2,N-DIVREM,2,2,"```python
+# Задача: Знайди остачу від ділення 65 на 3
+
+from fractions import Fraction
+
+# Вводимо числа з умови
+dividend = Fraction(65)  # Ділене
+divisor = Fraction(3)    # Дільник
+
+# Обчислюємо остачу від ділення
+# Остача = ділене - (дільник * (ділене // дільник))
+quotient = dividend // divisor
+remainder = dividend - (divisor * quotient)
+
+# Зберігаємо результат у змінну answer
+answer = remainder
+```",,stop,gemma_sft_literal_pot,pot,True
+263ef4,N-GCD,8,8,"```python
+# Імпортуємо клас Fraction для точних обчислень
+from fractions import Fraction
+
+# Записуємо числа з умови задачі як Fraction
+a = Fraction(72)
+b = Fraction(40)
+
+# Обчислюємо найбільший спільний дільник (НСД) чисел a і b
+# Використовуємо алгоритм Евкліда для обчислення НСД
+def gcd(x, y):
+    while y:
+        x, y = y, x % y
+    return x
+
+# Знаходимо НСД чисел 72 і 40
+answer = gcd(a, b)
+```",,stop,gemma_sft_literal_pot,pot,True
+44c5dd,N-ORDER,32,32,"```python
+# Обчислюємо вираз: 72 - 8 × 5
+
+# Використовуємо модуль fractions.Fraction для точних обчислень
+from fractions import Fraction
+
+# Записуємо числа з умови
+# 72 — ціле число, записуємо як є
+# 8 — ціле число, записуємо як є
+# 5 — ціле число, записуємо як є
+
+# Виконуємо множення 8 × 5
+multiplication_result = Fraction(8) * Fraction(5)
+
+# Виконуємо віднімання 72 - (8 × 5)
+answer = Fraction(72) - multiplication_result
+```",,stop,gemma_sft_literal_pot,pot,True
+a23b7a,WORD-1,29,29,"```python
+# Задача: Заплатили 290 грн за 10 зошитів, усі зошити однакові. Скільки гривень коштує один зошит?
+
+from fractions import Fraction
+
+# Крок 1: Записуємо вартість усіх зошитів як Fraction
+total_cost = Fraction('290')
+
+# Крок 2: Записуємо кількість зошитів як Fraction
+number_of_notebooks = Fraction(10)
+
+# Крок 3: Обчислюємо вартість одного зошита, ділячи загальну вартість на кількість зошитів
+answer = total_cost / number_of_notebooks
+```",,stop,gemma_sft_literal_pot,pot,True
+c6c8cf,WORD-2,29,29,"```python
+# Використовуємо модуль fractions для точних обчислень
+from fractions import Fraction
+
+# Довжина стрічки
+total_length = Fraction('208')
+
+# Відрізано першого разу
+first_cut = Fraction('118')
+
+# Відрізано другого разу
+second_cut = Fraction('61')
+
+# Обчислюємо залишок стрічки
+answer = total_length - first_cut - second_cut
+```",,stop,gemma_sft_literal_pot,pot,True
+f20baa,EQ-ADD-SUB,547,547,"```python
+# Розв'яжемо рівняння x - 275 = 272
+# Крок 1: Запишемо числа з умови як Fraction
+# 275 — ціле число, записуємо як є
+# 272 — ціле число, записуємо як є
+
+from fractions import Fraction
+
+# Крок 2: Розв'яжемо рівняння, додавши 275 до обох частин
+x = Fraction(275) + Fraction(272)
+
+# Крок 3: Збережемо результат у змінну answer
+answer = x
+```",,stop,gemma_sft_literal_pot,pot,True
+4d52f4,MOTION,256,256,"```python
+# Використовуємо модуль fractions для точних обчислень
+from fractions import Fraction
+
+# Швидкість першого велосипедиста (км/год)
+speed1 = Fraction('13')
+
+# Швидкість другого велосипедиста (км/год)
+speed2 = Fraction('19')
+
+# Час до зустрічі (год)
+time = Fraction(8)
+
+# Обчислюємо загальну відстань, яку подолали велосипедисти разом
+# Відстань = швидкість * час
+distance1 = speed1 * time
+distance2 = speed2 * time
+
+# Початкова відстань між ними — це сума відстаней, які подолали велосипедисти
+answer = distance1 + distance2
+```",,stop,gemma_sft_literal_pot,pot,True
+ccd2fa,N-DIVTEST,3,3,"```python
+# Використовуємо модуль fractions для точних обчислень
+from fractions import Fraction
+
+# Список чисел з умови задачі
+numbers = [290, 581, 336, 875, 429, 956, 743, 781]
+
+# Підрахунок кількості чисел, які діляться на 2
+count = 0
+for num in numbers:
+    # Перевіряємо, чи число ділиться на 2
+    if num % 2 == 0:
+        count += 1
+
+# Результат — кількість чисел, які діляться на 2
+answer = count
+```",,stop,gemma_sft_literal_pot,pot,True
+802ed0,P-PCT,520,52000,"```python
+# Задача: Туристи пройшли 25% маршруту, і це 130 км. Яка довжина всього маршруту в кілометрах?
+
+from fractions import Fraction
+
+# 25% = 25/100
+# 130 км — це 25% маршруту
+# Отже, 100% = 130 / 25 * 100
+
+# Обчислюємо 100%
+percent = Fraction(25, 100)
+# Обчислюємо загальну довжину маршруту
+total_distance = Fraction(130, 1) / percent * Fraction(100, 1)
+
+answer = total_distance
+```",,stop,gemma_sft_literal_pot,pot,False
+4ec0a9,N-ADD-MULTI,1522,1522,"```python
+# Обчислюємо вираз 829 + 693
+# Всі числа записані як цілі, тому не потрібно використовувати Fraction
+# Додаємо числа за допомогою додавання
+answer = 829 + 693
+```",,stop,gemma_sft_literal_pot,pot,True
+579dec,EQ-ADD-SUB,372,372,"```python
+# Розв'яжемо рівняння x - 64 = 308
+# Крок 1: Запишемо числа з умови як Fraction
+# 64 — ціле число, 308 — ціле число
+
+from fractions import Fraction
+
+# Крок 2: Додамо 64 до 308, щоб знайти x
+x = Fraction(308) + Fraction(64)
+
+# Крок 3: Збережемо результат у змінну answer
+answer = x
+```",,stop,gemma_sft_literal_pot,pot,True
+f51afd,D-SUB,24.41,24.41,"```python
+# Обчислюємо вираз 25,61 - 1,2, використовуючи Fraction для точних обчислень
+
+from fractions import Fraction
+
+# Замінюємо кому на крапку для правильної інтерпретації десяткових дробів
+a = Fraction('25.61')
+b = Fraction('1.2')
+
+# Виконуємо віднімання
+answer = a - b
+```",,stop,gemma_sft_literal_pot,pot,True
+650f9d,P-PCT,138,138,"```python
+# Задача: Знайди 25% від числа 552.
+
+from fractions import Fraction
+
+# 25% — це 25/100, записуємо як Fraction
+percent = Fraction(25, 100)
+
+# Число 552 — це ціле число, записуємо як Fraction
+number = Fraction(552)
+
+# Обчислюємо 25% від числа 552
+answer = number * percent
+```",,stop,gemma_sft_literal_pot,pot,True
+e9e646,D-SUB,11.22,11.22,"```python
+# Обчислюємо вираз 18,62 - 7,4, використовуючи Fraction для точних обчислень
+
+from fractions import Fraction
+
+# Замінюємо кому на крапку для правильної інтерпретації десяткових дробів
+a = Fraction('18.62')
+b = Fraction('7.4')
+
+# Виконуємо віднімання
+answer = a - b
+```",,stop,gemma_sft_literal_pot,pot,True
+a5dc58,N-MUL-MULTI,24960,24960,"```python
+# Обчисли: 260 × 96
+
+from fractions import Fraction
+
+# Записуємо числа з умови
+a = Fraction(260)  # Ціле число 260
+b = Fraction(96)   # Ціле число 96
+
+# Виконуємо множення
+answer = a * b
+```",,stop,gemma_sft_literal_pot,pot,True
+848320,U-LEN,32,32,"```python
+# Переведення 320 дм у метри
+# 1 дм = 0.1 м, тому множимо 320 на 0.1
+from fractions import Fraction
+
+# Записуємо число 320 як ціле число
+dm = 320
+
+# Записуємо коефіцієнт перетворення дм у метри
+dm_to_m = Fraction(0.1)
+
+# Обчислюємо кількість метрів
+answer = dm * dm_to_m
+```",,stop,gemma_sft_literal_pot,pot,True
+7879e9,WORD-2,65,65,"```python
+# Використовуємо модуль fractions для точних обчислень
+from fractions import Fraction
+
+# Кількість пакетів
+packets = Fraction(12)
+
+# Кількість яблук у кожному пакеті
+apples_per_packet = Fraction(3)
+
+# Додаткові яблука
+additional_apples = Fraction(29)
+
+# Обчислюємо загальну кількість яблук
+# 1. Множимо кількість пакетів на кількість яблук у кожному пакеті
+# 2. Додаємо додаткові яблука
+total_apples = packets * apples_per_packet + additional_apples
+
+# Зберігаємо результат у змінну answer
+answer = total_apples
+```",,stop,gemma_sft_literal_pot,pot,True
+864889,U-MASS,41,4100,"```python
+# Задача: Запиши в центнерах: 4 т 1 ц.
+
+# 1 тонна = 1000 кг
+# 1 центнер = 100 кг
+
+# 4 тонни = 4 * 1000 кг = 4000 кг
+# 1 центнер = 100 кг
+
+# 4 тонни + 1 центнер = 4000 кг + 100 кг = 4100 кг
+# 4100 кг / 100 кг/центнер = 41 центнерів
+
+from fractions import Fraction
+
+# 4 тонни = 4 * 1000 кг
+tons = Fraction(4) * Fraction(1000)
+
+# 1 центнер = 100 кг
+centners = Fraction(1) * Fraction(100)
+
+# Обчислюємо загальну кількість в центнерах
+answer = tons + centners
+```",,stop,gemma_sft_literal_pot,pot,False
+e32159,EQ-ADD-SUB,314,314,"```python
+# Розв'яжемо рівняння x - 66 = 248
+# Крок 1: Запишемо числа з умови як Fraction
+# 66 — ціле число, 248 — ціле число
+
+from fractions import Fraction
+
+# Крок 2: Розв'яжемо рівняння, додавши 66 до обох частин
+x = Fraction(248) + Fraction(66)
+
+# Крок 3: Збережемо результат у змінну answer
+answer = x
+```",,stop,gemma_sft_literal_pot,pot,True
+e6f18d,N-DIVREM,2,2,"```python
+# Задача: Знайди остачу від ділення 121 на 7
+
+from fractions import Fraction
+
+# Записуємо числа з умови у вигляді Fraction
+dividend = Fraction(121)  # Ділене
+divisor = Fraction(7)     # Дільник
+
+# Обчислюємо остачу від ділення
+# Остача = ділене - (дільник * (ділене // дільник))
+quotient = dividend // divisor
+remainder = dividend - (divisor * quotient)
+
+# Зберігаємо результат у змінну answer
+answer = remainder
+```",,stop,gemma_sft_literal_pot,pot,True
+1e2a9f,EQ-ADD-SUB,182,182,"```python
+# Розв'яжемо рівняння: 369 - x = 187
+
+# Крок 1: Запишемо числа з умови як Fraction
+# 369 — ціле число, записуємо як є
+# 187 — ціле число, записуємо як є
+
+from fractions import Fraction
+
+# Крок 2: Перетворимо числа в Fraction для точних обчислень
+a = Fraction(369)
+b = Fraction(187)
+
+# Крок 3: Розв'яжемо рівняння: x = a - b
+x = a - b
+
+# Крок 4: Збережемо результат у змінну answer
+answer = x
+```",,stop,gemma_sft_literal_pot,pot,True
+208e7c,N-DIVREM,19,19,"```python
+# Задача: Знайди неповну частку від ділення 98 на 5.
+
+from fractions import Fraction
+
+# Використовуємо Fraction для точного ділення
+# 98 — ціле число, записуємо як є
+# 5 — ціле число, записуємо як є
+# Ділимо 98 на 5, отримуємо дріб
+# Неповна частка — це ціла частина результату ділення
+result = Fraction(98, 5)
+
+# Отримуємо неповну частку, це ціла частина дробу
+answer = result.numerator // result.denominator
+```",,stop,gemma_sft_literal_pot,pot,True
+c39805,WORD-2,12,12,"```python
+# Використовуємо модуль fractions для точних обчислень
+from fractions import Fraction
+
+# Дані з умови задачі
+speed_day1 = Fraction('3')  # швидкість в км/год
+time_day1 = Fraction('2')   # час в годинах
+speed_day2 = Fraction('3')  # швидкість в км/год
+time_day2 = Fraction('2')   # час в годинах
+
+# Обчислюємо відстань за перший день: швидкість * час
+distance_day1 = speed_day1 * time_day1
+
+# Обчислюємо відстань за другий день: швидкість * час
+distance_day2 = speed_day2 * time_day2
+
+# Обчислюємо загальну відстань: сума відстаней за два дні
+answer = distance_day1 + distance_day2
+```",,stop,gemma_sft_literal_pot,pot,True
+82438d,MOTION,22,22,"```python
+# Використовуємо модуль fractions для точних обчислень
+from fractions import Fraction
+
+# Швидкість плавця (в м/хв)
+speed = Fraction('34')
+
+# Весь шлях (в метрах)
+distance = Fraction('748')
+
+# Час руху = шлях / швидкість
+answer = distance / speed
+```",,stop,gemma_sft_literal_pot,pot,True
+f655f7,U-LEN,360,360,"```python
+# Переведення 36 дм у сантиметри
+# 1 дм = 10 см, тому множимо 36 на 10
+from fractions import Fraction
+
+# Записуємо число 36 як ціле число
+dm = 36
+
+# Множимо на 10, щоб отримати сантиметри
+answer = dm * 10
+```",,stop,gemma_sft_literal_pot,pot,True
+2650b3,N-POWER,11,11,"```python
+# Обчислюємо вираз: 2³ + 3
+
+from fractions import Fraction
+
+# 2³ — це 2 помножене на себе три рази
+two_cubed = 2 ** 3
+
+# Додаємо 3 до результату
+answer = two_cubed + 3
+```",,stop,gemma_sft_literal_pot,pot,True
+4b5c1a,N-ADD-MULTI,951,951,"```python
+# Обчислюємо вираз 339 + 612
+# Всі числа записані як цілі, тому не потрібно використовувати Fraction
+# Додаємо числа за допомогою додавання
+answer = 339 + 612
+```",,stop,gemma_sft_literal_pot,pot,True
+236204,G-VOL,96,96,"```python
+# Об'єм прямокутного паралелепіпеда обчислюється за формулою: довжина * ширина * висота
+
+# Використовуємо Fraction для точних обчислень
+from fractions import Fraction
+
+# Довжина: 12 дм (ціле число)
+length = Fraction(12)
+
+# Ширина: 2 дм (ціле число)
+width = Fraction(2)
+
+# Висота: 4 дм (ціле число)
+height = Fraction(4)
+
+# Обчислюємо об'єм
+volume = length * width * height
+
+# Зберігаємо результат у змінну answer
+answer = volume
+```",,stop,gemma_sft_literal_pot,pot,True
+0ec0e2,N-SUB-MULTI,3,3,"```python
+# Обчислюємо вираз 641 - 638
+# Всі числа записані як цілі, тому не потрібно використовувати Fraction
+# Виконуємо віднімання
+answer = 641 - 638
+```",,stop,gemma_sft_literal_pot,pot,True
+395869,G-VOL,480,480,"```python
+# Об'єм прямокутного паралелепіпеда обчислюється за формулою: довжина * ширина * висота
+
+# Використовуємо Fraction для точних обчислень
+from fractions import Fraction
+
+# Довжина: 10 дм (ціле число)
+length = Fraction(10)
+
+# Ширина: 8 дм (ціле число)
+width = Fraction(8)
+
+# Висота: 6 дм (ціле число)
+height = Fraction(6)
+
+# Обчислюємо об'єм
+volume = length * width * height
+
+# Зберігаємо результат у змінну answer
+answer = volume
+```",,stop,gemma_sft_literal_pot,pot,True
+723d82,D-MUL10,2521,2521,"```python
+# Обчислюємо 2,521 × 1000
+
+# Замінюємо кому на крапку для створення дробу
+# Використовуємо Fraction для точного обчислення
+from fractions import Fraction
+
+# Перетворюємо 2,521 в Fraction
+num1 = Fraction('2.521')
+
+# Множимо на 1000
+result = num1 * 1000
+
+# Зберігаємо результат у змінну answer
+answer = result
+```",,stop,gemma_sft_literal_pot,pot,True
+706478,U-LEN,29,29,"```python
+# Переведення 290 мм у сантиметри
+# 1 см = 10 мм, тому ділимо 290 на 10
+from fractions import Fraction
+
+# Вводимо дані з умови
+mm = Fraction('290')  # 290 мм
+mm_per_cm = Fraction('10')  # 10 мм в 1 см
+
+# Обчислюємо кількість сантиметрів
+answer = mm / mm_per_cm
+```",,stop,gemma_sft_literal_pot,pot,True
+a509ce,WORD-2,25,25,"```python
+# Задача: Першого дня зібрали 94 кг яблук, другого дня зібрали 81 кг. Усі яблука порівну розклали у 7 ящиків. Скільки кілограмів яблук у кожному ящику?
+
+from fractions import Fraction
+
+# Крок 1: Записуємо кількість зібраних яблук кожного дня як Fraction
+day1 = Fraction('94')  # 94 кг
+day2 = Fraction('81')  # 81 кг
+
+# Крок 2: Обчислюємо загальну кількість яблук
+total_apples = day1 + day2
+
+# Крок 3: Ділимо загальну кількість яблук на кількість ящиків
+answer = total_apples / Fraction(7)
+```",,stop,gemma_sft_literal_pot,pot,True
+8b23f0,N-POWER,184,184,"```python
+# Обчислюємо вираз: 12² + 40
+
+from fractions import Fraction
+
+# 1. Обчислюємо квадрат числа 12
+square_of_12 = Fraction(12) ** 2
+
+# 2. Додаємо до нього число 40
+answer = square_of_12 + Fraction(40)
+```",,stop,gemma_sft_literal_pot,pot,True
+1c3e16,N-GCD,16,16,"```python
+# Імпортуємо клас Fraction для точних обчислень
+from fractions import Fraction
+
+# Записуємо числа з умови задачі як Fraction
+a = Fraction(48)
+b = Fraction(112)
+
+# Обчислюємо найбільший спільний дільник (НСД) чисел a і b
+# Використовуємо алгоритм Евкліда для обчислення НСД
+def gcd(x, y):
+    while y:
+        x, y = y, x % y
+    return x
+
+# Знаходимо НСД чисел a і b
+answer = gcd(a, b)
+```",,stop,gemma_sft_literal_pot,pot,True
+f9b689,U-TIME,55,55,"```python
+# Переведення 3300 хвилин у години
+# 1 година = 60 хвилин, тому ділимо 3300 на 60
+
+from fractions import Fraction
+
+# Вводимо числа з умови
+minutes = Fraction('3300')  # 3300 хвилин
+minutes_per_hour = Fraction('60')  # 1 година = 60 хвилин
+
+# Обчислюємо кількість годин
+answer = minutes / minutes_per_hour
+```",,stop,gemma_sft_literal_pot,pot,True
+6e9e5c,U-LEN,12139,12139,"```python
+# Використовуємо модуль fractions для точних обчислень
+from fractions import Fraction
+
+# 1. Записуємо дані з умови задачі
+# 12 км = 12000 метрів
+# 139 м — це просто 139 метрів
+
+# 2. Обчислюємо загальну кількість метрів
+# 12000 + 139 = ?
+
+# 3. Додаємо числа
+result = Fraction(12000) + Fraction(139)
+
+# 4. Зберігаємо результат у змінну answer
+answer = result
+```",,stop,gemma_sft_literal_pot,pot,True
+57c990,WORD-2,340,340,"```python
+# Задача: У шкільному магазині було 494 зошити. Привезли ще 135 зошитів, а потім продали 289 зошитів. Скільки зошитів стало в магазині?
+
+from fractions import Fraction
+
+# Крок 1: Початкова кількість зошитів
+initial_notebooks = Fraction(494)
+
+# Крок 2: Привезли ще 135 зошитів
+added_notebooks = Fraction(135)
+
+# Крок 3: Продали 289 зошитів
+sold_notebooks = Fraction(289)
+
+# Крок 4: Обчислюємо загальну кількість зошитів після доставки
+total_after_delivery = initial_notebooks + added_notebooks
+
+# Крок 5: Обчислюємо кількість зошитів після продажу
+final_count = total_after_delivery - sold_notebooks
+
+# Зберігаємо результат у змінну answer
+answer = final_count
+```",,stop,gemma_sft_literal_pot,pot,True
+202cb1,N-MUL-MULTI,1725,1725,"```python
+# Обчисли: 75 × 23
+
+from fractions import Fraction
+
+# Записуємо числа з умови
+# 75 — ціле число, записуємо як є
+# 23 — ціле число, записуємо як є
+
+# Виконуємо множення
+answer = Fraction(75) * Fraction(23)
+```",,stop,gemma_sft_literal_pot,pot,True
+212751,EQ-MUL,23,23,"```python
+# Розв'яжемо рівняння 9 × x = 207
+# Крок 1: Запишемо числа з умови у вигляді Fraction
+# 9 — ціле число, 207 — ціле число
+
+from fractions import Fraction
+
+# Крок 2: Розв'яжемо рівняння, поділивши обидві частини на 9
+x = Fraction(207) / Fraction(9)
+
+# Крок 3: Збережемо результат у змінну answer
+answer = x
+```",,stop,gemma_sft_literal_pot,pot,True
+a7d833,N-ADD-MULTI,1492,1492,"```python
+# Обчислюємо вираз 776 + 716
+# Всі числа записані як цілі, тому не потрібно використовувати Fraction
+# Додаємо числа за допомогою додавання
+answer = 776 + 716
+```",,stop,gemma_sft_literal_pot,pot,True
+008297,N-DIV-MULTI,5802,5802,"```python
+# Обчислюємо 34812 : 6, де "":"" означає ділення
+# Записуємо числа у вигляді Fraction для точного обчислення
+# 34812 — ціле число, 6 — ціле число
+
+from fractions import Fraction
+
+# Крок 1: Записуємо числа у вигляді Fraction
+numerator = Fraction(34812)
+denominator = Fraction(6)
+
+# Крок 2: Виконуємо ділення
+answer = numerator / denominator
+```",,stop,gemma_sft_literal_pot,pot,True
+549813,N-DIV-MULTI,506,506,"```python
+# Обчислюємо 1518 : 3, де "":"" означає ділення
+# Записуємо числа у вигляді Fraction для точного обчислення
+# 1518 — ціле число, 3 — ціле число
+
+from fractions import Fraction
+
+# Крок 1: Записуємо числа у вигляді Fraction
+numerator = Fraction(1518)
+denominator = Fraction(3)
+
+# Крок 2: Виконуємо ділення
+answer = numerator / denominator
+```",,stop,gemma_sft_literal_pot,pot,True
+f54cd1,N-ROUND,27000,27000,"```python
+# Задача: Округли число 27457 до тисяч.
+
+# Оскільки число 27457 є цілим, ми можемо працювати з ним без дробової частини.
+# Для округлення до тисяч потрібно:
+# 1. Поділити число на 1000
+# 2. Округлити результат до найближчого цілого
+# 3. Помножити результат на 1000
+
+from fractions import Fraction
+
+# Вхідне число
+number = 27457
+
+# Округлення до тисяч
+rounded_number = round(number / 1000) * 1000
+
+# Збереження результату у змінну answer
+answer = rounded_number
+```",,stop,gemma_sft_literal_pot,pot,True
+bf04b7,WORD-2,97,97,"```python
+# Задача: У магазин привезли 4 ящики, у кожному ящику є 25 яблук. За день продали 3 яблука. Скільки яблук залишилося?
+
+from fractions import Fraction
+
+# Крок 1: Обчислимо загальну кількість яблук, які привезли в магазин
+total_apples = Fraction(4) * Fraction(25)
+
+# Крок 2: Віднімемо кількість проданих яблук від загальної кількості
+remaining_apples = total_apples - Fraction(3)
+
+# Зберігаємо результат у змінну answer
+answer = remaining_apples
+```",,stop,gemma_sft_literal_pot,pot,True
+1e29d1,WORD-2,22,22,"```python
+# Задача: У двох бочках було 47 л і 19 л соку. Увесь сік порівну розлили у 3 бідони. Скільки літрів соку у кожному бідоні?
+
+from fractions import Fraction
+
+# Крок 1: Записуємо кількість соку в кожній бочці як Fraction
+# 47 л — ціле число, записуємо як є
+# 19 л — ціле число, записуємо як є
+
+# Крок 2: Обчислюємо загальну кількість соку
+total_syrup = Fraction(47) + Fraction(19)
+
+# Крок 3: Ділимо загальну кількість соку на кількість бідонів (3)
+# Ділення виконується точно за допомогою Fraction
+answer = total_syrup / Fraction(3)
+```",,stop,gemma_sft_literal_pot,pot,True
+0eabf9,N-SUB-MULTI,97,97,"```python
+# Обчислюємо вираз 304 - 207
+# Всі числа записані як цілі, тому не потрібно використовувати Fraction
+# Виконуємо віднімання
+answer = 304 - 207
+```",,stop,gemma_sft_literal_pot,pot,True
+2e2a71,AVG,60,60,"```python
+# Використовуємо модуль fractions для точних обчислень
+from fractions import Fraction
+
+# Довжини тіні в сантиметрах (записані як Fraction)
+lengths = [
+    Fraction('62'),     # 62 см
+    Fraction('65'),     # 65 см
+    Fraction('53')      # 53 см
+]
+
+# Обчислюємо середню довжину тіні: сума довжин ділена на кількість днів
+average_length = sum(lengths) / len(lengths)
+
+# Зберігаємо результат у змінну answer
+answer = average_length
+```",,stop,gemma_sft_literal_pot,pot,True
+eb436d,F-MIXED,12,12,"```python
+# Використовуємо модуль fractions для точного обчислення дробів
+from fractions import Fraction
+
+# Задано неправильний дріб 149/12
+# 149 — це чисельник, 12 — це знаменник
+numerator = 149
+denominator = 12
+
+# Створюємо дріб
+fraction = Fraction(numerator, denominator)
+
+# Виділяємо цілу частину дробу
+integer_part = fraction.numerator // fraction.denominator
+
+# Зберігаємо результат у змінну answer
+answer = integer_part
+```",,stop,gemma_sft_literal_pot,pot,True
+158a59,WORD-2,68,68,"```python
+# Використовуємо модуль fractions для точних обчислень
+from fractions import Fraction
+
+# Кількість пакетів
+packets = Fraction(12)
+
+# Кількість яблук у кожному пакеті
+apples_per_packet = Fraction(4)
+
+# Додаткові яблука
+additional_apples = Fraction(20)
+
+# Обчислюємо загальну кількість яблук
+# 1. Множимо кількість пакетів на кількість яблук у кожному пакеті
+# 2. Додаємо додаткові яблука
+total_apples = packets * apples_per_packet + additional_apples
+
+# Зберігаємо результат у змінну answer
+answer = total_apples
+```",,stop,gemma_sft_literal_pot,pot,True
+94996a,N-DIVTEST,2,2,"```python
+# Використовуємо модуль fractions для точних обчислень
+from fractions import Fraction
+
+# Список чисел з умови задачі
+numbers = [250, 453, 603, 449, 517, 658, 376, 221]
+
+# Підрахунок кількості чисел, які діляться на 3
+count = 0
+for num in numbers:
+    # Перевіряємо, чи число ділиться на 3
+    if num % 3 == 0:
+        count += 1
+
+# Результат — кількість чисел, які діляться на 3
+answer = count
+```",,stop,gemma_sft_literal_pot,pot,True
+637c11,N-DIV-MULTI,302,302,"```python
+# Обчислюємо 604 : 2, де "":"" означає ділення
+# Записуємо числа у вигляді Fraction для точного обчислення
+# 604 — ціле число, 2 — ціле число
+
+from fractions import Fraction
+
+# Крок 1: Записуємо числа у вигляді Fraction
+numerator = Fraction(604)
+denominator = Fraction(2)
+
+# Крок 2: Виконуємо ділення
+answer = numerator / denominator
+```",,stop,gemma_sft_literal_pot,pot,True
+abae35,WORD-1,24,24,"```python
+# Задача: У залі порівну розставили 264 стільці у 11 рядів. Скільки стільців у кожному ряду?
+
+from fractions import Fraction
+
+# Кількість стільців — 264 (ціле число)
+# Кількість рядів — 11 (ціле число)
+
+# Обчислюємо кількість стільців у кожному ряду: 264 / 11
+# Використовуємо Fraction для точного ділення
+answer = Fraction(264, 11)
+```",,stop,gemma_sft_literal_pot,pot,True
+a9f530,N-ADD-MULTI,1564,1564,"```python
+# Обчислюємо вираз 807 + 757
+# Всі числа записані як цілі, тому не потрібно використовувати Fraction
+# Додаємо числа за допомогою додавання
+answer = 807 + 757
+```",,stop,gemma_sft_literal_pot,pot,True
+a55020,U-MASS,42000,42000,"```python
+# Переведення 42 кг у грами
+# 1 кг = 1000 г, тому множимо 42 на 1000
+
+from fractions import Fraction
+
+# Вводимо число 42 як ціле число
+kg = 42
+
+# Множимо на 1000 для отримання грамів
+answer = kg * 1000
+```",,stop,gemma_sft_literal_pot,pot,True
+1d244a,WORD-2,327,327,"```python
+# Використовуємо модуль fractions для точних обчислень
+from fractions import Fraction
+
+# Довжина стрічки
+total_length = Fraction('625')
+
+# Відрізано першого разу
+first_cut = Fraction('89')
+
+# Відрізано другого разу
+second_cut = Fraction('209')
+
+# Обчислюємо залишок стрічки
+answer = total_length - first_cut - second_cut
+```",,stop,gemma_sft_literal_pot,pot,True
+74bf58,N-SUB-MULTI,349,349,"```python
+# Обчислюємо вираз: 496 - 147
+# Всі числа записані як цілі, тому не потрібно використовувати Fraction
+# Виконуємо віднімання
+answer = 496 - 147
+```",,stop,gemma_sft_literal_pot,pot,True
+70706a,U-LEN,43,43,"```python
+# Переведення 4300 см у метри
+# 1 метр = 100 см, тому ділимо 4300 на 100
+from fractions import Fraction
+
+# Вводимо число 4300 як ціле число
+cm = 4300
+
+# Переведення в метри: ділимо на 100
+answer = cm / 100
+```",,stop,gemma_sft_literal_pot,pot,True
+40b217,AVG,21,21,"```python
+# Використовуємо модуль fractions для точних обчислень
+from fractions import Fraction
+
+# Довжини тіні в сантиметрах (записані як Fraction)
+lengths = [
+    Fraction('20'),     # 20 см
+    Fraction('23'),     # 23 см
+    Fraction('16'),     # 16 см
+    Fraction('17'),     # 17 см
+    Fraction('29')      # 29 см
+]
+
+# Обчислюємо середню довжину тіні: сума довжин ділена на кількість днів
+total = sum(lengths)
+count = Fraction(len(lengths))
+average = total / count
+
+# Зберігаємо результат у змінну answer
+answer = average
+```",,stop,gemma_sft_literal_pot,pot,True
+46af8c,N-ROUND,22000,22000,"```python
+# Задача: Округли число 22435 до тисяч.
+
+# Число 22435 — ціле, записуємо його без змін
+number = 22435
+
+# Округлення до тисяч означає, що ми зменшуємо число до найближчого тисячного
+# Для цього ділимо число на 1000, округляємо до цілого, потім множимо на 1000
+answer = round(number / 1000) * 1000
+```",,stop,gemma_sft_literal_pot,pot,True
+6e35de,N-DIVTEST,2,2,"```python
+# Використовуємо модуль fractions для точних обчислень
+from fractions import Fraction
+
+# Список чисел з умови задачі
+numbers = [193, 380, 784, 805, 261, 778, 470, 319]
+
+# Підрахунок кількості чисел, які діляться на 10
+count = 0
+for num in numbers:
+    # Перевіряємо, чи ділиться число на 10
+    if num % 10 == 0:
+        count += 1
+
+# Результат — кількість чисел, які діляться на 10
+answer = count
+```",,stop,gemma_sft_literal_pot,pot,True
+7d7f7f,MOTION,30,30,"```python
+# Використовуємо модуль fractions для точних обчислень
+from fractions import Fraction
+
+# Дані з умови задачі
+distance = Fraction('90')  # відстань, яку проїхав катер (км)
+time = Fraction(3)          # час, за який проїхав катер (год)
+
+# Швидкість — це відстань, поділена на час
+# Використовуємо Fraction для точного ділення
+answer = distance / time
+```",,stop,gemma_sft_literal_pot,pot,True
+61b1c6,N-ROUND,622000,622000,"```python
+# Задача: Округли число 622371 до тисяч.
+
+# Оскільки число 622371 є цілим, ми можемо працювати з ним без дробової частини.
+# Для округлення до тисяч потрібно:
+# 1. Поділити число на 1000
+# 2. Округлити результат до найближчого цілого
+# 3. Помножити результат на 1000
+
+from fractions import Fraction
+
+# Вхідне число
+number = 622371
+
+# Округлення до тисяч
+rounded_number = round(number / 1000) * 1000
+
+# Збереження результату у змінну answer
+answer = rounded_number
+```",,stop,gemma_sft_literal_pot,pot,True
+60581c,N-ADD-MULTI,1053,1053,"```python
+# Обчислюємо вираз 558 + 495
+# Всі числа записані як цілі, тому не потрібно використовувати Fraction
+# Додаємо числа за допомогою додавання
+answer = 558 + 495
+```",,stop,gemma_sft_literal_pot,pot,True
+63989a,N-SUB-MULTI,213,213,"```python
+# Обчислюємо вираз 942 - 729
+# Всі числа записані як цілі, тому не потрібно використовувати Fraction
+# Виконуємо віднімання
+answer = 942 - 729
+```",,stop,gemma_sft_literal_pot,pot,True
+9e5cf6,D-ADD,11.5,11.5,"```python
+# Обчислюємо вираз 8,8 + 2,7 за допомогою модуля fractions.Fraction для точних обчислень
+
+from fractions import Fraction
+
+# Записуємо кожне число з умови як Fraction, замінюючи кому на крапку
+a = Fraction('8.8')  # 8,8 у форматі Fraction
+b = Fraction('2.7')  # 2,7 у форматі Fraction
+
+# Виконуємо додавання
+answer = a + b
+```",,stop,gemma_sft_literal_pot,pot,True
+7244f7,P-PCT,245,245,"```python
+# Задача: Знижка становить 40% від ціни, і це 98 грн. Скільки гривень коштував товар без знижки?
+
+from fractions import Fraction
+
+# Знижка становить 40%, тобто 40% від ціни = 98 грн
+# Отже, 40/100 * ціна = 98
+# Щоб знайти ціну, потрібно поділити 98 на 40/100
+
+# Обчислюємо ціну без знижки
+price_without_discount = Fraction(98) * Fraction(100) / Fraction(40)
+
+# Зберігаємо результат у змінну answer
+answer = price_without_discount
+```",,stop,gemma_sft_literal_pot,pot,True
+c769ea,N-DIVREM,28,28,"```python
+# Задача: Знайди неповну частку від ділення 170 на 6.
+
+from fractions import Fraction
+
+# Шаг 1: Записуємо числа з умови у вигляді Fraction
+# Число 170 — ціле, записуємо як Fraction(170, 1)
+# Число 6 — ціле, записуємо як Fraction(6, 1)
+
+# Шаг 2: Виконуємо ділення 170 на 6
+# Ділення виконується за допомогою оператора /
+result = Fraction(170, 1) / Fraction(6, 1)
+
+# Шаг 3: Отримуємо неповну частку від ділення
+# Неповна частка — це ціла частина результату ділення
+answer = result.numerator // result.denominator
+```",,stop,gemma_sft_literal_pot,pot,True
+573bd1,G-VOL,96,96,"```python
+# Об'єм прямокутного паралелепіпеда обчислюється за формулою: довжина * ширина * висота
+
+# Використовуємо Fraction для точних обчислень
+from fractions import Fraction
+
+# Довжина: 8 м (ціле число)
+length = Fraction(8)
+
+# Ширина: 4 м (ціле число)
+width = Fraction(4)
+
+# Висота: 3 м (ціле число)
+height = Fraction(3)
+
+# Обчислюємо об'єм
+volume = length * width * height
+
+# Зберігаємо результат у змінну answer
+answer = volume
+```",,stop,gemma_sft_literal_pot,pot,True
+cd926f,F-REDUCE,8,8,"```python
+# Імпортуємо клас Fraction для точного обчислення дробів
+from fractions import Fraction
+
+# Задано дріб 45/120
+numerator = 45
+denominator = 120
+
+# Створюємо дріб з використанням Fraction
+fraction = Fraction(numerator, denominator)
+
+# Скорочуємо дріб (Fraction автоматично здійснює скорочення)
+# Знаменник скороченого дробу — це знаменник отриманого Fraction
+answer = fraction.denominator
+```",,stop,gemma_sft_literal_pot,pot,True
+b1a117,N-ROUND,600,600,"```python
+# Задача: Округли число 635 до сотень
+
+from fractions import Fraction
+
+# Число 635 — ціле, записуємо як є
+number = 635
+
+# Округлення до сотень означає, що ми зменшуємо число до найближчого кратного 100
+# Для цього ділимо число на 100, округляємо до цілого, потім множимо на 100
+rounded_number = round(number / 100) * 100
+
+# Зберігаємо результат у змінну answer
+answer = rounded_number
+```",,stop,gemma_sft_literal_pot,pot,True
+50e98d,N-SUB-MULTI,107,107,"```python
+# Обчислюємо вираз 254 - 147
+# Всі числа записані як цілі, тому не потрібно використовувати Fraction
+# Виконуємо віднімання
+answer = 254 - 147
+```",,stop,gemma_sft_literal_pot,pot,True
+ad2996,N-LCM,72,72,"```python
+# Імпортуємо клас Fraction для точних обчислень
+from fractions import Fraction
+
+# Записуємо числа з умови задачі як Fraction
+a = Fraction(8)
+b = Fraction(36)
+
+# Обчислюємо найменше спільне кратне (НСК) двох чисел
+# НСК можна знайти за формулою: НСК(a, b) = |a * b| / НСД(a, b)
+# Для цього використовуємо метод gcd (найбільший спільний дільник)
+from math import gcd
+
+# Обчислюємо НСД
+gcd_value = gcd(a.numerator, b.numerator)
+
+# Обчислюємо НСК
+lcm_value = (a * b) // gcd_value
+
+# Зберігаємо результат у змінну answer
+answer = lcm_value
+```",,stop,gemma_sft_literal_pot,pot,True
+7344fe,AVG,31,31,"```python
+# Використовуємо модуль fractions для точних обчислень
+from fractions import Fraction
+
+# Додаємо температури, які задано в умові
+# 34 °C — ціле число, записуємо як є
+# 36 °C — ціле число, записуємо як є
+# 23 °C — ціле число, записуємо як є
+temperature1 = Fraction('34')
+temperature2 = Fraction('36')
+temperature3 = Fraction('23')
+
+# Обчислюємо середню температуру: сума температур ділена на кількість днів
+average_temperature = (temperature1 + temperature2 + temperature3) / Fraction(3)
+
+# Зберігаємо результат у змінну answer
+answer = average_temperature
+```",,stop,gemma_sft_literal_pot,pot,True
+7b272a,EQ-MUL,32,32,"```python
+# Розв'яжемо рівняння 6 × x = 192
+# Крок 1: Запишемо числа з умови як Fraction
+# 6 — ціле число, 192 — ціле число
+
+from fractions import Fraction
+
+# Крок 2: Розв'яжемо рівняння, поділивши обидві частини на 6
+x = Fraction(192) / Fraction(6)
+
+# Крок 3: Збережемо результат у змінну answer
+answer = x
+```",,stop,gemma_sft_literal_pot,pot,True
+8f0ba6,D-MUL10,0.01324,0.01324,"```python
+# Обчислюємо 13,24 : 1000, де "":"" означає ділення
+# Замінюємо кому на крапку для використання в Fraction
+# Використовуємо Fraction для точного ділення
+
+from fractions import Fraction
+
+# Перетворюємо десятковий дріб 13,24 в Fraction
+numerator = Fraction('13.24')
+
+# Ділимо на 1000
+answer = numerator / 1000
+```",,stop,gemma_sft_literal_pot,pot,True
+65678a,P-PCT,70,70,"```python
+# Задача: Ціна товару 350 грн. Знижка становить 20% від ціни. Скільки гривень становить знижка?
+
+from fractions import Fraction
+
+# Ціна товару
+price = Fraction('350')
+
+# Відсоток знижки
+discount_percentage = Fraction('20')
+
+# Обчислюємо знижку: ціна * відсоток / 100
+discount = price * discount_percentage / Fraction('100')
+
+# Зберігаємо результат у змінну answer
+answer = discount
+```",,stop,gemma_sft_literal_pot,pot,True
+61d188,WORD-1,410,410,"```python
+# Задача: Першою дорогою до школи йти 692 хв, а другою дорогою йти 282 хв. На скільки хвилин перша дорога довша?
+
+from fractions import Fraction
+
+# Час на першій дорозі (ціле число)
+time_first_route = Fraction(692)
+
+# Час на другій дорозі (ціле число)
+time_second_route = Fraction(282)
+
+# Обчислюємо різницю між часом на першій і другій дорозі
+answer = time_first_route - time_second_route
+```",,stop,gemma_sft_literal_pot,pot,True
+7c57ae,N-GCD,14,14,"```python
+# Імпортуємо клас Fraction для точних обчислень
+from fractions import Fraction
+
+# Записуємо числа з умови задачі як Fraction
+a = Fraction(70)
+b = Fraction(56)
+
+# Обчислюємо найбільший спільний дільник (НСД) чисел a і b
+# Використовуємо алгоритм Евкліда для обчислення НСД
+def gcd(x, y):
+    while y:
+        x, y = y, x % y
+    return x
+
+# Знаходимо НСД чисел 70 і 56
+answer = gcd(a, b)
+```",,stop,gemma_sft_literal_pot,pot,True
+9a6aa6,N-LCM,140,140,"```python
+# Імпортуємо клас Fraction для точних обчислень
+from fractions import Fraction
+
+# Записуємо числа з умови задачі як Fraction
+a = Fraction(20)
+b = Fraction(28)
+
+# Обчислюємо найменше спільне кратне (НСК) двох чисел
+# НСК можна знайти за формулою: НСК(a, b) = |a * b| / НСД(a, b)
+# Для цього використовуємо метод gcd (найбільший спільний дільник)
+from math import gcd
+
+# Обчислюємо НСД
+gcd_value = gcd(a.numerator, b.numerator)
+
+# Обчислюємо НСК
+lcm_value = (a * b) // gcd_value
+
+# Зберігаємо результат у змінну answer
+answer = lcm_value
+```",,stop,gemma_sft_literal_pot,pot,True
+e6b3e0,F-REDUCE,1,1,"```python
+# Імпортуємо клас Fraction для точних обчислень
+from fractions import Fraction
+
+# Задано дріб 8/24
+numerator = 8
+denominator = 24
+
+# Створюємо дріб
+fraction = Fraction(numerator, denominator)
+
+# Скорочуємо дріб (Fraction автоматично здійснює скорочення)
+# Після скорочення дріб буде у формі чисельник/знаменник
+# Отримуємо чисельник скороченого дробу
+answer = fraction.numerator
+```",,stop,gemma_sft_literal_pot,pot,True
+043f9f,N-MUL-MULTI,5208,5208,"```python
+# Обчисли: 93 × 56
+
+from fractions import Fraction
+
+# Записуємо числа з умови
+# 93 — ціле число, записуємо як є
+# 56 — ціле число, записуємо як є
+
+# Виконуємо множення
+answer = Fraction(93) * Fraction(56)
+```",,stop,gemma_sft_literal_pot,pot,True
+d03ea6,D-SUB,4.03,4.03,"```python
+# Обчислюємо вираз 27,13 - 23,1, використовуючи Fraction для точних обчислень
+
+from fractions import Fraction
+
+# Замінюємо кому на крапку для правильної інтерпретації десяткових дробів
+a = Fraction('27.13')
+b = Fraction('23.1')
+
+# Виконуємо віднімання
+answer = a - b
+```",,stop,gemma_sft_literal_pot,pot,True
+4943e7,MOTION,3,3,"```python
+# Використовуємо модуль fractions для точних обчислень
+from fractions import Fraction
+
+# Швидкість електрички (км/год)
+speed = Fraction('51')
+
+# Весь шлях (км)
+distance = Fraction('153')
+
+# Час руху = шлях / швидкість
+answer = distance / speed
+```",,stop,gemma_sft_literal_pot,pot,True
+7ec9cb,N-DIVREM,11,11,"```python
+# Задача: Знайди неповну частку від ділення 34 на 3.
+
+from fractions import Fraction
+
+# Використовуємо Fraction для точного ділення
+# 34 — ціле число, записуємо як є
+# 3 — ціле число, записуємо як є
+# Ділимо 34 на 3, отримуємо дріб
+# Неповна частка — це ціла частина результату ділення
+result = Fraction(34, 3)
+
+# Отримуємо неповну частку, це ціла частина дробу
+answer = result.numerator // result.denominator
+```",,stop,gemma_sft_literal_pot,pot,True
+372a3e,AVG,29,29,"```python
+# Використовуємо модуль fractions для точних обчислень
+from fractions import Fraction
+
+# Дані температури в градусах Цельсія
+temperatures = [
+    Fraction('31'),     # 31 °C
+    Fraction('24'),     # 24 °C
+    Fraction('35'),     # 35 °C
+    Fraction('33'),     # 33 °C
+    Fraction('22')      # 22 °C
+]
+
+# Обчислюємо суму всіх температур
+total = sum(temperatures)
+
+# Обчислюємо кількість днів
+count = len(temperatures)
+
+# Обчислюємо середню температуру (сума / кількість)
+answer = total / count
+```",,stop,gemma_sft_literal_pot,pot,True
+1eef61,N-ORDER,56,56,"```python
+# Обчислюємо вираз: 110 - 18 × 3
+
+# Використовуємо модуль fractions.Fraction для точних обчислень
+from fractions import Fraction
+
+# Записуємо числа з умови
+# 110 — ціле число, записуємо як є
+# 18 — ціле число, записуємо як є
+# 3 — ціле число, записуємо як є
+
+# Виконуємо множення 18 × 3
+multiplication_result = Fraction(18) * Fraction(3)
+
+# Виконуємо віднімання 110 - (18 × 3)
+answer = Fraction(110) - multiplication_result
+```",,stop,gemma_sft_literal_pot,pot,True
+b2f1ee,EQ-MUL,36,36,"```python
+# Розв'яжемо рівняння 13 × x = 468
+# Крок 1: Запишемо числа з умови у вигляді Fraction
+# 13 — ціле число, записуємо як є
+# 468 — ціле число, записуємо як є
+
+from fractions import Fraction
+
+# Крок 2: Розв'яжемо рівняння, поділивши обидві частини на 13
+x = Fraction(468) / Fraction(13)
+
+# Крок 3: Збережемо результат у змінну answer
+answer = x
+```",,stop,gemma_sft_literal_pot,pot,True
+6933df,G-AREA,3,3,"```python
+# Площа квадратної ділянки дорівнює 9 м². Знайди довжину сторони.
+# Площа квадрату обчислюється за формулою S = a², де a — довжина сторони.
+# Щоб знайти a, потрібно виконати ділення: a = √S.
+
+from fractions import Fraction
+
+# Площа ділянки
+area = Fraction('9')
+
+# Довжина сторони — це квадратний корінь з площі
+side_length = area ** Fraction(1, 2)
+
+# Збережемо результат у змінну answer
+answer = side_length
+```",,stop,gemma_sft_literal_pot,pot,True
+ded258,D-SUB,3.65,3.65,"```python
+# Обчислюємо вираз 9,55 - 5,9, використовуючи Fraction для точних обчислень
+
+from fractions import Fraction
+
+# Записуємо числа з умови у форматі Fraction, замінюючи кому на крапку
+a = Fraction('9.55')  # Перше число 9,55
+b = Fraction('5.9')   # Друге число 5,9
+
+# Виконуємо віднімання
+answer = a - b
+```",,stop,gemma_sft_literal_pot,pot,True
+30e614,G-VOL,8,8,"```python
+# Об'єм прямокутного паралелепіпеда обчислюється за формулою: V = S * h, де S — площа основи, h — висота.
+# Щоб знайти висоту, потрібно поділити об'єм на площу основи: h = V / S.
+
+from fractions import Fraction
+
+# Дані з умови
+volume = Fraction('640')  # Об'єм паралелепіпеда
+area_base = Fraction('80')  # Площа основи
+
+# Обчислюємо висоту
+height = volume / area_base
+
+# Зберігаємо результат у змінну answer
+answer = height
+```",,stop,gemma_sft_literal_pot,pot,True
+3982db,D-SUB,2.16,2.16,"```python
+# Обчислюємо вираз 11,36 - 9,2, використовуючи Fraction для точних обчислень
+
+from fractions import Fraction
+
+# Замінюємо кому на крапку для правильної інтерпретації десяткових дробів
+a = Fraction('11.36')
+b = Fraction('9.2')
+
+# Виконуємо віднімання
+answer = a - b
+```",,stop,gemma_sft_literal_pot,pot,True
+5d64fb,WORD-1,48,48,"```python
+# Задача: Один квиток коштує 12 грн. Скільки гривень треба заплатити за 4 квитки?
+
+from fractions import Fraction
+
+# Ціна одного квитка
+price_per_ticket = Fraction('12')
+
+# Кількість квитків
+number_of_tickets = Fraction(4)
+
+# Обчислення загальної вартості
+answer = price_per_ticket * number_of_tickets
+```",,stop,gemma_sft_literal_pot,pot,True
+2f4d87,MOTION,451,451,"```python
+# Використовуємо модуль fractions для точних обчислень
+from fractions import Fraction
+
+# Швидкість плавця (в м/хв)
+speed = Fraction('41')
+
+# Час руху (в хв)
+time = Fraction('11')
+
+# Відстань = швидкість * час
+distance = speed * time
+
+# Зберігаємо результат у змінну answer
+answer = distance
+```",,stop,gemma_sft_literal_pot,pot,True
+5e933f,N-ORDER,2,2,"```python
+# Обчислюємо вираз: 100 - 14 × 7
+
+# Використовуємо модуль fractions.Fraction для точних обчислень
+from fractions import Fraction
+
+# Записуємо числа з умови
+# 100 — ціле число, записуємо як є
+# 14 — ціле число, записуємо як є
+# 7 — ціле число, записуємо як є
+
+# Виконуємо множення 14 × 7
+multiplication_result = Fraction(14) * Fraction(7)
+
+# Виконуємо віднімання 100 - (14 × 7)
+answer = Fraction(100) - multiplication_result
+```",,stop,gemma_sft_literal_pot,pot,True
+88615e,MOTION,4,4,"```python
+# Використовуємо модуль fractions для точних обчислень
+from fractions import Fraction
+
+# Дані з умови задачі
+speed = Fraction('3')  # швидкість в км/год
+distance = Fraction('12')  # загальна відстань в км
+
+# Обчислюємо час руху, використовуючи формулу: час = відстань / швидкість
+answer = distance / speed
+```",,stop,gemma_sft_literal_pot,pot,True
+0a1dc8,EQ-ADD-SUB,721,721,"```python
+# Розв'яжемо рівняння x - 335 = 386
+# Крок 1: Запишемо числа з умови як Fraction
+# 335 — ціле число, 386 — ціле число
+
+from fractions import Fraction
+
+# Крок 2: Розв'яжемо рівняння, додавши 335 до обох частин
+x = Fraction(386) + Fraction(335)
+
+# Крок 3: Збережемо результат у змінну answer
+answer = x
+```",,stop,gemma_sft_literal_pot,pot,True
+068c8f,D-ADD,17.3,17.3,"```python
+# Обчислюємо вираз 7,9 + 9,4 використовуючи Fraction для точних обчислень
+
+from fractions import Fraction
+
+# Записуємо кожне число з умови у вигляді Fraction, замінюючи кому на крапку
+a = Fraction('7.9')  # 7,9
+b = Fraction('9.4')  # 9,4
+
+# Виконуємо додавання
+answer = a + b
+```",,stop,gemma_sft_literal_pot,pot,True
+98bc7f,N-DIVTEST,3,3,"```python
+# Використовуємо модуль fractions для точних обчислень
+from fractions import Fraction
+
+# Список чисел з умови задачі
+numbers = [574, 979, 548, 434, 407, 450, 765, 520]
+
+# Підрахунок кількості чисел, які діляться на 5
+count = 0
+for num in numbers:
+    # Перевіряємо, чи число ділиться на 5
+    if num % 5 == 0:
+        count += 1
+
+# Результат — кількість чисел, які діляться на 5
+answer = count
+```",,stop,gemma_sft_literal_pot,pot,True
+b89aa4,D-SUB,12.81,12.81,"```python
+# Обчислюємо вираз 26,11 - 13,3, використовуючи Fraction для точних обчислень
+
+from fractions import Fraction
+
+# Замінюємо кому на крапку для правильної інтерпретації десяткових дробів
+a = Fraction('26.11')
+b = Fraction('13.3')
+
+# Виконуємо віднімання
+answer = a - b
+```",,stop,gemma_sft_literal_pot,pot,True
+2f8e45,EQ-MUL,27,27,"```python
+# Розв'яжемо рівняння x × 12 = 324
+# Крок 1: Запишемо число 324 як Fraction
+# Крок 2: Запишемо число 12 як Fraction
+# Крок 3: Розв'яжемо рівняння, поділивши 324 на 12
+# Крок 4: Збережемо результат у змінну answer
+
+from fractions import Fraction
+
+# Записуємо числа з умови
+right_side = Fraction('324')
+multiplier = Fraction('12')
+
+# Розв'язуємо рівняння: x = right_side / multiplier
+answer = right_side / multiplier
+```",,stop,gemma_sft_literal_pot,pot,True
+3075ea,D-SUB,20.84,20.84,"```python
+# Обчислюємо вираз 22,34 - 1,5, використовуючи Fraction для точних обчислень
+
+from fractions import Fraction
+
+# Замінюємо кому на крапку для правильної інтерпретації десяткових дробів
+a = Fraction('22.34')
+b = Fraction('1.5')
+
+# Виконуємо віднімання
+answer = a - b
+```",,stop,gemma_sft_literal_pot,pot,True
+9f8abc,N-POWER,34,34,"```python
+# Обчислюємо вираз: 2³ + 26
+
+from fractions import Fraction
+
+# 2³ — це 2 помножене на себе три рази
+cube_of_2 = 2 ** 3
+
+# Додаємо 26 до результату
+answer = cube_of_2 + 26
+```",,stop,gemma_sft_literal_pot,pot,True
+b60086,D-ADD,9.2,9.2,"```python
+# Обчислюємо вираз 4,5 + 4,7 використовуючи Fraction для точних обчислень
+
+from fractions import Fraction
+
+# Записуємо числа з умови у форматі Fraction, замінюючи кому на крапку
+a = Fraction('4.5')
+b = Fraction('4.7')
+
+# Виконуємо додавання
+answer = a + b
+```",,stop,gemma_sft_literal_pot,pot,True
+1f3c42,N-ADD-MULTI,663,663,"```python
+# Обчислюємо вираз 139 + 524
+# 139 — це ціле число, 524 — це також ціле число
+# Додаємо два цілих числа
+from fractions import Fraction
+
+# Записуємо числа з умови
+a = Fraction('139')  # 139 записано як ціле число
+b = Fraction('524')  # 524 записано як ціле число
+
+# Виконуємо додавання
+answer = a + b
+```",,stop,gemma_sft_literal_pot,pot,True
+22d33a,WORD-1,3,3,"```python
+# Використовуємо модуль fractions для точних обчислень
+from fractions import Fraction
+
+# Ціни на квитки
+cinema_ticket = Fraction('47')  # Ціна квитка у кіно
+exhibition_ticket = Fraction('44')  # Ціна квитка на виставку
+
+# Обчислюємо різницю між цінами
+difference = cinema_ticket - exhibition_ticket
+
+# Зберігаємо результат у змінну answer
+answer = difference
+```",,stop,gemma_sft_literal_pot,pot,True
+ff5c37,N-DIVTEST,3,3,"```python
+# Використовуємо модуль fractions для точних обчислень
+from fractions import Fraction
+
+# Список чисел з умови задачі
+numbers = [478, 608, 845, 274, 962, 338, 775, 925]
+
+# Підрахунок кількості чисел, які діляться на 5
+count = 0
+for num in numbers:
+    # Перевіряємо, чи число ділиться на 5
+    if num % 5 == 0:
+        count += 1
+
+# Результат — кількість чисел, які діляться на 5
+answer = count
+```",,stop,gemma_sft_literal_pot,pot,True
+84a94d,WORD-1,317,317,"```python
+# Висота першої вежі 848 м, а висота другої вежі 531 м. На скільки метрів друга вежа нижча?
+# Обчислюємо різницю між висотами веж, щоб знайти, на скільки метрів друга вежа нижча.
+
+from fractions import Fraction
+
+# Записуємо висоти веж як Fraction
+height_first_tower = Fraction('848')  # Висота першої вежі
+height_second_tower = Fraction('531')  # Висота другої вежі
+
+# Обчислюємо різницю між висотами
+difference = height_first_tower - height_second_tower
+
+# Зберігаємо результат у змінну answer
+answer = difference
+```",,stop,gemma_sft_literal_pot,pot,True
+53b875,N-ORDER,134,134,"```python
+# Обчислюємо вираз: 83 + 17 × 3
+
+# Використовуємо модуль fractions.Fraction для точних обчислень
+from fractions import Fraction
+
+# Записуємо числа з умови
+# 83 — ціле число, записуємо як є
+# 17 — ціле число, записуємо як є
+# 3 — ціле число, записуємо як є
+
+# Виконуємо множення 17 × 3
+multiplication_result = Fraction(17) * Fraction(3)
+
+# Виконуємо додавання 83 + (17 × 3)
+answer = Fraction(83) + multiplication_result
+```",,stop,gemma_sft_literal_pot,pot,True
+1cf65d,N-DIVREM,7,7,"```python
+# Задача: Знайди неповну частку від ділення 36 на 5.
+
+from fractions import Fraction
+
+# Шаг 1: Записуємо числа з умови у вигляді Fraction
+# Число 36 — ціле, записуємо як Fraction(36, 1)
+# Число 5 — ціле, записуємо як Fraction(5, 1)
+
+# Шаг 2: Виконуємо ділення 36 на 5
+# Ділення виконується за допомогою оператора /
+result = Fraction(36, 1) / Fraction(5, 1)
+
+# Шаг 3: Отримуємо неповну частку від ділення
+# Неповна частка — це ціла частина результату ділення
+answer = result.numerator // result.denominator
+```",,stop,gemma_sft_literal_pot,pot,True
+914fe8,N-ORDER,87,87,"```python
+# Обчислюємо вираз: 15 + 9 × 8
+
+# Використовуємо модуль fractions.Fraction для точних обчислень
+from fractions import Fraction
+
+# Записуємо числа з умови
+# 15 — ціле число, записуємо як є
+# 9 — ціле число, записуємо як є
+# 8 — ціле число, записуємо як є
+
+# Виконуємо множення 9 × 8
+multiplication_result = Fraction(9) * Fraction(8)
+
+# Виконуємо додавання 15 + (9 × 8)
+answer = Fraction(15) + multiplication_result
+```",,stop,gemma_sft_literal_pot,pot,True
+e2cbbb,N-ADD-MULTI,1395,1395,"```python
+# Обчислюємо вираз 739 + 656
+# 739 — це ціле число, 656 — це також ціле число
+# Додаємо два цілих числа
+from fractions import Fraction
+
+# Записуємо числа з умови
+a = Fraction('739')  # 739 записане як ціле число
+b = Fraction('656')  # 656 записане як ціле число
+
+# Виконуємо додавання
+answer = a + b
+```",,stop,gemma_sft_literal_pot,pot,True
+7e1680,P-PCT,69,69,"```python
+# Використовуємо модуль fractions для точних обчислень
+from fractions import Fraction
+
+# Довжина маршруту (ціле число, записуємо як є)
+route_length = Fraction(345)
+
+# Відсоток пройденого маршруту (ціле число, записуємо як є)
+percentage_completed = Fraction(20)
+
+# Обчислюємо відстань, яку туристи пройшли
+# Формула: (відсоток / 100) * довжина маршруту
+distance_covered = (percentage_completed / Fraction(100)) * route_length
+
+# Зберігаємо результат у змінну answer
+answer = distance_covered
+```",,stop,gemma_sft_literal_pot,pot,True
+458a92,U-TIME,668,668,"```python
+# Задача: Запиши в хвилинах: 11 год 8 хв.
+
+from fractions import Fraction
+
+# 1. Записуємо години і хвилини як Fraction
+hours = Fraction(11)
+minutes = Fraction(8)
+
+# 2. Обчислюємо загальну кількість хвилин
+# 1 година = 60 хвилин, тому множимо години на 60 і додаємо хвилини
+answer = hours * Fraction(60) + minutes
+```",,stop,gemma_sft_literal_pot,pot,True
+11cb4e,D-ADD,16.3,16.3,"```python
+# Обчислюємо вираз 9,8 + 6,5 використовуючи Fraction для точних обчислень
+
+from fractions import Fraction
+
+# Записуємо числа з умови у форматі Fraction, замінюючи кому на крапку
+a = Fraction('9.8')  # 9,8 у форматі Fraction
+b = Fraction('6.5')  # 6,5 у форматі Fraction
+
+# Виконуємо додавання
+answer = a + b
+```",,stop,gemma_sft_literal_pot,pot,True
+041279,AVG,35,35,"```python
+# Використовуємо модуль fractions для точних обчислень
+from fractions import Fraction
+
+# Додаємо температури, які задано в умові
+# 37 °C — ціле число, записуємо як є
+# 32 °C — ціле число, записуємо як є
+# 36 °C — ціле число, записуємо як є
+temperature1 = Fraction('37')
+temperature2 = Fraction('32')
+temperature3 = Fraction('36')
+
+# Обчислюємо середню температуру: сума температур ділена на кількість днів
+average_temperature = (temperature1 + temperature2 + temperature3) / Fraction(3)
+
+# Зберігаємо результат у змінну answer
+answer = average_temperature
+```",,stop,gemma_sft_literal_pot,pot,True
+bfd4d9,WORD-1,432,432,"```python
+# Задача: У кожному кошику є 36 груш. Усього є 12 кошиків. Скільки груш у всіх кошиках разом?
+
+from fractions import Fraction
+
+# Кількість груш у кожному кошику
+apples_per_basket = Fraction(36)
+
+# Кількість кошиків
+number_of_baskets = Fraction(12)
+
+# Обчислюємо загальну кількість груш: кількість груш у кошику * кількість кошиків
+answer = apples_per_basket * number_of_baskets
+```",,stop,gemma_sft_literal_pot,pot,True
+d76bc4,D-MUL10,0.9651,0.9651,"```python
+# Обчислюємо 96,51 : 100, де "":"" означає ділення
+# Замінюємо кому на крапку для використання в Fraction
+# Використовуємо Fraction для точного ділення
+
+from fractions import Fraction
+
+# Перетворюємо 96,51 в Fraction
+numerator = Fraction('96.51')
+
+# Ділимо на 100
+answer = numerator / 100
+```",,stop,gemma_sft_literal_pot,pot,True
+e66f01,D-SUB,2.81,2.81,"```python
+# Обчислюємо вираз 9,11 - 6,3, використовуючи Fraction для точних обчислень
+
+from fractions import Fraction
+
+# Записуємо числа з умови у форматі Fraction, замінюючи кому на крапку
+a = Fraction('9.11')  # Перше число 9,11
+b = Fraction('6.3')   # Друге число 6,3
+
+# Виконуємо віднімання
+answer = a - b
+```",,stop,gemma_sft_literal_pot,pot,True
+9677e5,P-PCT,211,211,"```python
+# Задача: Знайди 50% від числа 422.
+
+from fractions import Fraction
+
+# 50% — це 50/100, або 1/2
+# 422 — це ціле число, записуємо як є
+# Обчислюємо 1/2 * 422
+
+# 1. Записуємо число 422 як Fraction
+number = Fraction(422)
+
+# 2. Обчислюємо 50% від числа
+answer = number * Fraction(1, 2)
+```",,stop,gemma_sft_literal_pot,pot,True
+d6986e,EQ-ADD-SUB,432,432,"```python
+# Розв'яжемо рівняння: 379 + x = 811
+
+# Крок 1: Запишемо числа з умови як Fraction
+# 379 — ціле число, записуємо як є
+# 811 — ціле число, записуємо як є
+
+from fractions import Fraction
+
+# Крок 2: Вирахуємо x, віднімаючи 379 від 811
+x = Fraction(811) - Fraction(379)
+
+# Крок 3: Збережемо результат у змінну answer
+answer = x
+```",,stop,gemma_sft_literal_pot,pot,True
+f2ca86,EQ-MUL,31,31,"```python
+# Розв'яжемо рівняння x × 14 = 434
+# Щоб знайти x, потрібно поділити 434 на 14
+
+from fractions import Fraction
+
+# Записуємо числа з умови
+right_side = Fraction('434')  # Права частина рівняння
+divisor = Fraction('14')     # Дільник
+
+# Обчислюємо x = right_side / divisor
+answer = right_side / divisor
+```",,stop,gemma_sft_literal_pot,pot,True
+790edb,N-DIVTEST,2,2,"```python
+# Використовуємо модуль fractions для точних обчислень
+from fractions import Fraction
+
+# Список чисел з умови задачі
+numbers = [707, 612, 817, 268, 334, 427, 106, 324]
+
+# Підрахунок кількості чисел, які діляться на 3
+count = 0
+for num in numbers:
+    # Перевіряємо, чи число ділиться на 3
+    if num % 3 == 0:
+        count += 1
+
+# Результат — кількість чисел, які діляться на 3
+answer = count
+```",,stop,gemma_sft_literal_pot,pot,True
+42fef7,U-TIME,28,28,"```python
+# Переведення 1680 хвилин у години
+# 1 година = 60 хвилин, тому ділимо 1680 на 60
+
+from fractions import Fraction
+
+# Вводимо числа з умови
+minutes = Fraction('1680')  # 1680 хвилин
+minutes_per_hour = Fraction('60')  # 1 година = 60 хвилин
+
+# Обчислюємо кількість годин
+answer = minutes / minutes_per_hour
+```",,stop,gemma_sft_literal_pot,pot,True
+28c333,N-POWER,241,241,"```python
+# Обчислюємо вираз: 4⁴ - 15
+
+from fractions import Fraction
+
+# 4⁴ — це 4 помножене на себе 4 рази
+# 15 — це ціле число, записуємо як є
+# Виконуємо віднімання
+
+answer = (Fraction(4) ** 4) - Fraction(15)
+```",,stop,gemma_sft_literal_pot,pot,True
+a97fee,N-DIV-MULTI,903,903,"```python
+# Обчислюємо 2709 : 3, де "":"" означає ділення
+# Записуємо числа у вигляді Fraction для точного обчислення
+# 2709 — ціле число, 3 — ціле число
+
+from fractions import Fraction
+
+# Крок 1: Записуємо числа у вигляді Fraction
+numerator = Fraction(2709)
+denominator = Fraction(3)
+
+# Крок 2: Виконуємо ділення
+answer = numerator / denominator
+```",,stop,gemma_sft_literal_pot,pot,True
+ff8b2a,N-ADD-MULTI,1270,1270,"```python
+# Обчислюємо вираз 894 + 376
+# Всі числа записані як цілі, тому не потрібно використовувати Fraction
+# Додаємо числа за допомогою додавання
+answer = 894 + 376
+```",,stop,gemma_sft_literal_pot,pot,True
+b4b8eb,P-PCT,375,375,"```python
+# Задача: Знижка становить 40% від ціни, і це 150 грн. Скільки гривень коштував товар без знижки?
+
+from fractions import Fraction
+
+# Знижка становить 40%, тобто 40/100 від початкової ціни
+# 40% = 0.4, тому 0.4 * початкова ціна = 150 грн
+# Щоб знайти початкову ціну, потрібно поділити 150 на 0.4
+
+# Обчислюємо початкову ціну
+answer = Fraction(150) / Fraction(0.4)
+```",,stop,gemma_sft_literal_pot,pot,True
+a0aaaa,U-MASS,55,55,"```python
+# Переведення 5500 кг у центнери
+# 1 центнер = 100 кг, тому для перетворення ділимо 5500 на 100
+
+from fractions import Fraction
+
+# Вказуємо дані з умови
+kg = Fraction('5500')  # 5500 кг
+centner = Fraction('100')  # 1 центнер = 100 кг
+
+# Обчислюємо кількість центнерів
+answer = kg / centner
+```",,stop,gemma_sft_literal_pot,pot,True
+eb461d,U-MASS,17,17,"```python
+# Переведення 17000 кг у тонни
+# 1 тонна = 1000 кг, тому ділимо 17000 на 1000
+
+from fractions import Fraction
+
+# Вказуємо число з умови
+kg = Fraction('17000')
+
+# Обчислюємо кількість тонн
+answer = kg / Fraction('1000')
+```",,stop,gemma_sft_literal_pot,pot,True
+6aad3d,U-LEN,200,200,"```python
+# Переведення 2 метрів у сантиметри
+# 1 метр = 100 сантиметрів, тому множимо 2 на 100
+
+from fractions import Fraction
+
+# Вводимо число 2 (ціле число, записуємо як є)
+number = 2
+
+# Множимо на 100, щоб отримати сантиметри
+answer = number * 100
+```",,stop,gemma_sft_literal_pot,pot,True
+1f124a,D-ADD,10.2,10.2,"```python
+# Обчислюємо вираз 2,4 + 7,8 використовуючи Fraction для точних обчислень
+
+from fractions import Fraction
+
+# Записуємо числа з умови у форматі Fraction, замінюючи кому на крапку
+a = Fraction('2.4')  # 2,4 у форматі Fraction
+b = Fraction('7.8')  # 7,8 у форматі Fraction
+
+# Виконуємо додавання
+answer = a + b
+```",,stop,gemma_sft_literal_pot,pot,True
+35c49c,U-LEN,250,250,"```python
+# Переведення 25 см у міліметри
+# 1 см = 10 мм, тому множимо 25 на 10
+from fractions import Fraction
+
+# Вводимо число 25 як ціле число
+cm = 25
+
+# Множимо на 10, щоб отримати міліметри
+mm = cm * 10
+
+# Зберігаємо результат у змінну answer
+answer = mm
+```",,stop,gemma_sft_literal_pot,pot,True
+283a75,G-PERIM,31,31,"```python
+# Використовуємо модуль fractions для точних обчислень
+from fractions import Fraction
+
+# Периметр квадрата — це сума всіх його сторін, тобто 4 сторони
+# Периметр задано як 124 мм, тому довжина сторони — це периметр поділений на 4
+
+# Записуємо периметр як Fraction
+perimeter = Fraction('124')
+
+# Обчислюємо довжину сторони, ділячи периметр на 4
+side_length = perimeter / 4
+
+# Зберігаємо результат у змінну answer
+answer = side_length
+```",,stop,gemma_sft_literal_pot,pot,True
+ecbf31,N-DIVREM,2,2,"```python
+# Задача: Знайди остачу від ділення 92 на 3
+
+from fractions import Fraction
+
+# Вводимо числа з умови
+dividend = Fraction(92)  # Ділене
+divisor = Fraction(3)    # Дільник
+
+# Обчислюємо остачу від ділення
+# Остача = ділене - (дільник * (ділене // дільник))
+quotient = dividend // divisor
+remainder = dividend - (divisor * quotient)
+
+# Зберігаємо результат у змінну answer
+answer = remainder
+```",,stop,gemma_sft_literal_pot,pot,True
+7b34cb,D-MUL10,2.962,2.962,"```python
+# Обчислюємо 296,2 : 100, де "":"" означає ділення
+# Замінюємо кому на крапку для використання в Fraction
+# Використовуємо Fraction для точного ділення
+
+from fractions import Fraction
+
+# Перетворюємо 296,2 в Fraction
+numerator = Fraction('296.2')
+
+# Ділимо на 100
+answer = numerator / 100
+```",,stop,gemma_sft_literal_pot,pot,True
+080448,G-VOL,6,6,"```python
+# Об'єм прямокутного паралелепіпеда обчислюється за формулою: V = S * h, де S — площа основи, h — висота
+# Щоб знайти висоту, потрібно поділити об'єм на площу основи: h = V / S
+
+from fractions import Fraction
+
+# Дані з умови
+volume = Fraction('210')  # Об'єм паралелепіпеда
+area_base = Fraction('35')  # Площа основи
+
+# Обчислюємо висоту
+height = volume / area_base
+
+# Зберігаємо результат у змінну answer
+answer = height
+```",,stop,gemma_sft_literal_pot,pot,True
+fe2426,U-MASS,56000,56000,"```python
+# Переведення тонн у кілограми: 1 тонна = 1000 кілограмів
+# Задано 56 тонн, потрібно помножити на 1000, щоб отримати кілограми
+
+from fractions import Fraction
+
+# Вводимо число 56 як ціле число
+tons = 56
+
+# Множимо на 1000, щоб отримати кілограми
+answer = tons * 1000
+```",,stop,gemma_sft_literal_pot,pot,True
+ac6856,D-MUL10,60.47,60.47,"```python
+# Обчислюємо 604,7 : 10, де "":"" означає ділення
+# Замінюємо кому на крапку для використання в Fraction
+# Використовуємо Fraction для точного ділення
+
+from fractions import Fraction
+
+# Перетворюємо 604,7 в Fraction
+numerator = Fraction('604.7')
+
+# Ділимо на 10
+answer = numerator / 10
+```",,stop,gemma_sft_literal_pot,pot,True
+993892,U-LEN,470,470,"```python
+# Переведення 47 метрів у дециметри
+# 1 метр = 10 дециметрів, тому множимо 47 на 10
+
+from fractions import Fraction
+
+# Вводимо число 47 як ціле число
+number = 47
+
+# Множимо на 10, щоб отримати дециметри
+answer = number * 10
+```",,stop,gemma_sft_literal_pot,pot,True
+3a4a7d,U-TIME,1057,1057,"```python
+# Задача: Запиши в секундах: 17 хв 37 с.
+
+from fractions import Fraction
+
+# 1. Перетворимо хвилини в секунди: 17 хв * 60 с/хв
+minutes_to_seconds = Fraction(17) * Fraction(60)
+
+# 2. Додаємо секунди
+total_seconds = minutes_to_seconds + Fraction(37)
+
+# answer — це результат обчислення
+answer = total_seconds
+```",,stop,gemma_sft_literal_pot,pot,True
+efa4f9,N-SUB-MULTI,245,245,"```python
+# Обчислюємо вираз 740 - 495
+# 740 — це ціле число, 495 — це також ціле число
+# Виконуємо віднімання
+from fractions import Fraction
+
+# Записуємо числа з умови
+a = Fraction('740')  # 740
+b = Fraction('495')  # 495
+
+# Виконуємо операцію віднімання
+answer = a - b
+```",,stop,gemma_sft_literal_pot,pot,True
+5a5fea,D-SUB,0.73,0.73,"```python
+# Обчислюємо вираз 5,13 - 4,4, використовуючи Fraction для точних обчислень
+
+from fractions import Fraction
+
+# Записуємо числа з умови у форматі Fraction, замінюючи кому на крапку
+a = Fraction('5.13')  # Перше число 5,13
+b = Fraction('4.4')   # Друге число 4,4
+
+# Виконуємо віднімання
+answer = a - b
+```",,stop,gemma_sft_literal_pot,pot,True
+89be9c,N-ADD-MULTI,1701,1701,"```python
+# Обчислюємо вираз 886 + 815
+# Всі числа записані як цілі, тому не потрібно використовувати Fraction
+# Додаємо числа за допомогою додавання
+answer = 886 + 815
+```",,stop,gemma_sft_literal_pot,pot,True
+84d9ab,N-DIV-MULTI,509,509,"```python
+# Обчислюємо 2036 : 4, де "":"" означає ділення
+# Записуємо числа у вигляді Fraction для точного обчислення
+# 2036 — ціле число, 4 — ціле число
+
+from fractions import Fraction
+
+# Крок 1: Записуємо числа у вигляді Fraction
+numerator = Fraction(2036)
+denominator = Fraction(4)
+
+# Крок 2: Виконуємо ділення
+answer = numerator / denominator
+```",,stop,gemma_sft_literal_pot,pot,True
+b2cedc,D-SUB,6.69,6.69,"```python
+# Обчислюємо вираз 8,59 - 1,9, використовуючи Fraction для точних обчислень
+
+from fractions import Fraction
+
+# Записуємо числа з умови у форматі Fraction, замінюючи кому на крапку
+a = Fraction('8.59')  # 8,59 у форматі Python
+b = Fraction('1.9')   # 1,9 у форматі Python
+
+# Виконуємо віднімання
+answer = a - b
+```",,stop,gemma_sft_literal_pot,pot,True
+b5828d,N-LCM,320,320,"```python
+# Імпортуємо клас Fraction для точних обчислень
+from fractions import Fraction
+
+# Записуємо числа з умови задачі як Fraction
+a = Fraction(40)
+b = Fraction(64)
+
+# Обчислюємо найменше спільне кратне (НСК) двох чисел
+# НСК можна знайти за формулою: НСК(a, b) = |a * b| / НСД(a, b)
+# Для цього використовуємо метод gcd (найбільший спільний дільник)
+from math import gcd
+
+# Обчислюємо НСД
+gcd_value = gcd(a.numerator, b.numerator)
+
+# Обчислюємо НСК
+lcm_value = (a * b) // gcd_value
+
+# Зберігаємо результат у змінну answer
+answer = lcm_value
+```",,stop,gemma_sft_literal_pot,pot,True
+f66fc9,D-MUL10,110.4,110.4,"```python
+# Обчислюємо 1,104 × 100
+
+# Замінюємо кому на крапку для створення дробу
+# 1,104 стає 1.104
+# 100 — це ціле число, записуємо як є
+
+from fractions import Fraction
+
+# Перетворюємо десятковий дріб у Fraction
+num1 = Fraction('1.104')
+
+# Множимо на 100
+answer = num1 * 100
+```",,stop,gemma_sft_literal_pot,pot,True
+1bd785,WORD-2,88,88,"```python
+# Задача: У бібліотеці є 5 полиць, на кожній полиці є 22 книжки. Із них 22 книжки зараз у читачів. Скільки книжок лишилося на полицях?
+
+from fractions import Fraction
+
+# Кількість полиць
+shelves = Fraction(5)
+
+# Кількість книжок на кожній полиці
+books_per_shelf = Fraction(22)
+
+# Кількість книжок у читачів
+books_in_readers = Fraction(22)
+
+# Обчислюємо загальну кількість книжок
+total_books = shelves * books_per_shelf
+
+# Обчислюємо кількість книжок, що залишилися
+remaining_books = total_books - books_in_readers
+
+# Зберігаємо результат у змінну answer
+answer = remaining_books
+```",,stop,gemma_sft_literal_pot,pot,True
+7b0dc7,N-ORDER,30,30,"```python
+# Обчислюємо вираз: 54 - 8 × 3
+
+# Використовуємо модуль fractions.Fraction для точних обчислень
+from fractions import Fraction
+
+# Записуємо числа з умови
+# 54 — ціле число, записуємо як є
+# 8 — ціле число, записуємо як є
+# 3 — ціле число, записуємо як є
+
+# Виконуємо множення 8 × 3
+multiplication_result = Fraction(8) * Fraction(3)
+
+# Виконуємо віднімання 54 - (8 × 3)
+answer = Fraction(54) - multiplication_result
+```",,stop,gemma_sft_literal_pot,pot,True

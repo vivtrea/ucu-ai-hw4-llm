@@ -1,0 +1,2 @@
+name,model,strategy,val_acc
+gemma_sft_literal_pot,/kaggle/input/notebooks/vivtrea/hw4-retrain-05c/merged_gemma_pot_literal,pot,0.981675392670157
